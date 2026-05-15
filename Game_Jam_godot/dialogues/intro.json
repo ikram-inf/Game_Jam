@@ -1,0 +1,17 @@
+[
+  {
+    "speaker": "Zafira",
+    "portrait": "res://portraits/eldrin.png",
+    "text": "Bonjour, aventurier. Je t'attendais."
+  },
+  {
+    "speaker": "Eldrin",
+    "portrait": "res://portraits/eldrin.png",
+    "text": "Une mission périlleuse t'attend...",
+    "choices": [
+      "J'accepte la mission !",
+      "Dis m'en plus d'abord.",
+      "Non merci, peut-être plus tard."
+    ]
+  }
+]

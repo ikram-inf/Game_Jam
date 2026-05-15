@@ -1,0 +1,12 @@
+~ start
+Zephyra: [[Hi|Hello]], my name is Zephyra.
+Zephyra: Are you ready to start ?
+- Yes
+	Zephyra: The adventure start now.
+- No
+	Zephyra: Okay, maeby the next time !
+	Aziel: You are missing something.
+- Start again => start
+- End the conversation => END
+Zephyra: Bye !
+=> END

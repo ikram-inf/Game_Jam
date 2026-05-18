@@ -23,13 +23,14 @@ DialogueManager="*uid://c3rodes2l3gxb"
 
 runtime/balloon_path="res:///balloon.tscn"
 
+[editor]
+
+version_control/plugin_name="GitPlugin"
+version_control/autoload_on_startup=true
+
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/dialogue_manager/plugin.cfg")
-
-[internationalization]
-
-locale/translations_pot_files=PackedStringArray("res://intro.dialogue")
 
 [physics]
 

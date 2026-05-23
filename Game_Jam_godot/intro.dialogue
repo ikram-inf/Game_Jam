@@ -1,7 +1,7 @@
 ~ start
 
 Zephyra: Bonjour, je m'appelle Zephyra.
-Zephyra: Êtes-vous prêt à commencer l'aventure ?
+Zephyra: Êtes-vous prêt à commencer l'aventure ? [#mood=clindoeil]
 
 - Oui => introduction
 - Non => refus
@@ -9,8 +9,8 @@ Zephyra: Êtes-vous prêt à commencer l'aventure ?
 
 ~ introduction
 
-Zephyra: Alors accrochez-vous bien...[wait=1.0] Bienvenue à Calystria.
-Zephyra: Cette ville, c'est mon terrain. C'est ici que je vis, que je travaille... [wait=1.5] et que tout a commencé.
+Zephyra: Alors accrochez-vous bien...[wait=1.0] Bienvenue à Calystria. [#mood=explique]
+Zephyra: Cette ville, c'est mon terrain. C'est ici que je vis, que je travaille... [wait=1.5] et que tout a commencé. [#mood=rougit]
 Zephyra: Je suis scientifique dans une entreprise spécialisée dans la coloration de textiles, prénommée Ecolyne. 
 Zephyra: Mais ne vous y trompez pas... [wait=1.0] derrière les apparences, les choses sont loin d'être aussi simples qu'elles en ont l'air.
 Zephyra: En ce moment, nous sommes dans mon laboratoire. C'est ici que tout se passe. C'est ici que tout va changer.

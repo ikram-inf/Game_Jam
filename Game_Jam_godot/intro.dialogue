@@ -1,12 +1,28 @@
 ~ start
-Zephyra: [[Hi|Hello]], my name is Zephyra.
-Zephyra: Are you ready to start ?
-- Yes
-	Zephyra: The adventure start now.
-- No
-	Zephyra: Okay, maeby the next time !
-	Aziel: You are missing something.
-- Start again => start
-- End the conversation => END
-Zephyra: Bye !
+
+Zephyra: Bonjour, je m'appelle Zephyra.
+Zephyra: Êtes-vous prêt à commencer l'aventure ?
+
+- Oui => introduction
+- Non => refus
+- Exit => END
+
+~ introduction
+
+Zephyra: Alors accrochez-vous bien...[wait=1.0] Bienvenue à Calystria.
+Zephyra: Cette ville, c'est mon terrain. C'est ici que je vis, que je travaille... [wait=1.5] et que tout a commencé.
+Zephyra: Je suis scientifique dans une entreprise spécialisée dans la coloration de textiles, prénommée Ecolyne. 
+Zephyra: Mais ne vous y trompez pas... [wait=1.0] derrière les apparences, les choses sont loin d'être aussi simples qu'elles en ont l'air.
+Zephyra: En ce moment, nous sommes dans mon laboratoire. C'est ici que tout se passe. C'est ici que tout va changer.
+Zephyra: Maintenant que vous savez où vous mettez les pieds... [wait=1.0]
+Zephyra: L'aventure peut vraiment commencer. Bonne chance !
+
 => END
+
+~ refus
+
+Zephyra: Très bien. Mais ne tardez pas trop... [wait=1.5] le temps joue rarement en notre faveur.
+Zephyra: Alors, vous avez changé d'avis ?
+
+- Oui => introduction
+- Exit => END

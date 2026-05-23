@@ -133,18 +133,18 @@ func apply_dialogue_line() -> void:
 	character_label.visible = not dialogue_line.character.is_empty()
 	character_label.text = tr(dialogue_line.character, "dialogue")
 	var portrait_path = "res://portraits/%s.png" % dialogue_line.character.to_lower()
-	if ResourceLoader.exists(portrait_path):
-		$Balloon/MarginContainer/PanelContainer/MarginContainer/HBoxContainer/Portrait.texture = load(portrait_path)
 	
 		# Déplace le portrait selon le personnage
-		var hbox = $Balloon/MarginContainer/PanelContainer/MarginContainer/HBoxContainer
-		var portrait = $Balloon/MarginContainer/PanelContainer/MarginContainer/HBoxContainer/Portrait
-	
+	var hbox = $Balloon/MarginContainer/PanelContainer/MarginContainer/HBoxContainer
+	var portrait = $Balloon/Portrait
+		
+	if ResourceLoader.exists(portrait_path):
+		$Balloon/Portrait.texture = load(portrait_path)
 		match dialogue_line.character:
 			"Zephyra":
-				hbox.move_child(portrait, 0)  # gauche
+				$Balloon/Portrait.position = Vector2(20, 250)   # gauche
 			"Aziel":
-				hbox.move_child(portrait, hbox.get_child_count() - 1)  # droite
+				$Balloon/Portrait.position = Vector2(900, 250)  # droite
 	dialogue_label.hide()
 	dialogue_label.dialogue_line = dialogue_line
 

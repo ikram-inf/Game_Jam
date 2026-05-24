@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dhrjgdodtih1a"]
+
+[ext_resource type="PackedScene" uid="uid://ckm2h6h0ct4lm" path="res://zephyraSprite.tscn" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://gt4rrmcjly2f" path="res://node_2d.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://ij4u1hjulvhs" path="res://dialogue_balloon.tscn" id="2_h2yge"]
+
+[node name="Main" type="Node2D" unique_id=1155026588]
+
+[node name="ExampleBalloon" parent="." unique_id=1434168376 instance=ExtResource("2_h2yge")]
+
+[node name="CharacterBody2D" parent="." unique_id=1550595919 instance=ExtResource("1_0xm2m")]
+position = Vector2(-332, -266)
+metadata/_edit_group_ = true
+
+[node name="Node2D" parent="." unique_id=328740946 instance=ExtResource("2_0xm2m")]

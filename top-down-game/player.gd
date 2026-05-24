@@ -1,13 +1,24 @@
 extends CharacterBody2D
 
-@export var speed = 200
+@export var speed = 80
 @export var sprint_speed = 350
 @export var dash_speed = 700
 
 func _physics_process(delta):
-
-	var current_speed = speed
-
+	var velocity = Vector2.ZERO
+	
+	if Input.is_action_pressed("ui_right"):
+		velocity.x += 1.0
+	else: if Input.is_action_pressed("ui_left"):
+		velocity.x -= 1.0
+	else: if Input.is_action_pressed("ui_up"):
+		velocity.y += 1.0
+	else: if Input.is_action_pressed("ui_down"):
+		velocity.y -= 1.0
+		
+	move_and_slide()
+	
+	
 	# sprints
 	if Input.is_action_pressed("sprint"):
 		current_speed = sprint_speed

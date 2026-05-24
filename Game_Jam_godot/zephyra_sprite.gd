@@ -1,0 +1,29 @@
+extends CharacterBody2D
+
+# On ajoute une vitesse pour que le personnage ne bouge pas à 1 pixel par seconde
+const SPEED = 150.0
+
+func _physics_process(delta):
+	
+	velocity = Vector2.ZERO 
+	
+	if Input.is_action_pressed("Droite"):
+		velocity.x += 1
+	if Input.is_action_pressed("Gauche"):
+		velocity.x -= 1
+	if Input.is_action_pressed("Avancer"):
+		velocity.y -= 1
+	if Input.is_action_pressed("Reculer"):
+		velocity.y += 1
+	# On normalise la vitesse pour éviter que le perso aille plus vite en diagonale
+	if velocity.length() > 0:
+		velocity = velocity.normalized() * SPEED
+		
+	if velocity == Vector2.ZERO:
+		$AnimationTree.active = false
+	else:
+		$AnimationTree.active = true
+		$AnimationTree.get("parameters/playback").travel("Walk")
+		$AnimationTree.set("parameters/Walk/blend_position", velocity)
+	move_and_slide()
+	

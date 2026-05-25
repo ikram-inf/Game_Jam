@@ -71,6 +71,14 @@ Droite={
 
 locale/translations_pot_files=PackedStringArray("res://intro.dialogue")
 
+[layer_names]
+
+2d_physics/layer_1="Player"
+2d_physics/layer_2="collisionMurs"
+2d_physics/layer_3="collisionMobilierBas"
+2d_physics/layer_4="collisionMobilierHaut"
+2d_physics/layer_5="collisionMobilierTrèsHaut"
+
 [physics]
 
 3d/physics_engine="Jolt Physics"

@@ -3,11 +3,8 @@
 [ext_resource type="Texture2D" uid="uid://ceiokiily4wbe" path="res://sprites/zephyraSpriteSheet.png" id="1_gejr7"]
 [ext_resource type="Script" uid="uid://bmvtygq3fli70" path="res://zephyra_sprite.gd" id="1_p2rfr"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_p2rfr"]
-size = Vector2(24, 30)
-
 [sub_resource type="Animation" id="Animation_p2rfr"]
-length = 0.001
+length = 2.4333334
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -203,12 +200,15 @@ states/Walk/node = SubResource("AnimationNodeBlendSpace2D_1r53u")
 states/Walk/position = Vector2(523.6, 112)
 transitions = ["Start", "Walk", SubResource("AnimationNodeStateMachineTransition_u3rnl")]
 
-[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1550595919]
-script = ExtResource("1_p2rfr")
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_p2rfr"]
+radius = 4.0
+height = 18.0
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=606320970]
-position = Vector2(571, 320)
-shape = SubResource("RectangleShape2D_p2rfr")
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1550595919]
+y_sort_enabled = true
+position = Vector2(-20, 15)
+collision_mask = 30
+script = ExtResource("1_p2rfr")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1711356655]
 position = Vector2(571, 320)
@@ -222,3 +222,7 @@ libraries/ = SubResource("AnimationLibrary_e0p4j")
 tree_root = SubResource("AnimationNodeStateMachine_ah76j")
 anim_player = NodePath("../AnimationPlayer")
 parameters/Walk/blend_position = Vector2(-0.06661117, 0.689394)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=606320970]
+position = Vector2(571, 326)
+shape = SubResource("CapsuleShape2D_p2rfr")

@@ -255,26 +255,6 @@ text = "Character"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Portrait" type="TextureRect" parent="Balloon" unique_id=477565768]
-custom_minimum_size = Vector2(150, 150)
-layout_mode = 1
-anchors_preset = -1
-offset_left = 75.0
-offset_top = -37.0
-offset_right = 513.0
-offset_bottom = 536.0
-expand_mode = 3
-stretch_mode = 5
-
-[node name="Expression" type="TextureRect" parent="Balloon/Portrait" unique_id=1047894876]
-custom_minimum_size = Vector2(150, 150)
-layout_mode = 1
-anchors_preset = -1
-offset_right = 438.0
-offset_bottom = 573.0
-expand_mode = 3
-stretch_mode = 5
-
 [node name="MarginContainer" type="MarginContainer" parent="Balloon" unique_id=1011109179]
 visible = false
 layout_mode = 1

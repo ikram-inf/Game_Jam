@@ -132,30 +132,11 @@ shadow_color = Color(0, 0.16078432, 0.17254902, 0.14901961)
 [node name="ExampleBalloon" type="CanvasLayer" unique_id=1434168376]
 layer = 100
 script = ExtResource("1_hva3j")
-
-[node name="Portrait" type="TextureRect" parent="." unique_id=477565768]
-clip_contents = true
-custom_minimum_size = Vector2(150, 150)
-anchors_preset = -1
-anchor_top = -5.701
-offset_left = 115.0
-offset_top = 1541.27
-offset_right = 291.0
-offset_bottom = 294.0
-grow_vertical = 2
-localize_numeral_system = false
-expand_mode = 3
-stretch_mode = 5
-
-[node name="Expression" type="TextureRect" parent="Portrait" unique_id=296099719]
-clip_contents = true
-custom_minimum_size = Vector2(150, 150)
-layout_mode = 0
-offset_right = 176.0
-offset_bottom = 292.0
-localize_numeral_system = false
-expand_mode = 3
-stretch_mode = 5
+start_from_title = null
+auto_start = null
+will_block_other_input = null
+next_action = null
+skip_action = null
 
 [node name="Balloon" type="Control" parent="." unique_id=359403728]
 unique_name_in_owner = true

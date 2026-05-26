@@ -143,10 +143,16 @@ func apply_dialogue_line() -> void:
 		"Zephyra":
 			$Portrait.position = Vector2(0, 0)
 		"Aziel":
-			$Portrait.position = Vector2(900, 250)
-
+			$Portrait.position = Vector2(200, 0)
+			
 	# Expression par défaut
 	var expression_path = "res://portraits/%s/zephyraExpressions/ZephyraENormal.png" % dialogue_line.character
+
+	match dialogue_line.character:
+		"Zephyra":
+			expression_path = "res://portraits/Zephyra/zephyraExpressions/ZephyraENormal.png"
+		"Aziel":
+			expression_path = "res://portraits/aziel.png"
 	if ResourceLoader.exists(expression_path):
 		$Portrait/Expression.texture = load(expression_path)
 

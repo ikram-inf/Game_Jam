@@ -200,9 +200,8 @@ states/Walk/node = SubResource("AnimationNodeBlendSpace2D_1r53u")
 states/Walk/position = Vector2(523.6, 112)
 transitions = ["Start", "Walk", SubResource("AnimationNodeStateMachineTransition_u3rnl")]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_p2rfr"]
-radius = 4.0
-height = 18.0
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p2rfr"]
+size = Vector2(18, 19)
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=1550595919]
 y_sort_enabled = true
@@ -224,5 +223,5 @@ anim_player = NodePath("../AnimationPlayer")
 parameters/Walk/blend_position = Vector2(-0.06661117, 0.689394)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=606320970]
-position = Vector2(571, 326)
-shape = SubResource("CapsuleShape2D_p2rfr")
+position = Vector2(571, 325.5)
+shape = SubResource("RectangleShape2D_p2rfr")

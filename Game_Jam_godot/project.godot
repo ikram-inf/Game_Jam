@@ -79,6 +79,7 @@ locale/translations_pot_files=PackedStringArray("res://intro.dialogue")
 2d_physics/layer_3="collisionMobilierBas"
 2d_physics/layer_4="collisionMobilierHaut"
 2d_physics/layer_5="collisionMobilierTrèsHaut"
+2d_physics/layer_6="collisionDernierNiveau"
 
 [physics]
 

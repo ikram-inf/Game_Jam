@@ -20,12 +20,10 @@ position = Vector2(1, 54)
 metadata/_edit_group_ = true
 
 [node name="Corridors" parent="." unique_id=1806354436 instance=ExtResource("4_lquwl")]
-position = Vector2(-240, 645)
-metadata/_edit_group_ = true
+position = Vector2(-1419, 1139)
 
 [node name="HrDepartment" parent="." unique_id=910620733 instance=ExtResource("10_efxa6")]
-position = Vector2(-766, 2473)
-metadata/_edit_group_ = true
+position = Vector2(-731, 3409)
 
 [node name="CharacterBody2D" parent="." unique_id=1550595919 instance=ExtResource("1_0xm2m")]
 position = Vector2(-792, 416.99994)

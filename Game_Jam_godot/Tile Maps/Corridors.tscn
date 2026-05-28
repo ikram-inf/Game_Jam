@@ -1,8 +1,3 @@
-<<<<<<< Updated upstream
-[gd_scene format=3 uid="uid://cibyp0stf3n6s"]
-
-[node name="Corridors" type="Node2D" unique_id=1806354436]
-=======
 [gd_scene format=4 uid="uid://cibyp0stf3n6s"]
 
 [ext_resource type="Texture2D" uid="uid://u7d6n01iev4y" path="res://Tile Maps/Sprites/Laboratory 32x32/vectoraith_tileset_interior_laboratory_MAIN_ATLAS_32x32.png" id="1_xq15k"]
@@ -15807,4 +15802,3 @@ tile_set = SubResource("TileSet_m3hbs")
 z_index = 1
 tile_map_data = PackedByteArray("AAD+/wsABQALABcAAAD+/wwABQALABgAAAAdAAoABQACAA4AAAAcAAsABQABAA8AAAAdAAsABQACAA8AAAAeAAwABQABAA8AAAAfAAwABQACAA8AAAAfAAsABQACAA4AAAD9/wsABAAAAAEAAAAeAAoABgASAAUAAAAeAAsABgASAAYAAAAyAAsABQAKAB4AAAAyAAwABQAKAB8AAAAzAAsABQALAB4AAAAzAAwABQALAB8AAAA0AAsABQAMAB4AAAA0AAwABQAMAB8AAABMAAwAAAAFACMAAABOAAwAAAAHACIAAABQAAwAAAAHACEAAABMAAUAAAAAACkAAABNAAUAAAABACkAAABMAAQAAAAAACgAAABNAAQAAAABACgAAABRAAUAAAAEACAAAAA=")
 tile_set = SubResource("TileSet_nmpit")
->>>>>>> Stashed changes

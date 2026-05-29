@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 # On ajoute une vitesse pour que le personnage ne bouge pas à 1 pixel par seconde
-const SPEED = 150.0
+var SPEED = 150.0
 
 func _physics_process(delta):
 	
@@ -15,6 +15,10 @@ func _physics_process(delta):
 		velocity.y -= 1
 	if Input.is_action_pressed("Reculer"):
 		velocity.y += 1
+	if Input.is_action_pressed("Sprint"):
+		SPEED = 400.0
+	else:
+		SPEED = 150.0
 	# On normalise la vitesse pour éviter que le perso aille plus vite en diagonale
 	if velocity.length() > 0:
 		velocity = velocity.normalized() * SPEED

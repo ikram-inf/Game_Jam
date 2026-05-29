@@ -1,28 +1,35 @@
 ~ start
 
-Zephyra: Bonjour, je m'appelle Zephyra.
-Zephyra: Êtes-vous prêt à commencer l'aventure ? [#mood=clindoeil]
+Zephyra: Hmm... [wait=1.0] Et si je mélangeais de l'alizarine et de l'indigotine... [#mood=reflexion]
+Zephyra: Ça pourrait donner un joli rendu. [#mood=dubitative]
+Zephyra: Mais avant il faut que je récupère de l'acide tannique. [#mood=serieuse]
+Zephyra: Afin de fixer et protéger la fibre naturelle avant l'utilisation de l'acide acétique pour ajuster le pH. [#mood=parle1]
+Zephyra: Le pH ne doit pas dépasser 6,5. [#mood=serieuse]
+Zephyra: Et il faut que je réalise la préparation sous environnement stérile. [#mood=serieuse]
+Zephyra: Ça fait des mois que j'ai préparé ce protocole... [wait=1.5] il ne faut pas que je me loupe. [#mood=soupir]
+Zephyra: Mon carnet d'expérimentation est presque complet... [wait=1.0] [#mood=reflexion]
+Zephyra: Et surtout, le moindre faux pas pourrait rendre tout ce travail obsolète. [#mood=serieuse]
+Zephyra: Où en étais-je... [wait=1.0] ah oui. [#mood=reflexion]
+Zephyra: Je pourrais remplacer l'acide citrique par de l'acide tartrique, ça agressera moins le tissu. [#mood=dubitative]
+Zephyra: Je peux maintenant mélanger le tout avec l'agitateur magnétique. [#mood=explique]
+Zephyra: Et ensuite récupérer la substance dans une fiole jaugée. [#mood=explique]
 
-- Oui => introduction
-- Non => refus
-- Exit => END
+*Toc Toc*
 
-~ introduction
+Zephyra: Qui ça pourrait bien être... [wait=1.0] [#mood=dubitative]
 
-Zephyra: Alors accrochez-vous bien...[wait=1.0] Bienvenue à Calystria. [#mood=explique]
-Zephyra: Cette ville, c'est mon terrain. C'est ici que je vis, que je travaille... [wait=1.5] et que tout a commencé. [#mood=rougit]
-Zephyra: Je suis scientifique dans une entreprise spécialisée dans la coloration de textiles, prénommée Ecolyne. 
-Zephyra: Mais ne vous y trompez pas... [wait=1.0] derrière les apparences, les choses sont loin d'être aussi simples qu'elles en ont l'air.
-Zephyra: En ce moment, nous sommes dans mon laboratoire. C'est ici que tout se passe. C'est ici que tout va changer.
-Zephyra: Maintenant que vous savez où vous mettez les pieds... [wait=1.0]
-Zephyra: L'aventure peut vraiment commencer. Bonne chance !
+[La porte s'ouvre]
+
+Zephyra: Je n'ai même pas le temps de répondre que la porte est déjà ouverte... [#mood=coupee]
+Supérieur: Bonjour Zephyra.
+Zephyra: Bonjour Monsieur Cézanne, que me vaut l'honneur de votre visite ? [#mood=surprise]
+Supérieur: Je suis venu faire visiter les locaux à un partenaire. Voici Aziel Ricus.
+Supérieur: Il est ici afin de faire l'état des lieux et vous poser quelques questions.
+
+*Bip Bip*
+
+Supérieur: Excusez-moi, c'est une affaire urgente, je dois vous laisser.
+Zephyra: Des heures... [wait=0.5] des mois de travail... [wait=0.5] ruinés par une visite non annoncée... [#mood=coupee]
+Zephyra: Mais maintenant qu'il est là... [wait=1.0] autant voir ce qu'il veut. [#mood=dubitative]
 
 => END
-
-~ refus
-
-Zephyra: Très bien. Mais ne tardez pas trop... [wait=1.5] le temps joue rarement en notre faveur.
-Zephyra: Alors, vous avez changé d'avis ?
-
-- Oui => introduction
-- Exit => END

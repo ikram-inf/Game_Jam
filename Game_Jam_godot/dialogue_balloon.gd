@@ -132,26 +132,83 @@ func apply_dialogue_line() -> void:
 
 	character_label.visible = not dialogue_line.character.is_empty()
 	character_label.text = tr(dialogue_line.character, "dialogue")
-	var portrait_path = "res://portraits/%s.png" % dialogue_line.character.to_lower()
+
+	# Corps/pose
+	var portrait_path = "res://portraits/%s/zephyra/ZephyraPose1.png" % dialogue_line.character
 	if ResourceLoader.exists(portrait_path):
-		$Balloon/MarginContainer/PanelContainer/MarginContainer/HBoxContainer/Portrait.texture = load(portrait_path)
-	
-		# Déplace le portrait selon le personnage
-		var hbox = $Balloon/MarginContainer/PanelContainer/MarginContainer/HBoxContainer
-		var portrait = $Balloon/MarginContainer/PanelContainer/MarginContainer/HBoxContainer/Portrait
-	
-		match dialogue_line.character:
-			"Zephyra":
-				hbox.move_child(portrait, 0)  # gauche
-			"Aziel":
-				hbox.move_child(portrait, hbox.get_child_count() - 1)  # droite
+		$Portrait.texture = load(portrait_path)
+
+	# Position selon le personnage
+	match dialogue_line.character:
+		"Zephyra":
+			$Portrait.position = Vector2(0, 0)
+		"Aziel":
+			$Portrait.position = Vector2(200, 0)
+			
+	# Expression par défaut
+	var expression_path = "res://portraits/%s/zephyraExpressions/ZephyraENormal.png" % dialogue_line.character
+
+	match dialogue_line.character:
+		"Zephyra":
+			expression_path = "res://portraits/Zephyra/zephyraExpressions/ZephyraENormal.png"
+		"Aziel":
+			expression_path = "res://portraits/aziel.png"
+	if ResourceLoader.exists(expression_path):
+		$Portrait/Expression.texture = load(expression_path)
+
+	# Changer l'expression selon les tags
+	match dialogue_line.get_tag_value("mood"):
+		"clindoeil":
+			$Portrait/Expression.texture = load("res://portraits/Zephyra/zephyraExpressions/ZephyraEClinDoeil.png")
+		"contente":
+			$Portrait/Expression.texture = load("res://portraits/Zephyra/zephyraExpressions/ZephyraEContente.png")
+		"coupee":
+			$Portrait/Expression.texture = load("res://portraits/Zephyra/zephyraExpressions/ZephyraECoupee.png")
+		"coupeecourt":
+			$Portrait/Expression.texture = load("res://portraits/Zephyra/zephyraExpressions/ZephyraECoupeeCourt.png")
+		"dubitative":
+			$Portrait/Expression.texture = load("res://portraits/Zephyra/zephyraExpressions/ZephyraEDubitative.png")
+		"embarassee2":
+			$Portrait/Expression.texture = load("res://portraits/Zephyra/zephyraExpressions/ZephyraEEmbarassee2.png")
+		"embarassee":
+			$Portrait/Expression.texture = load("res://portraits/Zephyra/zephyraExpressions/ZephyraEEmbarassee.png")
+		"explique":
+			$Portrait/Expression.texture = load("res://portraits/Zephyra/zephyraExpressions/ZephyraEExplique.png")
+		"normal":
+			$Portrait/Expression.texture = load("res://portraits/Zephyra/zephyraExpressions/ZephyraENormal.png")
+		"normalsourire":
+			$Portrait/Expression.texture = load("res://portraits/Zephyra/zephyraExpressions/ZephyraENormalSourire.png")
+		"parle1":
+			$Portrait/Expression.texture = load("res://portraits/Zephyra/zephyraExpressions/ZephyraEParle1.png")
+		"parle2":
+			$Portrait/Expression.texture = load("res://portraits/Zephyra/zephyraExpressions/ZephyraEParle2.png")
+		"reflexion":
+			$Portrait/Expression.texture = load("res://portraits/Zephyra/zephyraExpressions/ZephyraEReflexion.png")
+		"regardmesquin":
+			$Portrait/Expression.texture = load("res://portraits/Zephyra/zephyraExpressions/ZephyraERegardMesquin.png")
+		"rougit":
+			$Portrait/Expression.texture = load("res://portraits/Zephyra/zephyraExpressions/ZephyraERougit.png")
+		"serieuse":
+			$Portrait/Expression.texture = load("res://portraits/Zephyra/zephyraExpressions/ZephyraESerieuse.png")
+		"soupir":
+			$Portrait/Expression.texture = load("res://portraits/Zephyra/zephyraExpressions/ZephyraESoupir.png")
+		"sourire":
+			$Portrait/Expression.texture = load("res://portraits/Zephyra/zephyraExpressions/ZephyraESourire.png")
+		"souriredents":
+			$Portrait/Expression.texture = load("res://portraits/Zephyra/zephyraExpressions/ZephyraESourireDents.png")
+		"sourireyeuxfermes":
+			$Portrait/Expression.texture = load("res://portraits/Zephyra/zephyraExpressions/ZephyraESourireYeuxFermes.png")
+		"surprise":
+			$Portrait/Expression.texture = load("res://portraits/Zephyra/zephyraExpressions/ZephyraESurprise.png")
+		"yeuxfermes":
+			$Portrait/Expression.texture = load("res://portraits/Zephyra/zephyraExpressions/ZephyraEYeuxFermes.png")
+
 	dialogue_label.hide()
 	dialogue_label.dialogue_line = dialogue_line
 
 	responses_menu.hide()
 	responses_menu.responses = dialogue_line.responses
 
-	# Show our balloon
 	balloon.show()
 	will_hide_balloon = false
 
@@ -160,7 +217,6 @@ func apply_dialogue_line() -> void:
 		dialogue_label.type_out()
 		await dialogue_label.finished_typing
 
-	# Wait for next line
 	if dialogue_line.has_tag("voice"):
 		audio_stream_player.stream = load(dialogue_line.get_tag_value("voice"))
 		audio_stream_player.play()

@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://cca536058cf0r" path="res://Tile Maps/Reception.tscn" id="6_272bh"]
 [ext_resource type="PackedScene" uid="uid://e8rfvw11xo2n" path="res://Tile Maps/DevantEcolyne.tscn" id="7_5vw27"]
 [ext_resource type="Texture2D" uid="uid://byaepjde2gaxw" path="res://Tile Maps/Sprites/Laboratory 32x32/Room_Builder_Floors_32x32.png" id="6_dg77c"]
+[ext_resource type="PackedScene" uid="uid://e8rfvw11xo2n" path="res://Tile Maps/DevantEcolyne.tscn" id="7_5vw27"]
 [ext_resource type="Texture2D" uid="uid://cq7vrpi22moqu" path="res://Tile Maps/Sprites/Laboratory 32x32/19_Hospital_32x32.png" id="7_ycdy4"]
 [ext_resource type="Texture2D" uid="uid://dqf8i3j8sf6o1" path="res://Tile Maps/Sprites/Laboratory 32x32/tilesethospital-4.png" id="8_w48qg"]
 [ext_resource type="Texture2D" uid="uid://qp8ujxwyam5h" path="res://Tile Maps/Sprites/Laboratory 32x32/Tileset_32x32_19.png" id="9_vivmo"]
@@ -3770,10 +3771,10 @@ tile_map_data = PackedByteArray("AADaAN3/AgAJABIAAADaAN7/AgAJABIAAADaAN//AgAJABI
 tile_set = SubResource("TileSet_1u8w0")
 
 [node name="DevantEcolyne" parent="." unique_id=2058702724 instance=ExtResource("7_5vw27")]
-position = Vector2(3014, -769)
+position = Vector2(1818, -903)
 
 [node name="CharacterBody2D" parent="." unique_id=1550595919 instance=ExtResource("1_0xm2m")]
-position = Vector2(2701, -971)
+position = Vector2(1505.0001, -1105)
 scale = Vector2(1.75, 1.75)
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1091947337]

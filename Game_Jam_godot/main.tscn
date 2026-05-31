@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://ij4u1hjulvhs" path="res://dialogue_balloon.tscn" id="2_h2yge"]
 [ext_resource type="PackedScene" uid="uid://dwv37feb50t4t" path="res://Tile Maps/Lab.tscn" id="3_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://cibyp0stf3n6s" path="res://Tile Maps/Corridors.tscn" id="4_lquwl"]
+[ext_resource type="PackedScene" uid="uid://cca536058cf0r" path="res://Tile Maps/Reception.tscn" id="6_272bh"]
 [ext_resource type="PackedScene" uid="uid://b46fwbuxgn2un" path="res://Tile Maps/HRDepartment.tscn" id="10_efxa6"]
 
 [node name="Main" type="Node2D" unique_id=1155026588]
@@ -14,10 +15,10 @@ position = Vector2(530, 191)
 visible = false
 
 [node name="DialogueLauncher" parent="." unique_id=328740946 instance=ExtResource("2_0xm2m")]
+visible = false
 
 [node name="Lab" parent="." unique_id=789308680 instance=ExtResource("3_1bvp3")]
 position = Vector2(1, 54)
-metadata/_edit_group_ = true
 
 [node name="Corridors" parent="." unique_id=1806354436 instance=ExtResource("4_lquwl")]
 position = Vector2(-1419, 1139)
@@ -25,8 +26,12 @@ position = Vector2(-1419, 1139)
 [node name="HrDepartment" parent="." unique_id=910620733 instance=ExtResource("10_efxa6")]
 position = Vector2(-731, 3409)
 
+[node name="Reception" parent="." unique_id=366793781 instance=ExtResource("6_272bh")]
+position = Vector2(3354, 95)
+metadata/_edit_group_ = true
+
 [node name="CharacterBody2D" parent="." unique_id=1550595919 instance=ExtResource("1_0xm2m")]
-position = Vector2(-792, 416.99994)
+position = Vector2(2104, 378.99997)
 scale = Vector2(1.75, 1.75)
 metadata/_edit_group_ = true
 

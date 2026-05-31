@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://ij4u1hjulvhs" path="res://dialogue_balloon.tscn" id="2_h2yge"]
 [ext_resource type="PackedScene" uid="uid://dwv37feb50t4t" path="res://Tile Maps/Lab.tscn" id="3_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://cibyp0stf3n6s" path="res://Tile Maps/Corridors.tscn" id="4_lquwl"]
+[ext_resource type="PackedScene" uid="uid://cca536058cf0r" path="res://Tile Maps/Reception.tscn" id="6_272bh"]
 [ext_resource type="Texture2D" uid="uid://byaepjde2gaxw" path="res://Tile Maps/Sprites/Laboratory 32x32/Room_Builder_Floors_32x32.png" id="6_dg77c"]
 [ext_resource type="Texture2D" uid="uid://cq7vrpi22moqu" path="res://Tile Maps/Sprites/Laboratory 32x32/19_Hospital_32x32.png" id="7_ycdy4"]
 [ext_resource type="Texture2D" uid="uid://dqf8i3j8sf6o1" path="res://Tile Maps/Sprites/Laboratory 32x32/tilesethospital-4.png" id="8_w48qg"]
@@ -3730,6 +3731,9 @@ position = Vector2(-1419, 1139)
 
 [node name="HrDepartment" parent="." unique_id=910620733 instance=ExtResource("10_efxa6")]
 position = Vector2(-731, 3409)
+
+[node name="Reception" parent="." unique_id=366793781 instance=ExtResource("6_272bh")]
+position = Vector2(-755, 5618)
 
 [node name="HospitalInterior" type="Node2D" parent="." unique_id=1011319548]
 position = Vector2(-1, 0)

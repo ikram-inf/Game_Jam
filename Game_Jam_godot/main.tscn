@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://ij4u1hjulvhs" path="res://dialogue_balloon.tscn" id="2_h2yge"]
 [ext_resource type="PackedScene" uid="uid://dwv37feb50t4t" path="res://Tile Maps/Lab.tscn" id="3_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://cibyp0stf3n6s" path="res://Tile Maps/Corridors.tscn" id="4_lquwl"]
+[ext_resource type="PackedScene" uid="uid://o5bhu50nlg5f" path="res://Tile Maps/Calystria/Rue_Commerciale.tscn" id="7_272bh"]
 [ext_resource type="PackedScene" uid="uid://b46fwbuxgn2un" path="res://Tile Maps/HRDepartment.tscn" id="10_efxa6"]
 
 [node name="Main" type="Node2D" unique_id=1155026588]
@@ -25,12 +26,20 @@ position = Vector2(-1419, 1139)
 [node name="HrDepartment" parent="." unique_id=910620733 instance=ExtResource("10_efxa6")]
 position = Vector2(-731, 3409)
 
+[node name="Rue_Commerciale" parent="." unique_id=1907600824 instance=ExtResource("7_272bh")]
+position = Vector2(-1223, -35)
+
+[node name="District_Gouvernemental" type="Node2D" parent="." unique_id=542401091]
+visible = false
+
+[node name="TileMapLayer" type="TileMapLayer" parent="District_Gouvernemental" unique_id=1310021361]
+visible = false
+
 [node name="CharacterBody2D" parent="." unique_id=1550595919 instance=ExtResource("1_0xm2m")]
-position = Vector2(-792, 416.99994)
+position = Vector2(-2043.0002, -418.00006)
 scale = Vector2(1.75, 1.75)
-metadata/_edit_group_ = true
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1091947337]
-position = Vector2(570, 320)
+position = Vector2(569.7143, 329.7143)
 zoom = Vector2(0.6, 0.6)
 metadata/_edit_group_ = true

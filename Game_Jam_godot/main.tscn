@@ -5,11 +5,14 @@
 [ext_resource type="PackedScene" uid="uid://ij4u1hjulvhs" path="res://dialogue_balloon.tscn" id="2_h2yge"]
 [ext_resource type="PackedScene" uid="uid://dwv37feb50t4t" path="res://Tile Maps/Lab.tscn" id="3_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://cibyp0stf3n6s" path="res://Tile Maps/Corridors.tscn" id="4_lquwl"]
-[ext_resource type="PackedScene" uid="uid://o5bhu50nlg5f" path="res://Tile Maps/Calystria/Rue_Commerciale.tscn" id="7_272bh"]
 [ext_resource type="PackedScene" uid="uid://cca536058cf0r" path="res://Tile Maps/Reception.tscn" id="6_272bh"]
 [ext_resource type="PackedScene" uid="uid://e8rfvw11xo2n" path="res://Tile Maps/DevantEcolyne.tscn" id="7_5vw27"]
+[ext_resource type="PackedScene" uid="uid://o5bhu50nlg5f" path="res://Tile Maps/Calystria/Rue_Commerciale.tscn" id="7_272bh"]
 [ext_resource type="PackedScene" uid="uid://bdkdlw8jv7d48" path="res://Tile Maps/hospital_interior.tscn" id="7_kek77"]
 [ext_resource type="PackedScene" uid="uid://b46fwbuxgn2un" path="res://Tile Maps/HRDepartment.tscn" id="10_efxa6"]
+[ext_resource type="AudioStream" uid="uid://cplvdk4fqrawk" path="res://musique/musique_pour_quand_le_joueur_réfléchis.mp3" id="11_ycdy4"]
+[ext_resource type="AudioStream" uid="uid://bwjwl05wdi3d" path="res://musique/mussique_a_mettre_pdnt_quete.mp3" id="12_w48qg"]
+[ext_resource type="AudioStream" uid="uid://krj7odmtkxnl" path="res://musique/quand_joueur_gagne_level.wav" id="13_vivmo"]
 
 [node name="Main" type="Node2D" unique_id=1155026588]
 position = Vector2(530, 191)
@@ -45,6 +48,11 @@ visible = false
 [node name="CharacterBody2D" parent="." unique_id=1550595919 instance=ExtResource("1_0xm2m")]
 position = Vector2(-2043.0002, -418.00006)
 scale = Vector2(1.75, 1.75)
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1091947337]
+position = Vector2(569.7143, 329.7143)
+zoom = Vector2(0.6, 0.6)
+
 [node name="Reception" parent="." unique_id=366793781 instance=ExtResource("6_272bh")]
 visible = false
 position = Vector2(-755, 5618)
@@ -56,11 +64,16 @@ position = Vector2(-71, -179)
 visible = false
 position = Vector2(1863, -918)
 
-[node name="CharacterBody2D" parent="." unique_id=1550595919 instance=ExtResource("1_0xm2m")]
+[node name="CharacterBody2D2" parent="." unique_id=1294696357 instance=ExtResource("1_0xm2m")]
 position = Vector2(3197, -903.00006)
 scale = Vector2(1.75, 1.75)
 collision_mask = 31
 
-[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1091947337]
-position = Vector2(569.7143, 329.7143)
-zoom = Vector2(0.6, 0.6)
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=587704404]
+stream = ExtResource("11_ycdy4")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="AudioStreamPlayer" unique_id=1365027272]
+stream = ExtResource("12_w48qg")
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="AudioStreamPlayer" unique_id=1693751141]
+stream = ExtResource("13_vivmo")

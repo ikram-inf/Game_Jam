@@ -15,22 +15,7 @@
 [ext_resource type="Texture2D" uid="uid://b8do0f3y3itr6" path="res://Backgrounds/background 3/3.png" id="12_31tk5"]
 [ext_resource type="Texture2D" uid="uid://b1iytljvowh0b" path="res://Backgrounds/background 3/4.png" id="13_r3tid"]
 [ext_resource type="Texture2D" uid="uid://ki87obxydf66" path="res://fonts/Noxanubis/logoFINAL.png" id="14_uufi3"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x5j2q"]
-bg_color = Color(0.3137255, 0.25490198, 0.8039216, 0.6039216)
-border_width_left = 1
-border_width_top = 1
-border_width_right = 1
-border_width_bottom = 5
-border_color = Color(0.39215687, 0.9019608, 0.9411765, 1)
-border_blend = true
-corner_radius_top_left = 5
-corner_radius_top_right = 5
-corner_radius_bottom_right = 5
-corner_radius_bottom_left = 5
-shadow_color = Color(0, 0, 0, 0.39215687)
-shadow_size = 2
-shadow_offset = Vector2(2, 2)
+[ext_resource type="StyleBox" uid="uid://bdyrukedbp2hu" path="res://styles/buttonNormalStyle.tres" id="16_a8nsd"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a8nsd"]
 bg_color = Color(0.046915956, 0.19304511, 0.20579302, 0.39215687)
@@ -240,7 +225,7 @@ theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
 theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("1_0s3ca")
 theme_override_font_sizes/font_size = 11
-theme_override_styles/normal = SubResource("StyleBoxFlat_x5j2q")
+theme_override_styles/normal = ExtResource("16_a8nsd")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_a8nsd")
 theme_override_styles/hover = SubResource("StyleBoxFlat_sn077")
 theme_override_styles/focus = SubResource("StyleBoxFlat_sn077")
@@ -266,7 +251,7 @@ theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
 theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("1_0s3ca")
 theme_override_font_sizes/font_size = 11
-theme_override_styles/normal = SubResource("StyleBoxFlat_x5j2q")
+theme_override_styles/normal = ExtResource("16_a8nsd")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_a8nsd")
 theme_override_styles/hover = SubResource("StyleBoxFlat_sn077")
 theme_override_styles/focus = SubResource("StyleBoxFlat_sn077")
@@ -292,7 +277,7 @@ theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
 theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("1_0s3ca")
 theme_override_font_sizes/font_size = 11
-theme_override_styles/normal = SubResource("StyleBoxFlat_x5j2q")
+theme_override_styles/normal = ExtResource("16_a8nsd")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_a8nsd")
 theme_override_styles/hover = SubResource("StyleBoxFlat_sn077")
 theme_override_styles/focus = SubResource("StyleBoxFlat_sn077")
@@ -319,7 +304,7 @@ theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
 theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("1_0s3ca")
 theme_override_font_sizes/font_size = 11
-theme_override_styles/normal = SubResource("StyleBoxFlat_x5j2q")
+theme_override_styles/normal = ExtResource("16_a8nsd")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_a8nsd")
 theme_override_styles/hover = SubResource("StyleBoxFlat_sn077")
 theme_override_styles/focus = SubResource("StyleBoxFlat_sn077")

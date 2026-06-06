@@ -1,0 +1,328 @@
+[gd_scene format=3 uid="uid://c60sw20wp14em"]
+
+[ext_resource type="FontFile" uid="uid://ii3qdyrifj4" path="res://fonts/dogica/dogicapixel.ttf" id="1_0s3ca"]
+[ext_resource type="Script" uid="uid://cegki0xxflj5k" path="res://ui-ux/main_menu.gd" id="1_shw5x"]
+[ext_resource type="Texture2D" uid="uid://b4o42n7p5dtf3" path="res://Backgrounds/background 1/1.png" id="2_uufi3"]
+[ext_resource type="Texture2D" uid="uid://b1qhq7p0gtdml" path="res://Backgrounds/background 1/2.png" id="3_a8nsd"]
+[ext_resource type="Texture2D" uid="uid://daj1ourr2lv7p" path="res://Backgrounds/background 1/3.png" id="4_v4ac4"]
+[ext_resource type="Texture2D" uid="uid://uew4cmnltvtt" path="res://Backgrounds/background 1/4.png" id="5_pmjgp"]
+[ext_resource type="Texture2D" uid="uid://32887g6s7yhc" path="res://Backgrounds/background 2/1.png" id="6_sopi6"]
+[ext_resource type="Texture2D" uid="uid://moghqg8xubno" path="res://Backgrounds/background 2/2.png" id="7_sfo6q"]
+[ext_resource type="Texture2D" uid="uid://c2d0iljjwp01s" path="res://Backgrounds/background 2/3.png" id="8_ddlnw"]
+[ext_resource type="Texture2D" uid="uid://d3njc1erx3oo7" path="res://Backgrounds/background 2/4.png" id="9_v8l73"]
+[ext_resource type="Texture2D" uid="uid://k0raorq7b6w1" path="res://Backgrounds/background 3/1.png" id="10_lfjvt"]
+[ext_resource type="Texture2D" uid="uid://de7465647okew" path="res://Backgrounds/background 3/2.png" id="11_fjwuv"]
+[ext_resource type="Texture2D" uid="uid://b8do0f3y3itr6" path="res://Backgrounds/background 3/3.png" id="12_31tk5"]
+[ext_resource type="Texture2D" uid="uid://b1iytljvowh0b" path="res://Backgrounds/background 3/4.png" id="13_r3tid"]
+[ext_resource type="Texture2D" uid="uid://ki87obxydf66" path="res://fonts/Noxanubis/logoFINAL.png" id="14_uufi3"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x5j2q"]
+bg_color = Color(0.3137255, 0.25490198, 0.8039216, 0.6039216)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 5
+border_color = Color(0.39215687, 0.9019608, 0.9411765, 1)
+border_blend = true
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+shadow_color = Color(0, 0, 0, 0.39215687)
+shadow_size = 2
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a8nsd"]
+bg_color = Color(0.046915956, 0.19304511, 0.20579302, 0.39215687)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+shadow_color = Color(0, 0, 0, 0.3137255)
+shadow_size = 1
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sn077"]
+bg_color = Color(0.39215687, 0.8235294, 0.8627451, 0.39215687)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.47272015, 0.8224613, 0.8446363, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+shadow_color = Color(0, 0.16078432, 0.17254902, 0.14901961)
+
+[node name="MainMenu" type="Control" unique_id=1523265872]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_shw5x")
+
+[node name="ParallaxBackground - JOUR" type="ParallaxBackground" parent="." unique_id=420276677]
+
+[node name="Ciel" type="ParallaxLayer" parent="ParallaxBackground - JOUR" unique_id=992264286]
+motion_scale = Vector2(0.1, 0.1)
+motion_mirroring = Vector2(1440, 0)
+
+[node name="TextureRect" type="TextureRect" parent="ParallaxBackground - JOUR/Ciel" unique_id=465925070]
+texture_repeat = 2
+offset_right = 1440.0
+offset_bottom = 270.0
+texture = ExtResource("2_uufi3")
+expand_mode = 2
+stretch_mode = 1
+
+[node name="Bâtiments arrière" type="ParallaxLayer" parent="ParallaxBackground - JOUR" unique_id=1177662878]
+motion_scale = Vector2(0.3, 0.3)
+motion_mirroring = Vector2(1440, 0)
+
+[node name="TextureRect" type="TextureRect" parent="ParallaxBackground - JOUR/Bâtiments arrière" unique_id=1499326088]
+texture_repeat = 2
+offset_right = 1440.0
+offset_bottom = 270.0
+texture = ExtResource("3_a8nsd")
+expand_mode = 2
+stretch_mode = 1
+
+[node name="Bâtiments" type="ParallaxLayer" parent="ParallaxBackground - JOUR" unique_id=126045441]
+motion_scale = Vector2(0.6, 0.6)
+motion_mirroring = Vector2(1440, 0)
+
+[node name="TextureRect" type="TextureRect" parent="ParallaxBackground - JOUR/Bâtiments" unique_id=183811670]
+texture_repeat = 2
+offset_right = 1376.0
+offset_bottom = 270.0
+texture = ExtResource("4_v4ac4")
+expand_mode = 2
+stretch_mode = 1
+
+[node name="Bâtiments avant" type="ParallaxLayer" parent="ParallaxBackground - JOUR" unique_id=2140214138]
+motion_mirroring = Vector2(1440, 0)
+
+[node name="TextureRect" type="TextureRect" parent="ParallaxBackground - JOUR/Bâtiments avant" unique_id=12029166]
+texture_repeat = 2
+offset_right = 1440.0
+offset_bottom = 270.0
+texture = ExtResource("5_pmjgp")
+expand_mode = 2
+stretch_mode = 1
+
+[node name="ParallaxBackground - AUBE_CREPUSCULE" type="ParallaxBackground" parent="." unique_id=942666317]
+
+[node name="Ciel" type="ParallaxLayer" parent="ParallaxBackground - AUBE_CREPUSCULE" unique_id=1410811559]
+motion_scale = Vector2(0.1, 0.1)
+motion_mirroring = Vector2(1440, 0)
+
+[node name="TextureRect" type="TextureRect" parent="ParallaxBackground - AUBE_CREPUSCULE/Ciel" unique_id=404583231]
+texture_repeat = 2
+offset_right = 1440.0
+offset_bottom = 270.0
+texture = ExtResource("6_sopi6")
+expand_mode = 2
+stretch_mode = 1
+
+[node name="Bâtiments arrière" type="ParallaxLayer" parent="ParallaxBackground - AUBE_CREPUSCULE" unique_id=419686447]
+motion_scale = Vector2(0.3, 0.3)
+motion_mirroring = Vector2(1440, 0)
+
+[node name="TextureRect" type="TextureRect" parent="ParallaxBackground - AUBE_CREPUSCULE/Bâtiments arrière" unique_id=1317496956]
+texture_repeat = 2
+offset_right = 1440.0
+offset_bottom = 270.0
+texture = ExtResource("7_sfo6q")
+expand_mode = 2
+stretch_mode = 1
+
+[node name="Bâtiments" type="ParallaxLayer" parent="ParallaxBackground - AUBE_CREPUSCULE" unique_id=257454214]
+motion_scale = Vector2(0.6, 0.6)
+motion_mirroring = Vector2(1440, 0)
+
+[node name="TextureRect" type="TextureRect" parent="ParallaxBackground - AUBE_CREPUSCULE/Bâtiments" unique_id=723702950]
+texture_repeat = 2
+offset_right = 1440.0
+offset_bottom = 270.0
+texture = ExtResource("8_ddlnw")
+expand_mode = 2
+stretch_mode = 1
+
+[node name="Bâtiments avant" type="ParallaxLayer" parent="ParallaxBackground - AUBE_CREPUSCULE" unique_id=1274352103]
+motion_mirroring = Vector2(1440, 0)
+
+[node name="TextureRect" type="TextureRect" parent="ParallaxBackground - AUBE_CREPUSCULE/Bâtiments avant" unique_id=2000339270]
+texture_repeat = 2
+offset_right = 1440.0
+offset_bottom = 270.0
+texture = ExtResource("9_v8l73")
+expand_mode = 2
+stretch_mode = 1
+
+[node name="ParallaxBackground - NUIT" type="ParallaxBackground" parent="." unique_id=1272161222]
+
+[node name="Ciel" type="ParallaxLayer" parent="ParallaxBackground - NUIT" unique_id=803990421]
+motion_scale = Vector2(0.1, 0.1)
+motion_mirroring = Vector2(1440, 0)
+
+[node name="TextureRect" type="TextureRect" parent="ParallaxBackground - NUIT/Ciel" unique_id=1784445766]
+texture_repeat = 2
+offset_right = 1440.0
+offset_bottom = 270.0
+texture = ExtResource("10_lfjvt")
+expand_mode = 2
+stretch_mode = 1
+
+[node name="Bâtiments arrière" type="ParallaxLayer" parent="ParallaxBackground - NUIT" unique_id=893584917]
+motion_scale = Vector2(0.3, 0.3)
+motion_mirroring = Vector2(1440, 0)
+
+[node name="TextureRect" type="TextureRect" parent="ParallaxBackground - NUIT/Bâtiments arrière" unique_id=1947086209]
+texture_repeat = 2
+offset_right = 1440.0
+offset_bottom = 270.0
+texture = ExtResource("11_fjwuv")
+expand_mode = 2
+stretch_mode = 1
+
+[node name="Bâtiments" type="ParallaxLayer" parent="ParallaxBackground - NUIT" unique_id=1966820121]
+motion_scale = Vector2(0.6, 0.6)
+motion_mirroring = Vector2(1440, 0)
+
+[node name="TextureRect" type="TextureRect" parent="ParallaxBackground - NUIT/Bâtiments" unique_id=613016106]
+texture_repeat = 2
+offset_right = 1440.0
+offset_bottom = 270.0
+texture = ExtResource("12_31tk5")
+expand_mode = 2
+stretch_mode = 1
+
+[node name="Bâtiments avant" type="ParallaxLayer" parent="ParallaxBackground - NUIT" unique_id=1127417553]
+motion_mirroring = Vector2(1440, 0)
+
+[node name="TextureRect" type="TextureRect" parent="ParallaxBackground - NUIT/Bâtiments avant" unique_id=1745291065]
+texture_repeat = 2
+offset_right = 1382.0
+offset_bottom = 270.0
+texture = ExtResource("13_r3tid")
+expand_mode = 2
+stretch_mode = 1
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=2131307470]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 4.0
+offset_right = 360.0
+offset_bottom = 136.0
+texture = ExtResource("14_uufi3")
+expand_mode = 1
+
+[node name="NOUVELLE PARTIE" type="Button" parent="." unique_id=117740124]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -109.0
+offset_top = -19.0
+offset_right = 109.0
+offset_bottom = 3.5
+grow_horizontal = 2
+grow_vertical = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("1_0s3ca")
+theme_override_font_sizes/font_size = 11
+theme_override_styles/normal = SubResource("StyleBoxFlat_x5j2q")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_a8nsd")
+theme_override_styles/hover = SubResource("StyleBoxFlat_sn077")
+theme_override_styles/focus = SubResource("StyleBoxFlat_sn077")
+text = "NOUVELLE PARTIE"
+
+[node name="CHARGER UNE PARTIE" type="Button" parent="." unique_id=1453679053]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -109.0
+offset_top = 13.0
+offset_right = 109.0
+offset_bottom = 35.5
+grow_horizontal = 2
+grow_vertical = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("1_0s3ca")
+theme_override_font_sizes/font_size = 11
+theme_override_styles/normal = SubResource("StyleBoxFlat_x5j2q")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_a8nsd")
+theme_override_styles/hover = SubResource("StyleBoxFlat_sn077")
+theme_override_styles/focus = SubResource("StyleBoxFlat_sn077")
+text = "CHARGER UNE PARTIE"
+
+[node name="PARAMETRES" type="Button" parent="." unique_id=351301961]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -109.0
+offset_top = 44.0
+offset_right = 109.0
+offset_bottom = 66.5
+grow_horizontal = 2
+grow_vertical = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("1_0s3ca")
+theme_override_font_sizes/font_size = 11
+theme_override_styles/normal = SubResource("StyleBoxFlat_x5j2q")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_a8nsd")
+theme_override_styles/hover = SubResource("StyleBoxFlat_sn077")
+theme_override_styles/focus = SubResource("StyleBoxFlat_sn077")
+text = "PARAMETRES
+"
+
+[node name="CREDITS" type="Button" parent="." unique_id=329313861]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -109.0
+offset_top = 75.0
+offset_right = 109.0
+offset_bottom = 97.5
+grow_horizontal = 2
+grow_vertical = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("1_0s3ca")
+theme_override_font_sizes/font_size = 11
+theme_override_styles/normal = SubResource("StyleBoxFlat_x5j2q")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_a8nsd")
+theme_override_styles/hover = SubResource("StyleBoxFlat_sn077")
+theme_override_styles/focus = SubResource("StyleBoxFlat_sn077")
+text = "CREDITS"
+
+[connection signal="pressed" from="NOUVELLE PARTIE" to="." method="_on_nouvelle_partie_pressed"]

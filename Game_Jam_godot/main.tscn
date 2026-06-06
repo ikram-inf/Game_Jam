@@ -10,9 +10,12 @@
 [ext_resource type="PackedScene" uid="uid://o5bhu50nlg5f" path="res://Tile Maps/Calystria/Rue_Commerciale.tscn" id="7_272bh"]
 [ext_resource type="PackedScene" uid="uid://bdkdlw8jv7d48" path="res://Tile Maps/hospital_interior.tscn" id="7_kek77"]
 [ext_resource type="PackedScene" uid="uid://b46fwbuxgn2un" path="res://Tile Maps/HRDepartment.tscn" id="10_efxa6"]
+[ext_resource type="Texture2D" uid="uid://ypmjqymn57f4" path="res://sprites/character_secretaire.png" id="11_w48qg"]
 [ext_resource type="AudioStream" uid="uid://cplvdk4fqrawk" path="res://musique/musique_pour_quand_le_joueur_réfléchis.mp3" id="11_ycdy4"]
 [ext_resource type="AudioStream" uid="uid://bwjwl05wdi3d" path="res://musique/mussique_a_mettre_pdnt_quete.mp3" id="12_w48qg"]
 [ext_resource type="AudioStream" uid="uid://krj7odmtkxnl" path="res://musique/quand_joueur_gagne_level.wav" id="13_vivmo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vivmo"]
 
 [node name="Main" type="Node2D" unique_id=1155026588]
 position = Vector2(530, 191)
@@ -33,7 +36,6 @@ visible = false
 position = Vector2(-1419, 1139)
 
 [node name="HrDepartment" parent="." unique_id=910620733 instance=ExtResource("10_efxa6")]
-visible = false
 position = Vector2(-731, 3409)
 
 [node name="Rue_Commerciale" parent="." unique_id=1907600824 instance=ExtResource("7_272bh")]
@@ -65,9 +67,20 @@ visible = false
 position = Vector2(1863, -918)
 
 [node name="CharacterBody2D2" parent="." unique_id=1294696357 instance=ExtResource("1_0xm2m")]
-position = Vector2(3197, -903.00006)
+position = Vector2(2459, 20.999939)
 scale = Vector2(1.75, 1.75)
 collision_mask = 31
+
+[node name="Sprite2D2" type="Sprite2D" parent="CharacterBody2D2" unique_id=320905579]
+position = Vector2(-443.42856, 534.8571)
+texture = ExtResource("11_w48qg")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="CharacterBody2D2" unique_id=1356433629]
+position = Vector2(-437.14282, 541.1429)
+shape = SubResource("RectangleShape2D_vivmo")
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D2" unique_id=2048082200]
+position = Vector2(-450.85712, 538.8571)
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=587704404]
 stream = ExtResource("11_ycdy4")

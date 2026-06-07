@@ -14,7 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://de7465647okew" path="res://Backgrounds/background 3/2.png" id="11_fjwuv"]
 [ext_resource type="Texture2D" uid="uid://b8do0f3y3itr6" path="res://Backgrounds/background 3/3.png" id="12_31tk5"]
 [ext_resource type="Texture2D" uid="uid://b1iytljvowh0b" path="res://Backgrounds/background 3/4.png" id="13_r3tid"]
-[ext_resource type="Texture2D" uid="uid://ki87obxydf66" path="res://fonts/Noxanubis/logoFINAL.png" id="14_uufi3"]
+[ext_resource type="Texture2D" uid="uid://cgm8hn3gavlf1" path="res://fonts/Noxanubis/Sans titre 30_20260605235315.png" id="14_a8nsd"]
 [ext_resource type="StyleBox" uid="uid://bdyrukedbp2hu" path="res://styles/buttonNormalStyle.tres" id="16_a8nsd"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a8nsd"]
@@ -202,7 +202,7 @@ offset_left = 120.0
 offset_top = 4.0
 offset_right = 360.0
 offset_bottom = 136.0
-texture = ExtResource("14_uufi3")
+texture = ExtResource("14_a8nsd")
 expand_mode = 1
 
 [node name="NOUVELLE PARTIE" type="Button" parent="." unique_id=117740124]
@@ -311,3 +311,5 @@ theme_override_styles/focus = SubResource("StyleBoxFlat_sn077")
 text = "CREDITS"
 
 [connection signal="pressed" from="NOUVELLE PARTIE" to="." method="_on_nouvelle_partie_pressed"]
+[connection signal="pressed" from="PARAMETRES" to="." method="_on_parametres_pressed"]
+[connection signal="pressed" from="CREDITS" to="." method="_on_credits_pressed"]

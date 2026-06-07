@@ -1,0 +1,521 @@
+[gd_scene format=3 uid="uid://rf2scafg2sxt"]
+
+[ext_resource type="FontFile" uid="uid://ii3qdyrifj4" path="res://fonts/dogica/dogicapixel.ttf" id="1_5g0d7"]
+[ext_resource type="StyleBox" uid="uid://drvb0ebs108ur" path="res://styles/buttonPressedStyle.tres" id="2_rc4ma"]
+[ext_resource type="StyleBox" uid="uid://kvut6v0k44xd" path="res://styles/buttonHoverStyle.tres" id="3_vfbxq"]
+[ext_resource type="StyleBox" uid="uid://bqnns3hftkwmw" path="res://styles/buttonFocusStyle.tres" id="4_g1o7q"]
+[ext_resource type="StyleBox" uid="uid://bdyrukedbp2hu" path="res://styles/buttonNormalStyle.tres" id="5_wk5gk"]
+[ext_resource type="FontFile" uid="uid://bapgongqi8ji7" path="res://fonts/dePixel/DePixelBreit.otf" id="6_rc4ma"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h4isi"]
+bg_color = Color(0.047058824, 0.19215687, 0.20392157, 0.5019608)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.4745098, 0.8235294, 0.84313726, 1)
+corner_detail = 1
+shadow_color = Color(0, 0, 0, 0.3137255)
+shadow_size = 1
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ufmsf"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+bg_color = Color(0.047058824, 0.19215687, 0.20392157, 0.39215687)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.39215687, 0.9019608, 0.9411765, 1)
+border_blend = true
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_detail = 1
+shadow_color = Color(0, 0, 0, 0.24313726)
+shadow_size = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xtqtd"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+bg_color = Color(0.047058824, 0.19215687, 0.20392157, 0.39215687)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.39215687, 0.9019608, 0.9411765, 1)
+border_blend = true
+corner_radius_top_left = 5
+corner_radius_bottom_left = 5
+corner_detail = 1
+shadow_color = Color(0, 0, 0, 0.24313726)
+shadow_size = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_evxik"]
+bg_color = Color(0.39215687, 0.8235294, 0.8627451, 0.39215687)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.47272015, 0.8224613, 0.8446363, 1)
+corner_radius_top_left = 5
+corner_radius_bottom_left = 5
+corner_detail = 1
+expand_margin_left = 5.0
+expand_margin_top = 5.0
+expand_margin_right = 5.0
+expand_margin_bottom = 5.0
+shadow_color = Color(0, 0.16078432, 0.17254902, 0.14901961)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5g0d7"]
+bg_color = Color(0.34509805, 0.8, 0.8352941, 0)
+border_width_bottom = 1
+border_color = Color(0.34509805, 0.8, 0.8352941, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rc4ma"]
+bg_color = Color(0.047058824, 0.19215687, 0.20392157, 0.5019608)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.4745098, 0.8235294, 0.84313726, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+shadow_color = Color(0, 0, 0, 0.3137255)
+shadow_size = 1
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vfbxq"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+bg_color = Color(0.047058824, 0.19215687, 0.20392157, 0.39215687)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.39215687, 0.9019608, 0.9411765, 1)
+border_blend = true
+corner_detail = 1
+shadow_color = Color(0, 0, 0, 0.24313726)
+shadow_size = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g1o7q"]
+bg_color = Color(0.011764706, 0.09019608, 0.09803922, 0.68235296)
+corner_detail = 1
+expand_margin_left = 5.0
+expand_margin_top = 5.0
+expand_margin_right = 5.0
+expand_margin_bottom = 5.0
+shadow_color = Color(0, 0, 0, 0.3137255)
+shadow_size = 1
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wk5gk"]
+bg_color = Color(0.39215687, 0.8235294, 0.8627451, 0.39215687)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.47272015, 0.8224613, 0.8446363, 1)
+corner_detail = 1
+expand_margin_left = 5.0
+expand_margin_top = 5.0
+expand_margin_right = 5.0
+expand_margin_bottom = 5.0
+shadow_color = Color(0, 0.16078432, 0.17254902, 0.14901961)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1oh12"]
+bg_color = Color(0.39215687, 0.8235294, 0.8627451, 0.39215687)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.47272015, 0.8224613, 0.8446363, 1)
+corner_detail = 1
+expand_margin_left = 5.0
+expand_margin_top = 5.0
+expand_margin_right = 5.0
+expand_margin_bottom = 5.0
+shadow_color = Color(0, 0.16078432, 0.17254902, 0.14901961)
+
+[node name="Menu" type="Node" unique_id=1536831610]
+
+[node name="Panel" type="Panel" parent="." unique_id=640335577]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -189.0
+offset_top = -132.0
+offset_right = 189.0
+offset_bottom = 131.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_h4isi")
+
+[node name="HBoxContainer - BarreBoutons" type="HBoxContainer" parent="Panel" unique_id=1358959621]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 1.0
+offset_right = 377.0
+offset_bottom = 32.0
+theme_override_constants/separation = 5
+alignment = 1
+
+[node name="boutonProfil" type="Button" parent="Panel/HBoxContainer - BarreBoutons" unique_id=1880020016]
+custom_minimum_size = Vector2(25, 10)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("1_5g0d7")
+theme_override_font_sizes/font_size = 9
+theme_override_styles/normal = SubResource("StyleBoxFlat_ufmsf")
+theme_override_styles/pressed = ExtResource("2_rc4ma")
+theme_override_styles/hover = ExtResource("3_vfbxq")
+theme_override_styles/focus = ExtResource("4_g1o7q")
+text = "Profil"
+
+[node name="boutonParametres" type="Button" parent="Panel/HBoxContainer - BarreBoutons" unique_id=564113503]
+custom_minimum_size = Vector2(25, 10)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("1_5g0d7")
+theme_override_font_sizes/font_size = 9
+theme_override_styles/normal = ExtResource("5_wk5gk")
+theme_override_styles/pressed = ExtResource("2_rc4ma")
+theme_override_styles/hover = ExtResource("3_vfbxq")
+theme_override_styles/focus = ExtResource("4_g1o7q")
+text = "Parametres"
+
+[node name="boutonSauvegarder" type="Button" parent="Panel/HBoxContainer - BarreBoutons" unique_id=1382523287]
+custom_minimum_size = Vector2(25, 10)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("1_5g0d7")
+theme_override_font_sizes/font_size = 9
+theme_override_styles/normal = ExtResource("5_wk5gk")
+theme_override_styles/pressed = ExtResource("2_rc4ma")
+theme_override_styles/hover = ExtResource("3_vfbxq")
+theme_override_styles/focus = ExtResource("4_g1o7q")
+text = "Sauvegarder"
+
+[node name="boutonQuete" type="Button" parent="Panel/HBoxContainer - BarreBoutons" unique_id=1698374847]
+custom_minimum_size = Vector2(25, 10)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("1_5g0d7")
+theme_override_font_sizes/font_size = 9
+theme_override_styles/normal = ExtResource("5_wk5gk")
+theme_override_styles/pressed = ExtResource("2_rc4ma")
+theme_override_styles/hover = ExtResource("3_vfbxq")
+theme_override_styles/focus = ExtResource("4_g1o7q")
+text = "Quete"
+
+[node name="boutonQuitter" type="Button" parent="Panel/HBoxContainer - BarreBoutons" unique_id=2143312713]
+custom_minimum_size = Vector2(25, 10)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("1_5g0d7")
+theme_override_font_sizes/font_size = 9
+theme_override_styles/normal = SubResource("StyleBoxFlat_xtqtd")
+theme_override_styles/pressed = ExtResource("2_rc4ma")
+theme_override_styles/hover = SubResource("StyleBoxFlat_evxik")
+theme_override_styles/focus = ExtResource("4_g1o7q")
+text = "Quitter"
+
+[node name="LigneInférieure" type="PanelContainer" parent="Panel" unique_id=1734386688]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 377.0
+offset_bottom = 32.0
+size_flags_horizontal = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_5g0d7")
+
+[node name="Profil" type="Control" parent="Panel" unique_id=1162725794]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="NomDescription" type="VBoxContainer" parent="Panel/Profil" unique_id=818046245]
+layout_mode = 0
+offset_left = 127.0
+offset_top = -18.0
+offset_right = 399.0
+offset_bottom = 159.0
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="NomZephyra" type="Label" parent="Panel/Profil/NomDescription" unique_id=1147932922]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_rc4ma")
+text = "Zephyra"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="Label" parent="Panel/Profil/NomDescription" unique_id=1865759696]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_rc4ma")
+theme_override_font_sizes/font_size = 7
+text = "Informations indisponibles."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Portrait" type="TextureRect" parent="Panel/Profil" unique_id=510138358]
+clip_contents = true
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 1
+anchors_preset = -1
+anchor_top = -5.701
+offset_left = 10.0
+offset_top = 269.947
+offset_right = 186.0
+offset_bottom = 191.90698
+grow_vertical = 2
+localize_numeral_system = false
+expand_mode = 3
+stretch_mode = 5
+
+[node name="Expression" type="TextureRect" parent="Panel/Profil/Portrait" unique_id=860598487]
+clip_contents = true
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 0
+offset_right = 176.0
+offset_bottom = 292.0
+localize_numeral_system = false
+expand_mode = 3
+stretch_mode = 5
+
+[node name="Stats" type="Label" parent="Panel/Profil" unique_id=2122652848]
+layout_mode = 0
+offset_left = 221.0
+offset_top = 158.0
+offset_right = 301.0
+offset_bottom = 172.0
+theme_override_fonts/font = ExtResource("6_rc4ma")
+theme_override_font_sizes/font_size = 10
+text = "Statistiques"
+
+[node name="Boite1" type="HBoxContainer" parent="Panel/Profil" unique_id=1540755161]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.614
+anchor_top = -0.27800003
+anchor_right = 0.614
+anchor_bottom = -0.27800003
+offset_left = 139.44
+offset_top = 187.12
+offset_right = 334.44
+offset_bottom = 212.12
+theme_override_constants/separation = 10
+
+[node name="HBoxPV" type="HBoxContainer" parent="Panel/Profil/Boite1" unique_id=258896698]
+layout_mode = 2
+
+[node name="labelPV" type="Label" parent="Panel/Profil/Boite1/HBoxPV" unique_id=941619967]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_rc4ma")
+theme_override_font_sizes/font_size = 9
+text = "PV :"
+
+[node name="contenuPV" type="Label" parent="Panel/Profil/Boite1/HBoxPV" unique_id=543999286]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_rc4ma")
+theme_override_font_sizes/font_size = 9
+text = "1000/1000"
+
+[node name="HBoxDGTCRIT" type="HBoxContainer" parent="Panel/Profil/Boite1" unique_id=217687647]
+layout_mode = 2
+
+[node name="labelDgtCrit" type="Label" parent="Panel/Profil/Boite1/HBoxDGTCRIT" unique_id=271545319]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_rc4ma")
+theme_override_font_sizes/font_size = 9
+text = "DGT CRIT :"
+
+[node name="contenuDgtCrit" type="Label" parent="Panel/Profil/Boite1/HBoxDGTCRIT" unique_id=2118203647]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_rc4ma")
+theme_override_font_sizes/font_size = 9
+text = "150%"
+
+[node name="Boite2" type="HBoxContainer" parent="Panel/Profil" unique_id=1752078456]
+layout_mode = 0
+offset_left = 164.0
+offset_top = 197.0
+offset_right = 360.0
+offset_bottom = 219.0
+theme_override_constants/separation = 50
+
+[node name="HBoxATQ" type="HBoxContainer" parent="Panel/Profil/Boite2" unique_id=358069391]
+layout_mode = 2
+
+[node name="labelATQ" type="Label" parent="Panel/Profil/Boite2/HBoxATQ" unique_id=223258493]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_rc4ma")
+theme_override_font_sizes/font_size = 9
+text = "ATQ :"
+
+[node name="contenuATQ" type="Label" parent="Panel/Profil/Boite2/HBoxATQ" unique_id=986997954]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_rc4ma")
+theme_override_font_sizes/font_size = 9
+text = "52"
+
+[node name="HBoxATQ2" type="HBoxContainer" parent="Panel/Profil/Boite2" unique_id=1446367050]
+layout_mode = 2
+
+[node name="labelATQ" type="Label" parent="Panel/Profil/Boite2/HBoxATQ2" unique_id=18763199]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_rc4ma")
+theme_override_font_sizes/font_size = 9
+text = "TAUX CRIT :"
+
+[node name="contenuATQ" type="Label" parent="Panel/Profil/Boite2/HBoxATQ2" unique_id=1920489919]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_rc4ma")
+theme_override_font_sizes/font_size = 9
+text = "50%"
+
+[node name="Boite3" type="HBoxContainer" parent="Panel/Profil" unique_id=462733897]
+layout_mode = 0
+offset_left = 164.0
+offset_top = 188.0
+offset_right = 269.0
+offset_bottom = 271.0
+
+[node name="labelDEF" type="Label" parent="Panel/Profil/Boite3" unique_id=2053678466]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_rc4ma")
+theme_override_font_sizes/font_size = 9
+text = "DEF :"
+
+[node name="contenuDEF" type="Label" parent="Panel/Profil/Boite3" unique_id=820641859]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_rc4ma")
+theme_override_font_sizes/font_size = 9
+text = "80"
+
+[node name="Sauvegarder" type="Control" parent="Panel" unique_id=583056763]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Panel2" type="Panel" parent="Panel/Sauvegarder" unique_id=381285635]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -11.0
+offset_top = 60.0
+offset_right = 349.0
+offset_bottom = 149.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_rc4ma")
+
+[node name="SauvegardeReussie" type="Label" parent="Panel/Sauvegarder" unique_id=1627835450]
+layout_mode = 0
+offset_left = 58.0
+offset_top = 92.0
+offset_right = 317.0
+offset_bottom = 105.0
+theme_override_fonts/font = ExtResource("6_rc4ma")
+theme_override_font_sizes/font_size = 11
+text = "Sauvegarde réussie"
+horizontal_alignment = 1
+
+[node name="Label" type="Label" parent="Panel/Sauvegarder" unique_id=1729960944]
+layout_mode = 0
+offset_left = 55.0
+offset_top = 115.0
+offset_right = 314.0
+offset_bottom = 126.0
+theme_override_fonts/font = ExtResource("6_rc4ma")
+theme_override_font_sizes/font_size = 9
+text = "Votre sauvegarde a bien été prise en compte."
+
+[node name="boutonProfil" type="Button" parent="Panel/Sauvegarder" unique_id=634099340]
+custom_minimum_size = Vector2(25, 10)
+layout_mode = 0
+offset_left = 163.0
+offset_top = 136.0
+offset_right = 215.0
+offset_bottom = 154.0
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("1_5g0d7")
+theme_override_font_sizes/font_size = 9
+theme_override_styles/normal = SubResource("StyleBoxFlat_vfbxq")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_g1o7q")
+theme_override_styles/hover = SubResource("StyleBoxFlat_wk5gk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_1oh12")
+text = "OK"
+
+[node name="Control" type="Control" parent="Panel" unique_id=1428830392]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="QueteTitre" type="Label" parent="Panel/Control" unique_id=196550528]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 51.0
+offset_right = 377.0
+offset_bottom = 74.0
+theme_override_fonts/font = ExtResource("6_rc4ma")
+theme_override_font_sizes/font_size = 14
+text = "I - Prémisses d'un monde éphémère"
+horizontal_alignment = 1
+
+[node name="Prélude" type="Label" parent="Panel/Control" unique_id=2013014418]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 72.0
+offset_right = 378.0
+offset_bottom = 95.0
+theme_override_fonts/font = ExtResource("6_rc4ma")
+theme_override_font_sizes/font_size = 11
+text = "Prélude"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="Label" parent="Panel/Control" unique_id=51252715]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 110.0
+offset_right = 378.0
+offset_bottom = 168.0
+theme_override_fonts/font = ExtResource("6_rc4ma")
+theme_override_font_sizes/font_size = 8
+text = "Zephyra expérimentait dans son laboratoire quand soudain,
+le chef de l'entreprise pour laquelle  elle travaille toque à sa porte,
+accompagné d'un homme à la présence perturbante.
+L'échange lui mit la puce à l'oreille et elle comprend que quelque
+ chose d'important est en train de se produire."
+horizontal_alignment = 1
+
+[node name="Objectif" type="Label" parent="Panel/Control" unique_id=1642032547]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 188.0
+offset_right = 378.0
+offset_bottom = 215.0
+theme_override_fonts/font = ExtResource("6_rc4ma")
+theme_override_font_sizes/font_size = 11
+text = "Chercher des indices sur ce qui est en train 
+de se produire (0/3)"
+horizontal_alignment = 1
+vertical_alignment = 1

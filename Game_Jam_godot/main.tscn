@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dhrjgdodtih1a"]
 
 [ext_resource type="PackedScene" uid="uid://ckm2h6h0ct4lm" path="res://zephyraSprite.tscn" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://b2hsyauj3ukbi" path="res://Tile Maps/mapsScripts/main.gd" id="1_w48qg"]
 [ext_resource type="PackedScene" uid="uid://gt4rrmcjly2f" path="res://node_2d.tscn" id="2_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://ij4u1hjulvhs" path="res://dialogue_balloon.tscn" id="2_h2yge"]
 [ext_resource type="PackedScene" uid="uid://dwv37feb50t4t" path="res://Tile Maps/Lab.tscn" id="3_1bvp3"]
@@ -31,6 +32,7 @@
 
 [node name="Main" type="Node2D" unique_id=1155026588]
 position = Vector2(530, 191)
+script = ExtResource("1_w48qg")
 
 [node name="ExampleBalloon" parent="." unique_id=1434168376 instance=ExtResource("2_h2yge")]
 
@@ -41,25 +43,18 @@ position = Vector2(1, 54)
 metadata/_edit_group_ = true
 
 [node name="Corridors" parent="." unique_id=1806354436 instance=ExtResource("4_lquwl")]
-position = Vector2(-1419, 1139)
+position = Vector2(-1057, 1269)
 
 [node name="HrDepartment" parent="." unique_id=910620733 instance=ExtResource("10_efxa6")]
 position = Vector2(-731, 3409)
+metadata/_edit_group_ = true
 
 [node name="Rue_Commerciale" parent="." unique_id=1907600824 instance=ExtResource("7_272bh")]
-position = Vector2(-1280, -332)
+position = Vector2(-7243, -1912)
 
 [node name="District_Gouvernemental" type="Node2D" parent="." unique_id=542401091]
 
 [node name="TileMapLayer" type="TileMapLayer" parent="District_Gouvernemental" unique_id=1310021361]
-
-[node name="CharacterBody2D" parent="." unique_id=1550595919 instance=ExtResource("1_0xm2m")]
-position = Vector2(-2043.0002, -418.00006)
-scale = Vector2(1.75, 1.75)
-
-[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1091947337]
-position = Vector2(569.7143, 329.7143)
-zoom = Vector2(0.6, 0.6)
 
 [node name="Reception" parent="." unique_id=366793781 instance=ExtResource("6_272bh")]
 position = Vector2(-755, 5618)
@@ -136,3 +131,21 @@ texture = ExtResource("20_0odxb")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D5" unique_id=659477505]
 shape = SubResource("RectangleShape2D_xuqvo")
+[node name="CharacterBody2D" parent="." unique_id=1550595919 instance=ExtResource("1_0xm2m")]
+position = Vector2(-755.0001, -397.99988)
+scale = Vector2(1.75, 1.75)
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1091947337]
+position = Vector2(569.7143, 329.7143)
+zoom = Vector2(0.6, 0.6)
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1684576870]
+modulate = Color(1, 1, 1, 0)
+z_index = 2
+offset_left = -23847.0
+offset_top = -5804.0
+offset_right = 25963.0
+offset_bottom = 12180.0
+color = Color(0, 0, 0, 1)
+metadata/_edit_lock_ = true

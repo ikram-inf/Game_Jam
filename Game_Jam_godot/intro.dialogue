@@ -33,3 +33,30 @@ Zephyra: Des heures... [wait=0.5] des mois de travail... [wait=0.5] ruinés par 
 Zephyra: Mais maintenant qu'il est là... [wait=1.0] autant voir ce qu'il veut. [#mood=dubitative]
 
 => END
+
+~ ascenseur
+Où souhaitez-vous aller ?
+- Département des ressources humaines (1)
+	set Global.etage = 1
+	=> END
+- Réception (0)
+	set Global.etage = 0
+	=> END
+	
+~ ascenseurRH
+Où souhaitez-vous aller ?
+- Département de recherche (2)
+	set Global.etage = 2
+	=> END
+- Réception (0)
+	set Global.etage = 0
+	=> END
+	
+	~ ascenseurReception
+Où souhaitez-vous aller ?
+- Département de recherche (2)
+	set Global.etage = 2
+	=> END
+- Département des ressources humaines (1)
+	set Global.etage = 1
+	=> END

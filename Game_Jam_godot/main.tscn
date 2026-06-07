@@ -14,38 +14,44 @@
 [ext_resource type="AudioStream" uid="uid://cplvdk4fqrawk" path="res://musique/musique_pour_quand_le_joueur_réfléchis.mp3" id="11_ycdy4"]
 [ext_resource type="AudioStream" uid="uid://bwjwl05wdi3d" path="res://musique/mussique_a_mettre_pdnt_quete.mp3" id="12_w48qg"]
 [ext_resource type="AudioStream" uid="uid://krj7odmtkxnl" path="res://musique/quand_joueur_gagne_level.wav" id="13_vivmo"]
+[ext_resource type="AudioStream" uid="uid://dsrd661pjmlwh" path="res://musique/music_combat_ou_moment_exitant.wav" id="15_82xsv"]
+[ext_resource type="AudioStream" uid="uid://0snrbflw47mv" path="res://musique/porte_ascenceur_qui_souvre.wav" id="16_getpj"]
+[ext_resource type="AudioStream" uid="uid://oq818fkv4fy" path="res://musique/pour_devant_ecolyne.mp3" id="17_ryguw"]
+[ext_resource type="Texture2D" uid="uid://c83q01fnr3kp2" path="res://sprites/character_secretaire_debout.png" id="18_d13ii"]
+[ext_resource type="Texture2D" uid="uid://b4l2d1v404i4q" path="res://sprites/character_secretaire2.png" id="19_1u8w0"]
+[ext_resource type="Texture2D" uid="uid://dh3oor78hueko" path="res://sprites/npc_qui_lis.png" id="20_0odxb"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vivmo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lswn8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_a6jrf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xuqvo"]
 
 [node name="Main" type="Node2D" unique_id=1155026588]
 position = Vector2(530, 191)
 
 [node name="ExampleBalloon" parent="." unique_id=1434168376 instance=ExtResource("2_h2yge")]
-visible = false
 
 [node name="DialogueLauncher" parent="." unique_id=328740946 instance=ExtResource("2_0xm2m")]
-visible = false
 
 [node name="Lab" parent="." unique_id=789308680 instance=ExtResource("3_1bvp3")]
-visible = false
 position = Vector2(1, 54)
 metadata/_edit_group_ = true
 
 [node name="Corridors" parent="." unique_id=1806354436 instance=ExtResource("4_lquwl")]
-visible = false
 position = Vector2(-1419, 1139)
 
 [node name="HrDepartment" parent="." unique_id=910620733 instance=ExtResource("10_efxa6")]
 position = Vector2(-731, 3409)
 
 [node name="Rue_Commerciale" parent="." unique_id=1907600824 instance=ExtResource("7_272bh")]
-position = Vector2(-1223, -35)
+position = Vector2(-1280, -332)
 
 [node name="District_Gouvernemental" type="Node2D" parent="." unique_id=542401091]
-visible = false
 
 [node name="TileMapLayer" type="TileMapLayer" parent="District_Gouvernemental" unique_id=1310021361]
-visible = false
 
 [node name="CharacterBody2D" parent="." unique_id=1550595919 instance=ExtResource("1_0xm2m")]
 position = Vector2(-2043.0002, -418.00006)
@@ -56,14 +62,12 @@ position = Vector2(569.7143, 329.7143)
 zoom = Vector2(0.6, 0.6)
 
 [node name="Reception" parent="." unique_id=366793781 instance=ExtResource("6_272bh")]
-visible = false
 position = Vector2(-755, 5618)
 
 [node name="HospitalInterior" parent="." unique_id=522132362 instance=ExtResource("7_kek77")]
 position = Vector2(-71, -179)
 
 [node name="DevantEcolyne" parent="." unique_id=2058702724 instance=ExtResource("7_5vw27")]
-visible = false
 position = Vector2(1863, -918)
 
 [node name="CharacterBody2D2" parent="." unique_id=1294696357 instance=ExtResource("1_0xm2m")]
@@ -72,7 +76,8 @@ scale = Vector2(1.75, 1.75)
 collision_mask = 31
 
 [node name="Sprite2D2" type="Sprite2D" parent="CharacterBody2D2" unique_id=320905579]
-position = Vector2(-443.42856, 534.8571)
+position = Vector2(-17.142822, 48)
+scale = Vector2(1, 2.3839273)
 texture = ExtResource("11_w48qg")
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="CharacterBody2D2" unique_id=1356433629]
@@ -80,7 +85,7 @@ position = Vector2(-437.14282, 541.1429)
 shape = SubResource("RectangleShape2D_vivmo")
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D2" unique_id=2048082200]
-position = Vector2(-450.85712, 538.8571)
+position = Vector2(-92.57141, 136.5715)
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=587704404]
 stream = ExtResource("11_ycdy4")
@@ -90,3 +95,44 @@ stream = ExtResource("12_w48qg")
 
 [node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="AudioStreamPlayer" unique_id=1693751141]
 stream = ExtResource("13_vivmo")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="AudioStreamPlayer" unique_id=520444431]
+stream = ExtResource("15_82xsv")
+
+[node name="AudioStreamPlayer2D2" type="AudioStreamPlayer2D" parent="AudioStreamPlayer" unique_id=1294273994]
+stream = ExtResource("16_getpj")
+
+[node name="AudioStreamPlayer2D3" type="AudioStreamPlayer2D" parent="AudioStreamPlayer" unique_id=1822062052]
+stream = ExtResource("17_ryguw")
+
+[node name="CharacterBody2D3" type="CharacterBody2D" parent="." unique_id=875068533]
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D3" unique_id=461916534]
+texture = ExtResource("18_d13ii")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D3" unique_id=671938227]
+shape = SubResource("RectangleShape2D_lswn8")
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D3" unique_id=1193881166]
+position = Vector2(-7, 8)
+
+[node name="CharacterBody2D4" type="CharacterBody2D" parent="." unique_id=1765467446]
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D4" unique_id=1756259021]
+texture = ExtResource("19_1u8w0")
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D4" unique_id=398460175]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D4" unique_id=1905351160]
+shape = SubResource("RectangleShape2D_a6jrf")
+one_way_collision = true
+
+[node name="CharacterBody2D5" type="CharacterBody2D" parent="." unique_id=1888497863]
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D5" unique_id=2031312321]
+texture = ExtResource("20_0odxb")
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D5" unique_id=1781346901]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D5" unique_id=659477505]
+shape = SubResource("RectangleShape2D_xuqvo")

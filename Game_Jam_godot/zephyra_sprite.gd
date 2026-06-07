@@ -1,5 +1,11 @@
 extends CharacterBody2D
 
+func _ready():
+	add_to_group("player")
+	if Global.spawn_position != Vector2.ZERO:
+		position = Global.spawn_position
+		Global.spawn_position = Vector2.ZERO
+
 # On ajoute une vitesse pour que le personnage ne bouge pas à 1 pixel par seconde
 var SPEED = 150.0
 

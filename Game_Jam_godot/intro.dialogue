@@ -6,32 +6,46 @@ Zephyra: Mais avant il faut que je récupère de l'acide tannique. [#mood=serieu
 Zephyra: Afin de fixer et protéger la fibre naturelle avant l'utilisation de l'acide acétique pour ajuster le pH. [#mood=parle1]
 Zephyra: Le pH ne doit pas dépasser 6,5. [#mood=serieuse]
 Zephyra: Et il faut que je réalise la préparation sous environnement stérile. [#mood=serieuse]
-Zephyra: Ça fait des mois que j'ai préparé ce protocole... [wait=1.5] il ne faut pas que je me loupe. [#mood=soupir]
-Zephyra: Mon carnet d'expérimentation est presque complet... [wait=1.0] [#mood=reflexion]
-Zephyra: Et surtout, le moindre faux pas pourrait rendre tout ce travail obsolète. [#mood=serieuse]
-Zephyra: Où en étais-je... [wait=1.0] ah oui. [#mood=reflexion]
-Zephyra: Je pourrais remplacer l'acide citrique par de l'acide tartrique, ça agressera moins le tissu. [#mood=dubitative]
-Zephyra: Je peux maintenant mélanger le tout avec l'agitateur magnétique. [#mood=explique]
-Zephyra: Et ensuite récupérer la substance dans une fiole jaugée. [#mood=explique]
+Voulez-vous poursuivre le dialogue ?
+- Non
+	=> END
+- Oui	
+	Zephyra: Ça fait des mois que j'ai préparé ce protocole... [wait=1.5] il ne faut pas que je me loupe. [#mood=soupir]
+	Zephyra: Mon carnet d'expérimentation est presque complet... [wait=1.0] [#mood=reflexion]
+	Zephyra: Et surtout, le moindre faux pas pourrait rendre tout ce travail obsolète. [#mood=serieuse]
+	Zephyra: Où en étais-je... [wait=1.0] ah oui. [#mood=reflexion]
+	Zephyra: Je pourrais remplacer l'acide citrique par de l'acide tartrique, ça agressera moins le tissu. [#mood=dubitative]
+	Zephyra: Je peux maintenant mélanger le tout avec l'agitateur magnétique. [#mood=explique]
+	Zephyra: Et ensuite récupérer la substance dans une fiole jaugée. [#mood=explique]
 
-*Toc Toc*
+	*Toc Toc*
 
-Zephyra: Qui ça pourrait bien être... [wait=1.0] [#mood=dubitative]
+	Zephyra: Qui ça pourrait bien être... [wait=1.0] [#mood=dubitative]
 
-[La porte s'ouvre]
+	[La porte s'ouvre]
 
-Zephyra: Je n'ai même pas le temps de répondre que la porte est déjà ouverte... [#mood=coupee]
-Supérieur: Bonjour Zephyra.
-Zephyra: Bonjour Monsieur Cézanne, que me vaut l'honneur de votre visite ? [#mood=surprise]
-Supérieur: Je suis venu faire visiter les locaux à un partenaire. Voici Aziel Ricus.
-Supérieur: Il est ici afin de faire l'état des lieux et vous poser quelques questions.
+	Zephyra: Je n'ai même pas le temps de répondre que la porte est déjà ouverte... [#mood=coupee]
+	Supérieur: Bonjour Zephyra.
+	Zephyra: Bonjour Monsieur Cézanne, que me vaut l'honneur de votre visite ? [#mood=surprise]
+	Supérieur: Je suis venu faire visiter les locaux à un partenaire. Voici Aziel Ricus.
+	Supérieur: Il est ici afin de faire l'état des lieux et vous poser quelques questions.
 
-*Bip Bip*
+	*Bip Bip*
 
-Supérieur: Excusez-moi, c'est une affaire urgente, je dois vous laisser.
-Zephyra: Des heures... [wait=0.5] des mois de travail... [wait=0.5] ruinés par une visite non annoncée... [#mood=coupee]
-Zephyra: Mais maintenant qu'il est là... [wait=1.0] autant voir ce qu'il veut. [#mood=dubitative]
+	Supérieur: Excusez-moi, c'est une affaire urgente, je dois vous laisser.
+	Zephyra: Des heures... [wait=0.5] des mois de travail... [wait=0.5] ruinés par une visite non annoncée... [#mood=coupee]
+	Zephyra: Mais maintenant qu'il est là... [wait=1.0] autant voir ce qu'il veut. [#mood=dubitative]
 
+<<<<<<< HEAD
+=======
+<<<<<<< Updated upstream
+=> END
+=======
+	=> END
+
+~ argent
+Bravo ! Vous avez récupéré l'argent !
+>>>>>>> 71e63d7 (ajout interaction + musique enclencher)
 => END
 
 ~ ascenseur
@@ -59,4 +73,9 @@ Où souhaitez-vous aller ?
 	=> END
 - Département des ressources humaines (1)
 	set Global.etage = 1
+<<<<<<< HEAD
 	=> END
+=======
+	=> END
+>>>>>>> Stashed changes
+>>>>>>> 71e63d7 (ajout interaction + musique enclencher)

@@ -20,6 +20,10 @@ config/icon="res://icon.svg"
 DialogueManager="*uid://c3rodes2l3gxb"
 Global="*uid://b57n6bcayf50w"
 
+[debug]
+
+canvas_items/debug_redraw_time=0.1
+
 [dialogue_manager]
 
 runtime/balloon_path="res:///balloon.tscn"
@@ -88,7 +92,7 @@ AfficherMenu={
 
 [internationalization]
 
-locale/translations_pot_files=PackedStringArray("res://intro.dialogue")
+locale/translations_pot_files=PackedStringArray("res://intro.dialogue", "res://dialogues/argent.dialogue")
 
 [layer_names]
 

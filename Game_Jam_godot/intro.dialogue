@@ -37,9 +37,6 @@ Voulez-vous poursuivre le dialogue ?
 	Zephyra: Des heures... [wait=0.5] des mois de travail... [wait=0.5] ruinés par une visite non annoncée... [#mood=coupee]
 	Zephyra: Mais maintenant qu'il est là... [wait=1.0] autant voir ce qu'il veut. [#mood=dubitative]
 
-<<<<<<< Updated upstream
-=> END
-=======
 	=> END
 
 ~ argent
@@ -72,4 +69,3 @@ Où souhaitez-vous aller ?
 - Département des ressources humaines (1)
 	set Global.etage = 1
 	=> END
->>>>>>> Stashed changes

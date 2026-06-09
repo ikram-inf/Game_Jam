@@ -67,6 +67,32 @@ MarginContainer/constants/margin_right = 30
 MarginContainer/constants/margin_top = 15
 PanelContainer/styles/panel = SubResource("StyleBoxFlat_qkmqt")
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cfu88"]
+bg_color = Color(0.2509804, 0.47058824, 0.48235294, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+shadow_color = Color(0.1882353, 0.7647059, 0.8039216, 0.12941177)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lb4ix"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.12156863, 0.30980393, 0.32156864, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+shadow_color = Color(0, 0.16078432, 0.17254902, 0.14901961)
+
 [sub_resource type="Animation" id="Animation_nlsx6"]
 length = 0.001
 tracks/0/type = "bezier"
@@ -102,32 +128,6 @@ _data = {
 &"RESET": SubResource("Animation_nlsx6"),
 &"progress": SubResource("Animation_qkmqt")
 }
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cfu88"]
-bg_color = Color(0.2509804, 0.47058824, 0.48235294, 1)
-border_width_left = 1
-border_width_top = 1
-border_width_right = 1
-border_width_bottom = 1
-border_color = Color(1, 1, 1, 1)
-corner_radius_top_left = 5
-corner_radius_top_right = 5
-corner_radius_bottom_right = 5
-corner_radius_bottom_left = 5
-shadow_color = Color(0.1882353, 0.7647059, 0.8039216, 0.12941177)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lb4ix"]
-bg_color = Color(1, 1, 1, 1)
-border_width_left = 1
-border_width_top = 1
-border_width_right = 1
-border_width_bottom = 1
-border_color = Color(0.12156863, 0.30980393, 0.32156864, 1)
-corner_radius_top_left = 5
-corner_radius_top_right = 5
-corner_radius_bottom_right = 5
-corner_radius_bottom_left = 5
-shadow_color = Color(0, 0.16078432, 0.17254902, 0.14901961)
 
 [node name="ExampleBalloon" type="CanvasLayer" unique_id=1434168376]
 layer = 100
@@ -186,6 +186,25 @@ texture = ExtResource("2_0ktws")
 patch_margin_left = 4
 patch_margin_right = 4
 patch_margin_bottom = 4
+
+[node name="Skip_button" type="Button" parent="Balloon/boiteDialogue" unique_id=2103078078]
+layout_mode = 0
+offset_left = 337.0
+offset_top = 58.0
+offset_right = 376.0
+offset_bottom = 73.0
+tooltip_text = "Skip =>"
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0, 0.16078432, 0.17254902, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("7_cfu88")
+theme_override_font_sizes/font_size = 10
+theme_override_styles/normal = SubResource("StyleBoxFlat_cfu88")
+theme_override_styles/hover = SubResource("StyleBoxFlat_lb4ix")
+theme_override_styles/focus = SubResource("StyleBoxFlat_lb4ix")
+text = "Skip =>"
 
 [node name="MarginContainer" type="MarginContainer" parent="Balloon/boiteDialogue" unique_id=1030936092]
 layout_mode = 0
@@ -275,7 +294,6 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="MarginContainer" type="MarginContainer" parent="Balloon" unique_id=1011109179]
-visible = false
 layout_mode = 1
 anchors_preset = 12
 anchor_top = 1.0

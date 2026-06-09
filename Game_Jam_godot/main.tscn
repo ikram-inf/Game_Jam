@@ -12,6 +12,7 @@
 <<<<<<< Updated upstream
 
 [node name="Main" type="Node2D" unique_id=1155026588]
+<<<<<<< Updated upstream
 position = Vector2(530, 191)
 =======
 [ext_resource type="AudioStream" uid="uid://cplvdk4fqrawk" path="res://musique/musique_pour_quand_le_joueur_réfléchis.mp3" id="11_ycdy4"]
@@ -26,29 +27,30 @@ position = Vector2(530, 191)
 position = Vector2(5346, 662)
 script = ExtResource("1_w48qg")
 >>>>>>> Stashed changes
+=======
+position = Vector2(531, 191)
+>>>>>>> Stashed changes
 
 [node name="ExampleBalloon" parent="." unique_id=1434168376 instance=ExtResource("2_h2yge")]
-visible = false
 
 [node name="DialogueLauncher" parent="." unique_id=328740946 instance=ExtResource("2_0xm2m")]
-visible = false
 
 [node name="Lab" parent="." unique_id=789308680 instance=ExtResource("3_1bvp3")]
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 visible = false
+=======
+>>>>>>> Stashed changes
 position = Vector2(1, 54)
 metadata/_edit_group_ = true
 
 [node name="Corridors" parent="." unique_id=1806354436 instance=ExtResource("4_lquwl")]
-visible = false
 position = Vector2(-1419, 1139)
 
 [node name="HrDepartment" parent="." unique_id=910620733 instance=ExtResource("10_efxa6")]
-visible = false
 position = Vector2(-731, 3409)
 
 [node name="Reception" parent="." unique_id=366793781 instance=ExtResource("6_272bh")]
-visible = false
 position = Vector2(-755, 5618)
 =======
 position = Vector2(-4525, -3082)
@@ -76,6 +78,7 @@ position = Vector2(-7888, -27)
 position = Vector2(-5938, -2950)
 
 [node name="DevantEcolyne" parent="." unique_id=2058702724 instance=ExtResource("7_5vw27")]
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 visible = false
 position = Vector2(1863, -918)
@@ -106,6 +109,13 @@ stream = ExtResource("17_ryguw")
 
 [node name="CharacterBody2D" parent="." unique_id=1550595919 instance=ExtResource("1_0xm2m")]
 position = Vector2(-2643.9998, -3607.0005)
+>>>>>>> Stashed changes
+=======
+position = Vector2(1863, -918)
+
+[node name="CharacterBody2D" parent="." unique_id=1550595919 groups=["player"] instance=ExtResource("1_0xm2m")]
+position = Vector2(3241, -479)
+rotation = 0.004218921
 >>>>>>> Stashed changes
 scale = Vector2(1.75, 1.75)
 collision_mask = 31

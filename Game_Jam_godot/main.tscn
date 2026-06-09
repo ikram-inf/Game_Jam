@@ -9,9 +9,23 @@
 [ext_resource type="PackedScene" uid="uid://e8rfvw11xo2n" path="res://Tile Maps/DevantEcolyne.tscn" id="7_5vw27"]
 [ext_resource type="PackedScene" uid="uid://bdkdlw8jv7d48" path="res://Tile Maps/hospital_interior.tscn" id="7_kek77"]
 [ext_resource type="PackedScene" uid="uid://b46fwbuxgn2un" path="res://Tile Maps/HRDepartment.tscn" id="10_efxa6"]
+<<<<<<< Updated upstream
 
 [node name="Main" type="Node2D" unique_id=1155026588]
 position = Vector2(530, 191)
+=======
+[ext_resource type="AudioStream" uid="uid://cplvdk4fqrawk" path="res://musique/musique_pour_quand_le_joueur_réfléchis.mp3" id="11_ycdy4"]
+[ext_resource type="AudioStream" uid="uid://bwjwl05wdi3d" path="res://musique/mussique_a_mettre_pdnt_quete.mp3" id="12_w48qg"]
+[ext_resource type="AudioStream" uid="uid://krj7odmtkxnl" path="res://musique/quand_joueur_gagne_level.wav" id="13_vivmo"]
+[ext_resource type="Script" uid="uid://d10m3dq0nfup5" path="res://audio_interaction.gd" id="14_074og"]
+[ext_resource type="AudioStream" uid="uid://dsrd661pjmlwh" path="res://musique/music_combat_ou_moment_exitant.wav" id="15_82xsv"]
+[ext_resource type="AudioStream" uid="uid://0snrbflw47mv" path="res://musique/porte_ascenceur_qui_souvre.wav" id="16_getpj"]
+[ext_resource type="AudioStream" uid="uid://oq818fkv4fy" path="res://musique/pour_devant_ecolyne.mp3" id="17_ryguw"]
+
+[node name="Main" type="Node2D" unique_id=1155026588]
+position = Vector2(5346, 662)
+script = ExtResource("1_w48qg")
+>>>>>>> Stashed changes
 
 [node name="ExampleBalloon" parent="." unique_id=1434168376 instance=ExtResource("2_h2yge")]
 visible = false
@@ -20,6 +34,7 @@ visible = false
 visible = false
 
 [node name="Lab" parent="." unique_id=789308680 instance=ExtResource("3_1bvp3")]
+<<<<<<< Updated upstream
 visible = false
 position = Vector2(1, 54)
 metadata/_edit_group_ = true
@@ -35,16 +50,63 @@ position = Vector2(-731, 3409)
 [node name="Reception" parent="." unique_id=366793781 instance=ExtResource("6_272bh")]
 visible = false
 position = Vector2(-755, 5618)
+=======
+position = Vector2(-4525, -3082)
+metadata/_edit_group_ = true
+
+[node name="Corridors" parent="." unique_id=1806354436 instance=ExtResource("4_lquwl")]
+position = Vector2(-9766, -1387)
+
+[node name="HrDepartment" parent="." unique_id=910620733 instance=ExtResource("10_efxa6")]
+position = Vector2(-1983, -1161)
+metadata/_edit_group_ = true
+
+[node name="Rue_Commerciale" parent="." unique_id=1907600824 instance=ExtResource("7_272bh")]
+position = Vector2(-9535, -4451)
+
+[node name="District_Gouvernemental" type="Node2D" parent="." unique_id=542401091]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="District_Gouvernemental" unique_id=1310021361]
+
+[node name="Reception" parent="." unique_id=366793781 instance=ExtResource("6_272bh")]
+position = Vector2(-7888, -27)
+>>>>>>> Stashed changes
 
 [node name="HospitalInterior" parent="." unique_id=522132362 instance=ExtResource("7_kek77")]
-position = Vector2(-71, -179)
+position = Vector2(-5938, -2950)
 
 [node name="DevantEcolyne" parent="." unique_id=2058702724 instance=ExtResource("7_5vw27")]
+<<<<<<< Updated upstream
 visible = false
 position = Vector2(1863, -918)
 
 [node name="CharacterBody2D" parent="." unique_id=1550595919 instance=ExtResource("1_0xm2m")]
 position = Vector2(3197, -903.00006)
+=======
+position = Vector2(-4391, -4704)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=587704404]
+stream = ExtResource("11_ycdy4")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="AudioStreamPlayer" unique_id=1365027272]
+stream = ExtResource("12_w48qg")
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="AudioStreamPlayer" unique_id=1693751141]
+stream = ExtResource("13_vivmo")
+script = ExtResource("14_074og")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="AudioStreamPlayer" unique_id=520444431]
+stream = ExtResource("15_82xsv")
+
+[node name="AudioStreamPlayer2D2" type="AudioStreamPlayer2D" parent="AudioStreamPlayer" unique_id=1294273994]
+stream = ExtResource("16_getpj")
+
+[node name="AudioStreamPlayer2D3" type="AudioStreamPlayer2D" parent="AudioStreamPlayer" unique_id=1822062052]
+stream = ExtResource("17_ryguw")
+
+[node name="CharacterBody2D" parent="." unique_id=1550595919 instance=ExtResource("1_0xm2m")]
+position = Vector2(-2643.9998, -3607.0005)
+>>>>>>> Stashed changes
 scale = Vector2(1.75, 1.75)
 collision_mask = 31
 

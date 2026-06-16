@@ -1,5 +1,0 @@
-[gd_scene format=3 uid="uid://eunex66r0314"]
-
-[node name="District_Gouvernemental" type="Node2D" unique_id=198147726]
-
-[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1765727804]

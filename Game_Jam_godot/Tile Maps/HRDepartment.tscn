@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://cctkvyootkh50" path="res://Tile Maps/Sprites/Office 32x32/Room_Builder_Office_32x32.png" id="4_oto87"]
 [ext_resource type="Texture2D" uid="uid://u7d6n01iev4y" path="res://Tile Maps/Sprites/Laboratory 32x32/vectoraith_tileset_interior_laboratory_MAIN_ATLAS_32x32.png" id="5_ol4fu"]
 [ext_resource type="Texture2D" uid="uid://dqf8i3j8sf6o1" path="res://Tile Maps/Sprites/Laboratory 32x32/tilesethospital-4.png" id="6_iytdd"]
+[ext_resource type="Script" uid="uid://deylu1lesn42f" path="res://Tile Maps/mapsScripts/area_2drh_dpt.gd" id="7_oto87"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vop52"]
 texture = ExtResource("5_ol4fu")
@@ -28249,6 +28250,9 @@ sources/5 = SubResource("TileSetAtlasSource_u7t4s")
 sources/6 = SubResource("TileSetAtlasSource_8s08e")
 sources/8 = SubResource("TileSetAtlasSource_f76to")
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iytdd"]
+size = Vector2(61, 15)
+
 [node name="HrDepartment" type="Node2D" unique_id=910620733]
 
 [node name="FondNoir" type="TileMapLayer" parent="." unique_id=767689903]
@@ -28293,3 +28297,14 @@ tile_set = SubResource("TileSet_34mb8")
 z_index = 2
 tile_map_data = PackedByteArray("AADx/wsABQAFAAwAAAAuAAsACAAKACAAAAAvAAsACAALACAAAAAwAAsACAAMACAAAAAsAAoABQALAAwAAAAtAAoABQAMAAwAAAA2AAoABQAHAAoAAAA2AAsABQAHAAsAAAA3AAoABQAIAAoAAAA3AAsABQAIAAsAAAAuAAwACAAKACEAAAAvAAwACAALACEAAAAwAAwACAAMACEAAAAlAPn/BQANAAoAAAAmAPn/BQAOAAoAAAAnAPn/BQAPAAoAAAAsAPn/BQANAAoAAAAtAPn/BQAOAAoAAAAuAPn/BQAPAAoAAAA2APn/BQANAAgAAAA3APn/BQAOAAgAAAA4APn/BQAPAAgAAAAlAPr/BQANAA0AAAAmAPr/BQAOAA0AAAAmAPv/BQAOAA4AAAAnAPr/BQAPAA0AAAAsAPr/BQANAA0AAAAtAPr/BQAOAA0AAAAtAPv/BQAOAA4AAAApAPr/BQAOAA8AAAApAPv/BQAOABAAAAAqAPr/BQAPAA8AAAAqAPv/BQAPABAAAAAzAPr/BQAHABoAAAAzAPv/BQAHABsAAAA0APr/BQAIABoAAAA0APv/BQAIABsAAAA1APr/BQAJABoAAAA1APv/BQAJABsAAAAvAPr/BQAKABoAAAAvAPv/BQAKABsAAAAwAPr/BQALABoAAAAwAPv/BQALABsAAAAxAPr/BQAMABoAAAAxAPv/BQAMABsAAAA2APr/BQANABwAAAA2APv/BQANAB0AAAA3APr/BQAOABwAAAA3APv/BQAOAB0AAAA4APr/BQAPABwAAAA4APv/BQAPAB0AAAApAAIABQANABwAAAApAAMABQANAB0AAAAqAAIABQAOABwAAAAqAAMABQAOAB0AAAArAAIABQAPABwAAAArAAMABQAPAB0AAAAwAAIABQAHABoAAAAwAAMABQAHABsAAAAxAAIABQAIABoAAAAxAAMABQAIABsAAAAyAAIABQAJABoAAAAyAAMABQAJABsAAAA3AAIABQAKABoAAAA3AAMABQAKABsAAAA4AAIABQALABoAAAA4AAMABQALABsAAAA5AAIABQAMABoAAAA5AAMABQAMABsAAAAmAAEABQANAAoAAAAnAAEABQAOAAoAAAAoAAEABQAPAAoAAAA0AAEABQANAAoAAAA1AAEABQAOAAoAAAA2AAEABQAPAAoAAAAwAAEABQANAAgAAAAxAAEABQAOAAgAAAAyAAEABQAPAAgAAAAmAAIABQANAA0AAAAnAAIABQAOAA0AAAAoAAIABQAPAA0AAAA0AAIABQANAAwAAAA1AAIABQAOAAwAAAA2AAIABQAPAAwAAAD3/wsABQAIAAkAAAD4/wsABQAJAAkAAAD3/woABQAIAAgAAAD4/woABQAJAAgAAAA=")
 tile_set = SubResource("TileSet_rhbcj")
+
+[node name="Area2DRHDpt" type="Area2D" parent="." unique_id=375830081]
+position = Vector2(-1216, 443)
+script = ExtResource("7_oto87")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2DRHDpt" unique_id=1404763902]
+position = Vector2(16, 1)
+shape = SubResource("RectangleShape2D_iytdd")
+
+[connection signal="body_entered" from="Area2DRHDpt" to="Area2DRHDpt" method="_on_body_entered"]
+[connection signal="body_exited" from="Area2DRHDpt" to="Area2DRHDpt" method="_on_body_exited"]

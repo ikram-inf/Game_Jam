@@ -1,0 +1,150 @@
+[gd_scene format=3 uid="uid://rvj5cnkaj8g"]
+
+[ext_resource type="Script" uid="uid://cr18cdliwcr48" path="res://ui-ux/charger_partie.gd" id="1_i5jes"]
+[ext_resource type="FontFile" uid="uid://ii3qdyrifj4" path="res://fonts/dogica/dogicapixel.ttf" id="1_tdp6e"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_txwvo"]
+bg_color = Color(0.047058824, 0.19215687, 0.20392157, 0.5019608)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.4745098, 0.8235294, 0.84313726, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+shadow_color = Color(0, 0, 0, 0.3137255)
+shadow_size = 1
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i5jes"]
+bg_color = Color(0.047058824, 0.19215687, 0.20392157, 0.39215687)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.39215687, 0.9019608, 0.9411765, 1)
+border_blend = true
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_right = 2.0
+expand_margin_bottom = 2.0
+shadow_color = Color(0, 0, 0, 0.24313726)
+shadow_size = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m8t3s"]
+bg_color = Color(0.011764706, 0.09019608, 0.09803922, 0.68235296)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_right = 2.0
+expand_margin_bottom = 2.0
+shadow_color = Color(0, 0, 0, 0.3137255)
+shadow_size = 1
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_10r2e"]
+bg_color = Color(0.39215687, 0.8235294, 0.8627451, 0.39215687)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.47272015, 0.8224613, 0.8446363, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_right = 2.0
+expand_margin_bottom = 2.0
+shadow_color = Color(0, 0.16078432, 0.17254902, 0.14901961)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_85327"]
+bg_color = Color(0.39215687, 0.8235294, 0.8627451, 0.39215687)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.47272015, 0.8224613, 0.8446363, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_right = 2.0
+expand_margin_bottom = 2.0
+shadow_color = Color(0, 0.16078432, 0.17254902, 0.14901961)
+
+[node name="ChargerPartie" type="Control" unique_id=1335186803]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_i5jes")
+
+[node name="Panel" type="Panel" parent="." unique_id=796535366]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -180.0
+offset_top = -132.0
+offset_right = 180.0
+offset_bottom = 131.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_txwvo")
+
+[node name="Paramètres" type="Label" parent="." unique_id=964834345]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -53.0
+offset_top = -113.0
+offset_right = 54.0
+offset_bottom = -99.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_tdp6e")
+theme_override_font_sizes/font_size = 12
+text = "CHARGER UNE PARTIE"
+
+[node name="boutonRetour" type="Button" parent="." unique_id=606710420]
+custom_minimum_size = Vector2(25, 10)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -35.0
+offset_top = -44.0
+offset_right = 36.0
+offset_bottom = -30.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("1_tdp6e")
+theme_override_font_sizes/font_size = 9
+theme_override_styles/normal = SubResource("StyleBoxFlat_i5jes")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_m8t3s")
+theme_override_styles/hover = SubResource("StyleBoxFlat_10r2e")
+theme_override_styles/focus = SubResource("StyleBoxFlat_85327")
+text = "RETOUR"

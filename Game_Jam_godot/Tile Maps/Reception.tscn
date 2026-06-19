@@ -28,7 +28,6 @@
 [ext_resource type="Texture2D" uid="uid://csf42exf18kyx" path="res://Tile Maps/Sprites/ecolynePixels/LPixel.png" id="25_mw3ks"]
 [ext_resource type="Texture2D" uid="uid://st7flyxmx4s4" path="res://Tile Maps/Sprites/ecolynePixels/YPixel.png" id="27_ff3ne"]
 [ext_resource type="Texture2D" uid="uid://cy73swvaigqt3" path="res://Tile Maps/Sprites/ecolynePixels/NPixel.png" id="28_4ocf2"]
-[ext_resource type="Script" uid="uid://crlao7xd2i7px" path="res://Tile Maps/mapsScripts/area_2d_reception.gd" id="29_eptv7"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_p4023"]
 texture = ExtResource("1_7hr7m")
@@ -38488,9 +38487,6 @@ sources/1 = SubResource("TileSetAtlasSource_356mo")
 sources/3 = SubResource("TileSetAtlasSource_h8dro")
 sources/7 = SubResource("TileSetAtlasSource_6xwcm")
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_3l8ts"]
-size = Vector2(61, 15)
-
 [node name="Reception" type="Node2D" unique_id=366793781]
 
 [node name="Sol" type="TileMapLayer" parent="." unique_id=672061899]
@@ -38531,14 +38527,3 @@ tile_set = SubResource("TileSet_lg7dk")
 z_index = 1
 tile_map_data = PackedByteArray("AAARABIAEQAOAAsAAAARABMAEQAOAAwAAAASABIAEQAPAAsAAAASABMAEQAPAAwAAAAQABIAEQAUAAwAAAAQABMAEQAUAA0AAAAYABUAEAALACwAAAAHABMADQAMAAgAAAAIABMADQANAAgAAAAJABMADQAMAAgAAAA=")
 tile_set = SubResource("TileSet_lg7dk")
-
-[node name="Area2DReception" type="Area2D" parent="." unique_id=2140596648]
-position = Vector2(-286, 831)
-script = ExtResource("29_eptv7")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2DReception" unique_id=648287945]
-position = Vector2(14, 1)
-shape = SubResource("RectangleShape2D_3l8ts")
-
-[connection signal="body_entered" from="Area2DReception" to="Area2DReception" method="_on_body_entered"]
-[connection signal="body_exited" from="Area2DReception" to="Area2DReception" method="_on_body_exited"]

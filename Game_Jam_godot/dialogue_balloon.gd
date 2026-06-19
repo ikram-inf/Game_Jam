@@ -136,7 +136,6 @@ func apply_dialogue_line() -> void:
 
 	character_label.visible = not dialogue_line.character.is_empty()
 	character_label.text = tr(dialogue_line.character, "dialogue")
-	$Balloon/boiteDialogue/PositionNom/NomFond.visible = not dialogue_line.character.is_empty()
 
 	# Corps/pose
 	var portrait_path = "res://portraits/%s/zephyra/ZephyraPose1.png" % dialogue_line.character
@@ -219,7 +218,6 @@ func apply_dialogue_line() -> void:
 
 	dialogue_label.show()
 	if not dialogue_line.text.is_empty():
-		dialogue_label.seconds_per_step = Global.vitesse_texte
 		dialogue_label.type_out()
 		await dialogue_label.finished_typing
 

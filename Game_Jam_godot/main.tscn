@@ -1,15 +1,17 @@
 [gd_scene format=3 uid="uid://dhrjgdodtih1a"]
 
 [ext_resource type="PackedScene" uid="uid://ckm2h6h0ct4lm" path="res://zephyraSprite.tscn" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://b2hsyauj3ukbi" path="res://Tile Maps/mapsScripts/main.gd" id="1_w48qg"]
 [ext_resource type="PackedScene" uid="uid://gt4rrmcjly2f" path="res://node_2d.tscn" id="2_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://ij4u1hjulvhs" path="res://dialogue_balloon.tscn" id="2_h2yge"]
 [ext_resource type="PackedScene" uid="uid://dwv37feb50t4t" path="res://Tile Maps/Lab.tscn" id="3_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://vng8ttxyynn7" path="res://Tile Maps/Calystria/rue_ecolyne.tscn" id="3_dg77c"]
 [ext_resource type="PackedScene" uid="uid://cibyp0stf3n6s" path="res://Tile Maps/Corridors.tscn" id="4_lquwl"]
 [ext_resource type="PackedScene" uid="uid://cca536058cf0r" path="res://Tile Maps/Reception.tscn" id="6_272bh"]
 [ext_resource type="PackedScene" uid="uid://e8rfvw11xo2n" path="res://Tile Maps/DevantEcolyne.tscn" id="7_5vw27"]
+[ext_resource type="PackedScene" uid="uid://o5bhu50nlg5f" path="res://Tile Maps/Calystria/Rue_Commerciale.tscn" id="7_272bh"]
 [ext_resource type="PackedScene" uid="uid://bdkdlw8jv7d48" path="res://Tile Maps/hospital_interior.tscn" id="7_kek77"]
 [ext_resource type="PackedScene" uid="uid://b46fwbuxgn2un" path="res://Tile Maps/HRDepartment.tscn" id="10_efxa6"]
-<<<<<<< HEAD
 [ext_resource type="PackedScene" uid="uid://wthjjd1keyhn" path="res://Tile Maps/Calystria/place_centrale.tscn" id="11_efxa6_new"]
 [ext_resource type="Texture2D" uid="uid://ypmjqymn57f4" path="res://sprites/character_secretaire.png" id="11_w48qg"]
 [ext_resource type="AudioStream" uid="uid://cplvdk4fqrawk" path="res://musique/musique_pour_quand_le_joueur_réfléchis.mp3" id="11_ycdy4"]
@@ -33,35 +35,11 @@
 [node name="Main" type="Node2D" unique_id=1155026588]
 position = Vector2(530, 191)
 script = ExtResource("1_w48qg")
-=======
-<<<<<<< Updated upstream
-
-[node name="Main" type="Node2D" unique_id=1155026588]
-<<<<<<< Updated upstream
-position = Vector2(530, 191)
-=======
-[ext_resource type="AudioStream" uid="uid://cplvdk4fqrawk" path="res://musique/musique_pour_quand_le_joueur_réfléchis.mp3" id="11_ycdy4"]
-[ext_resource type="AudioStream" uid="uid://bwjwl05wdi3d" path="res://musique/mussique_a_mettre_pdnt_quete.mp3" id="12_w48qg"]
-[ext_resource type="AudioStream" uid="uid://krj7odmtkxnl" path="res://musique/quand_joueur_gagne_level.wav" id="13_vivmo"]
-[ext_resource type="Script" uid="uid://d10m3dq0nfup5" path="res://audio_interaction.gd" id="14_074og"]
-[ext_resource type="AudioStream" uid="uid://dsrd661pjmlwh" path="res://musique/music_combat_ou_moment_exitant.wav" id="15_82xsv"]
-[ext_resource type="AudioStream" uid="uid://0snrbflw47mv" path="res://musique/porte_ascenceur_qui_souvre.wav" id="16_getpj"]
-[ext_resource type="AudioStream" uid="uid://oq818fkv4fy" path="res://musique/pour_devant_ecolyne.mp3" id="17_ryguw"]
-
-[node name="Main" type="Node2D" unique_id=1155026588]
-position = Vector2(5346, 662)
-script = ExtResource("1_w48qg")
->>>>>>> Stashed changes
-=======
-position = Vector2(531, 191)
->>>>>>> Stashed changes
->>>>>>> parent of 40ab8f7 (fix(map) : résolutions conflits)
 
 [node name="ExampleBalloon" parent="." unique_id=1434168376 instance=ExtResource("2_h2yge")]
 
 [node name="DialogueLauncher" parent="." unique_id=328740946 instance=ExtResource("2_0xm2m")]
 
-<<<<<<< HEAD
 [node name="Rue_Ecolyne" parent="." unique_id=153209841 instance=ExtResource("3_dg77c")]
 
 [node name="Place_Centrale" parent="." unique_id=1217439490 instance=ExtResource("11_efxa6_new")]
@@ -69,41 +47,17 @@ position = Vector2(633, -2860)
 
 [node name="Lab" parent="." unique_id=789308680 instance=ExtResource("3_1bvp3")]
 position = Vector2(1, 54)
-=======
-[node name="Lab" parent="." unique_id=789308680 instance=ExtResource("3_1bvp3")]
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-visible = false
-=======
->>>>>>> Stashed changes
-position = Vector2(1, 54)
-metadata/_edit_group_ = true
-
-[node name="Corridors" parent="." unique_id=1806354436 instance=ExtResource("4_lquwl")]
-position = Vector2(-1419, 1139)
-
-[node name="HrDepartment" parent="." unique_id=910620733 instance=ExtResource("10_efxa6")]
-position = Vector2(-731, 3409)
-
-[node name="Reception" parent="." unique_id=366793781 instance=ExtResource("6_272bh")]
-position = Vector2(-755, 5618)
-=======
->>>>>>> parent of 40ab8f7 (fix(map) : résolutions conflits)
-position = Vector2(-4525, -3082)
 metadata/_edit_group_ = true
 
 [node name="Corridors" parent="." unique_id=1806354436 instance=ExtResource("4_lquwl")]
 position = Vector2(-1057, 1269)
-position = Vector2(-9766, -1387)
 
 [node name="HrDepartment" parent="." unique_id=910620733 instance=ExtResource("10_efxa6")]
 position = Vector2(-731, 3409)
-position = Vector2(-1983, -1161)
 metadata/_edit_group_ = true
 
 [node name="Rue_Commerciale" parent="." unique_id=1907600824 instance=ExtResource("7_272bh")]
 position = Vector2(-7243, -1912)
-position = Vector2(-9535, -4451)
 
 [node name="District_Gouvernemental" type="Node2D" parent="." unique_id=542401091]
 
@@ -111,23 +65,29 @@ position = Vector2(-9535, -4451)
 
 [node name="Reception" parent="." unique_id=366793781 instance=ExtResource("6_272bh")]
 position = Vector2(-755, 5618)
-position = Vector2(-7888, -27)
->>>>>>> Stashed changes
 
 [node name="HospitalInterior" parent="." unique_id=522132362 instance=ExtResource("7_kek77")]
 position = Vector2(-71, -179)
-position = Vector2(-5938, -2950)
 
 [node name="DevantEcolyne" parent="." unique_id=2058702724 instance=ExtResource("7_5vw27")]
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
 visible = false
 position = Vector2(1863, -918)
 
-[node name="CharacterBody2D" parent="." unique_id=1550595919 instance=ExtResource("1_0xm2m")]
-position = Vector2(3197, -903.00006)
-=======
-position = Vector2(-4391, -4704)
+[node name="CharacterBody2D2" parent="." unique_id=1294696357 instance=ExtResource("1_0xm2m")]
+position = Vector2(2459, 20.999939)
+scale = Vector2(1.75, 1.75)
+
+[node name="Sprite2D2" type="Sprite2D" parent="CharacterBody2D2" unique_id=320905579]
+position = Vector2(-17.142822, 48)
+scale = Vector2(1, 2.3839273)
+texture = ExtResource("11_w48qg")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="CharacterBody2D2" unique_id=1356433629]
+position = Vector2(-437.14282, 541.1429)
+shape = SubResource("RectangleShape2D_vivmo")
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D2" unique_id=2048082200]
+position = Vector2(-92.57141, 136.5715)
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=587704404]
 stream = ExtResource("11_ycdy4")
@@ -137,7 +97,6 @@ stream = ExtResource("12_w48qg")
 
 [node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="AudioStreamPlayer" unique_id=1693751141]
 stream = ExtResource("13_vivmo")
-script = ExtResource("14_074og")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="AudioStreamPlayer" unique_id=520444431]
 stream = ExtResource("15_82xsv")
@@ -148,24 +107,53 @@ stream = ExtResource("16_getpj")
 [node name="AudioStreamPlayer2D3" type="AudioStreamPlayer2D" parent="AudioStreamPlayer" unique_id=1822062052]
 stream = ExtResource("17_ryguw")
 
-[node name="CharacterBody2D" parent="." unique_id=1550595919 instance=ExtResource("1_0xm2m")]
-<<<<<<< HEAD
-position = Vector2(-755.0001, -397.99988)
-position = Vector2(3197, -903.00006)
-=======
-position = Vector2(-2643.9998, -3607.0005)
->>>>>>> Stashed changes
-=======
-position = Vector2(1863, -918)
+[node name="CharacterBody2D3" type="CharacterBody2D" parent="." unique_id=875068533]
 
-[node name="CharacterBody2D" parent="." unique_id=1550595919 groups=["player"] instance=ExtResource("1_0xm2m")]
-position = Vector2(3241, -479)
-rotation = 0.004218921
->>>>>>> Stashed changes
->>>>>>> parent of 40ab8f7 (fix(map) : résolutions conflits)
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D3" unique_id=461916534]
+texture = ExtResource("18_d13ii")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D3" unique_id=671938227]
+shape = SubResource("RectangleShape2D_lswn8")
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D3" unique_id=1193881166]
+position = Vector2(-7, 8)
+
+[node name="CharacterBody2D4" type="CharacterBody2D" parent="." unique_id=1765467446]
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D4" unique_id=1756259021]
+texture = ExtResource("19_1u8w0")
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D4" unique_id=398460175]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D4" unique_id=1905351160]
+shape = SubResource("RectangleShape2D_a6jrf")
+one_way_collision = true
+
+[node name="CharacterBody2D5" type="CharacterBody2D" parent="." unique_id=1888497863]
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D5" unique_id=2031312321]
+texture = ExtResource("20_0odxb")
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D5" unique_id=1781346901]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D5" unique_id=659477505]
+shape = SubResource("RectangleShape2D_xuqvo")
+
+[node name="CharacterBody2D" parent="." unique_id=1550595919 instance=ExtResource("1_0xm2m")]
+position = Vector2(3197, -903.00006)
 scale = Vector2(1.75, 1.75)
 collision_mask = 31
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1091947337]
 position = Vector2(570, 320)
 zoom = Vector2(0.6, 0.6)
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1684576870]
+modulate = Color(1, 1, 1, 0)
+z_index = 2
+offset_left = -23847.0
+offset_top = -5804.0
+offset_right = 25963.0
+offset_bottom = 12180.0
+color = Color(0, 0, 0, 1)
+metadata/_edit_lock_ = true

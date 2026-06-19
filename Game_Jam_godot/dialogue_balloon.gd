@@ -71,16 +71,10 @@ var mutation_cooldown: Timer = Timer.new()
 @onready var progress: Polygon2D = %Progress
 
 
-func _on_skip_pressed() -> void:
-	if dialogue_label.is_typing:
-		dialogue_label.skip_typing()
-	else:
-		next(dialogue_line.next_id)
-
 func _ready() -> void:
 	balloon.hide()
 	Engine.get_singleton("DialogueManager").mutated.connect(_on_mutated)
-	
+
 	# If the responses menu doesn't have a next action set, use this one
 	if responses_menu.next_action.is_empty():
 		responses_menu.next_action = next_action
@@ -99,8 +93,10 @@ func _process(delta: float) -> void:
 		progress.visible = not dialogue_label.is_typing and dialogue_line.responses.size() == 0 and not dialogue_line.has_tag("voice")
 
 
-
-
+func _unhandled_input(_event: InputEvent) -> void:
+	# Only the balloon is allowed to handle input while it's showing
+	if will_block_other_input:
+		get_viewport().set_input_as_handled()
 
 
 func _notification(what: int) -> void:
@@ -136,6 +132,7 @@ func apply_dialogue_line() -> void:
 
 	character_label.visible = not dialogue_line.character.is_empty()
 	character_label.text = tr(dialogue_line.character, "dialogue")
+	$Balloon/boiteDialogue/PositionNom/NomFond.visible = not dialogue_line.character.is_empty()
 
 	# Corps/pose
 	var portrait_path = "res://portraits/%s/zephyra/ZephyraPose1.png" % dialogue_line.character
@@ -218,6 +215,7 @@ func apply_dialogue_line() -> void:
 
 	dialogue_label.show()
 	if not dialogue_line.text.is_empty():
+		dialogue_label.seconds_per_step = Global.vitesse_texte
 		dialogue_label.type_out()
 		await dialogue_label.finished_typing
 

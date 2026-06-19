@@ -70,7 +70,6 @@ position = Vector2(-755, 5618)
 position = Vector2(-71, -179)
 
 [node name="DevantEcolyne" parent="." unique_id=2058702724 instance=ExtResource("7_5vw27")]
-visible = false
 position = Vector2(1863, -918)
 
 [node name="CharacterBody2D2" parent="." unique_id=1294696357 instance=ExtResource("1_0xm2m")]
@@ -140,13 +139,13 @@ texture = ExtResource("20_0odxb")
 shape = SubResource("RectangleShape2D_xuqvo")
 
 [node name="CharacterBody2D" parent="." unique_id=1550595919 instance=ExtResource("1_0xm2m")]
-position = Vector2(3197, -903.00006)
+position = Vector2(-755.0001, -397.99988)
 scale = Vector2(1.75, 1.75)
-collision_mask = 31
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1091947337]
-position = Vector2(570, 320)
+position = Vector2(573.7143, 333.71445)
 zoom = Vector2(0.6, 0.6)
+metadata/_edit_group_ = true
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1684576870]
 modulate = Color(1, 1, 1, 0)

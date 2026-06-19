@@ -2,7 +2,6 @@
 
 Zephyra: Hmm... [wait=1.0] Et si je mélangeais de l'alizarine et de l'indigotine... [#mood=reflexion]
 Zephyra: Ça pourrait donner un joli rendu. [#mood=dubitative]
-=> END!
 Zephyra: Mais avant il faut que je récupère de l'acide tannique. [#mood=serieuse]
 Zephyra: Afin de fixer et protéger la fibre naturelle avant l'utilisation de l'acide acétique pour ajuster le pH. [#mood=parle1]
 Zephyra: Le pH ne doit pas dépasser 6,5. [#mood=serieuse]
@@ -37,7 +36,6 @@ Voulez-vous poursuivre le dialogue ?
 	Zephyra: Des heures... [wait=0.5] des mois de travail... [wait=0.5] ruinés par une visite non annoncée... [#mood=coupee]
 	Zephyra: Mais maintenant qu'il est là... [wait=1.0] autant voir ce qu'il veut. [#mood=dubitative]
 
-<<<<<<< HEAD
 	=> END
 
 ~ argent
@@ -71,8 +69,4 @@ Où souhaitez-vous aller ?
 	=> END
 - Département des ressources humaines (1)
 	set Global.etage = 1
-<<<<<<< HEAD
-	=> END
-=======
-	=> END
->>>>>>> origin/main
+

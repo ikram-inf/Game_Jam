@@ -1,16 +1,24 @@
 extends CharacterBody2D
 
+const MENU_PAUSE = preload("res://ui-ux/menu.tscn")
+var instance_menu_pause = null
+
 func _ready():
 	add_to_group("player")
 	if Global.spawn_position != Vector2.ZERO:
 		position = Global.spawn_position
 		Global.spawn_position = Vector2.ZERO
 
-# On ajoute une vitesse pour que le personnage ne bouge pas à 1 pixel par seconde
 var SPEED = 150.0
 
 func _physics_process(delta):
-	
+	if Input.is_action_just_pressed("Pause") and not Global.dialogue_en_cours:
+		_toggle_menu_pause()
+
+	if get_tree().paused or Global.dialogue_en_cours:
+		$AnimationTree.active = false
+		return
+
 	velocity = Vector2.ZERO 
 	
 	if Input.is_action_pressed("Droite"):
@@ -25,7 +33,6 @@ func _physics_process(delta):
 		SPEED = 400.0
 	else:
 		SPEED = 150.0
-	# On normalise la vitesse pour éviter que le perso aille plus vite en diagonale
 	if velocity.length() > 0:
 		velocity = velocity.normalized() * SPEED
 		
@@ -36,4 +43,23 @@ func _physics_process(delta):
 		$AnimationTree.get("parameters/playback").travel("Walk")
 		$AnimationTree.set("parameters/Walk/blend_position", velocity)
 	move_and_slide()
-	
+
+
+func _toggle_menu_pause() -> void:
+	if instance_menu_pause == null:
+		instance_menu_pause = MENU_PAUSE.instantiate()
+		instance_menu_pause.process_mode = Node.PROCESS_MODE_ALWAYS
+		get_tree().root.add_child(instance_menu_pause)
+		instance_menu_pause.demande_fermeture.connect(_fermer_menu_pause)
+		get_tree().paused = true
+	else:
+		_fermer_menu_pause()
+
+func _fermer_menu_pause() -> void:
+	if instance_menu_pause:
+		if instance_menu_pause.is_connected("demande_fermeture", _fermer_menu_pause):
+			instance_menu_pause.demande_fermeture.disconnect(_fermer_menu_pause)
+		
+		instance_menu_pause.queue_free()
+		instance_menu_pause = null
+		get_tree().paused = false

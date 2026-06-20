@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cr18cdliwcr48" path="res://ui-ux/charger_partie.gd" id="1_i5jes"]
 [ext_resource type="FontFile" uid="uid://ii3qdyrifj4" path="res://fonts/dogica/dogicapixel.ttf" id="1_tdp6e"]
+[ext_resource type="FontFile" uid="uid://bapgongqi8ji7" path="res://fonts/dePixel/DePixelBreit.otf" id="3_m8t3s"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_txwvo"]
 bg_color = Color(0.047058824, 0.19215687, 0.20392157, 0.5019608)
@@ -86,6 +87,7 @@ expand_margin_bottom = 2.0
 shadow_color = Color(0, 0.16078432, 0.17254902, 0.14901961)
 
 [node name="ChargerPartie" type="Control" unique_id=1335186803]
+process_mode = 3
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -94,7 +96,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_i5jes")
 
-[node name="Panel" type="Panel" parent="." unique_id=796535366]
+[node name="PanelChargerPartie" type="Panel" parent="." unique_id=796535366]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -109,24 +111,31 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_txwvo")
 
-[node name="Paramètres" type="Label" parent="." unique_id=964834345]
+[node name="ScrollContainer" type="ScrollContainer" parent="PanelChargerPartie" unique_id=284009066]
+custom_minimum_size = Vector2(320, 130)
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -53.0
-offset_top = -113.0
-offset_right = 54.0
-offset_bottom = -99.0
+offset_left = -160.0
+offset_top = -51.5
+offset_right = 160.0
+offset_bottom = 78.5
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_fonts/font = ExtResource("1_tdp6e")
-theme_override_font_sizes/font_size = 12
-text = "CHARGER UNE PARTIE"
+theme_override_constants/scrollbar_h_separation = 0
+theme_override_constants/scrollbar_v_separation = 0
 
-[node name="boutonRetour" type="Button" parent="." unique_id=606710420]
+[node name="ListeSauvegardes" type="VBoxContainer" parent="PanelChargerPartie/ScrollContainer" unique_id=153526988]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="boutonRetour" type="Button" parent="PanelChargerPartie" unique_id=606710420]
 custom_minimum_size = Vector2(25, 10)
 layout_mode = 1
 anchors_preset = 7
@@ -135,9 +144,9 @@ anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
 offset_left = -35.0
-offset_top = -44.0
+offset_top = -34.0
 offset_right = 36.0
-offset_bottom = -30.0
+offset_bottom = -20.0
 grow_horizontal = 2
 grow_vertical = 0
 size_flags_vertical = 4
@@ -148,3 +157,42 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_m8t3s")
 theme_override_styles/hover = SubResource("StyleBoxFlat_10r2e")
 theme_override_styles/focus = SubResource("StyleBoxFlat_85327")
 text = "RETOUR"
+
+[node name="Warning" type="Label" parent="PanelChargerPartie" unique_id=1268578651]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -86.5
+offset_right = 180.0
+offset_bottom = 90.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_m8t3s")
+theme_override_font_sizes/font_size = 9
+text = "Au-delà de 10 sauvegardes, la plus ancienne est automatiquement écrasée."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="ChargerPartie" type="Label" parent="." unique_id=964834345]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -88.0
+offset_top = -113.0
+offset_right = 90.0
+offset_bottom = -97.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_tdp6e")
+theme_override_font_sizes/font_size = 12
+text = "CHARGER UNE PARTIE"
+
+[connection signal="pressed" from="PanelChargerPartie/boutonRetour" to="." method="_on_bouton_retour_pressed"]

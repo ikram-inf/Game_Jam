@@ -15,11 +15,11 @@ func _ready():
 
 func mettre_a_jour_boutons():
 	var mapping = {
-		"Avancer": $"ParametresTouches/Conteneur HBOX - AVANCER ET RECULER/HBoxContainer - AVANCER/premiereToucheAvancer",
-		"Reculer": $"ParametresTouches/Conteneur HBOX - AVANCER ET RECULER/HBoxContainer - RECULER/premierBoutonReculer",
-		"Droite": $"ParametresTouches/Conteneur HBOX - DROITE ET GAUCHE/HBoxContainer - DROITE/premiereToucheDroite",
-		"Gauche": $"ParametresTouches/Conteneur HBOX - DROITE ET GAUCHE/HBoxContainer - GAUCHE/premiereToucheGauche",
-		"Sprint": $"ParametresClassiques/HBoxContainer - SPRINT/premiereToucheSprint"
+		"Avancer": $"Panel/ParametresTouches/Conteneur HBOX - AVANCER ET RECULER/HBoxContainer - AVANCER/premiereToucheAvancer",
+		"Reculer": $"Panel/ParametresTouches/Conteneur HBOX - AVANCER ET RECULER/HBoxContainer - RECULER/premierBoutonReculer",
+		"Droite": $"Panel/ParametresTouches/Conteneur HBOX - DROITE ET GAUCHE/HBoxContainer - DROITE/premiereToucheDroite",
+		"Gauche": $"Panel/ParametresTouches/Conteneur HBOX - DROITE ET GAUCHE/HBoxContainer - GAUCHE/premiereToucheGauche",
+		"Sprint": $"Panel/ParametresClassiques/HBoxContainer - SPRINT/premiereToucheSprint"
 	}
 	
 	for action in mapping:
@@ -118,36 +118,38 @@ func charger_touches():
 					
 	if config.has_section_key("parametres", "vitesse_texte"):
 		vitesse_texte = config.get_value("parametres", "vitesse_texte")
-		$"ParametresClassiques/HBoxContainer - TEXT SPEED/pourcentage".text = str(int(vitesse_texte * 100)) + " %"
+		$"Panel/ParametresClassiques/HBoxContainer - TEXT SPEED/pourcentage".text = str(int(vitesse_texte * 100)) + " %"
 		Global.vitesse_texte = 0.02 / vitesse_texte
 
-func _on_premiere_touche_avancer_pressed(): _on_touche_pressed("Avancer", $"ParametresTouches/Conteneur HBOX - AVANCER ET RECULER/HBoxContainer - AVANCER/premiereToucheAvancer")
-func _on_premier_bouton_reculer_pressed(): _on_touche_pressed("Reculer", $"ParametresTouches/Conteneur HBOX - AVANCER ET RECULER/HBoxContainer - RECULER/premierBoutonReculer")
-func _on_premiere_touche_droite_pressed(): _on_touche_pressed("Droite", $"ParametresTouches/Conteneur HBOX - DROITE ET GAUCHE/HBoxContainer - DROITE/premiereToucheDroite")
-func _on_premiere_touche_gauche_pressed(): _on_touche_pressed("Gauche", $"ParametresTouches/Conteneur HBOX - DROITE ET GAUCHE/HBoxContainer - GAUCHE/premiereToucheGauche")
-func _on_premiere_touche_sprint_pressed(): _on_touche_pressed("Sprint", $"ParametresClassiques/HBoxContainer - SPRINT/premiereToucheSprint")
-func _on_bouton_retour_pressed(): on_ferme.emit(); queue_free()
+func _on_premiere_touche_avancer_pressed(): _on_touche_pressed("Avancer", $"Panel/ParametresTouches/Conteneur HBOX - AVANCER ET RECULER/HBoxContainer - AVANCER/premiereToucheAvancer")
+func _on_premier_bouton_reculer_pressed(): _on_touche_pressed("Reculer", $"Panel/ParametresTouches/Conteneur HBOX - AVANCER ET RECULER/HBoxContainer - RECULER/premierBoutonReculer")
+func _on_premiere_touche_droite_pressed(): _on_touche_pressed("Droite", $"Panel/ParametresTouches/Conteneur HBOX - DROITE ET GAUCHE/HBoxContainer - DROITE/premiereToucheDroite")
+func _on_premiere_touche_gauche_pressed(): _on_touche_pressed("Gauche", $"Panel/ParametresTouches/Conteneur HBOX - DROITE ET GAUCHE/HBoxContainer - GAUCHE/premiereToucheGauche")
+func _on_premiere_touche_sprint_pressed(): _on_touche_pressed("Sprint", $"Panel/ParametresClassiques/HBoxContainer - SPRINT/premiereToucheSprint")
+func _on_bouton_retour_pressed(): 
+	on_ferme.emit()
+	queue_free()
 
 var est_plein_ecran = false
 
 func _on_bouton_off_on_pressed():
 	if est_plein_ecran:
-		$"ParametresClassiques/HBoxContainer - FULLSCREEN/boutonOffOn".text = "OFF"
+		$"Panel/ParametresClassiques/HBoxContainer - FULLSCREEN/boutonOffOn".text = "OFF"
 		DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED)
 		est_plein_ecran = false
 	else:
-		$"ParametresClassiques/HBoxContainer - FULLSCREEN/boutonOffOn".text = "ON"
+		$"Panel/ParametresClassiques/HBoxContainer - FULLSCREEN/boutonOffOn".text = "ON"
 		DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN)
 		est_plein_ecran = true	
 
 func _on_bouton_diminuer_pressed() -> void:
 	vitesse_texte = clamp(roundi(vitesse_texte * 10 - 1), 1, 10) / 10.0
-	$"ParametresClassiques/HBoxContainer - TEXT SPEED/pourcentage".text = str(int(vitesse_texte * 100)) + " %"
+	$"Panel/ParametresClassiques/HBoxContainer - TEXT SPEED/pourcentage".text = str(int(vitesse_texte * 100)) + " %"
 	Global.vitesse_texte = 0.02 / vitesse_texte
 	sauvegarder_touches()
 
 func _on_bouton_augmenter_pressed() -> void:
 	vitesse_texte = clamp(roundi(vitesse_texte * 10 + 1), 1, 10) / 10.0
-	$"ParametresClassiques/HBoxContainer - TEXT SPEED/pourcentage".text = str(int(vitesse_texte * 100)) + " %"
+	$"Panel/ParametresClassiques/HBoxContainer - TEXT SPEED/pourcentage".text = str(int(vitesse_texte * 100)) + " %"
 	Global.vitesse_texte = 0.02 / vitesse_texte
 	sauvegarder_touches()

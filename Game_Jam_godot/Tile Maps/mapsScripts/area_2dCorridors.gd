@@ -11,7 +11,8 @@ func _on_body_exited(body: Node2D) -> void:
 		peut_interagir = false
 
 func _process(_delta: float) -> void:
-	if peut_interagir and Input.is_action_just_pressed("Interagir"):
+	if peut_interagir and Input.is_action_just_pressed("Interagir") and not Global.dialogue_en_cours:
+		Global.dialogue_en_cours = true
 		DialogueManager.show_dialogue_balloon_scene(
 			load("res://dialogue_balloon.tscn"),
 			load("res://intro.dialogue"),
@@ -22,7 +23,7 @@ func _process(_delta: float) -> void:
 
 func _on_dialogue_termine(_resource) -> void:
 	DialogueManager.dialogue_ended.disconnect(_on_dialogue_termine)
-	peut_interagir = false
+	Global.dialogue_en_cours = false
 	var main = get_tree().root.get_node("Main")
 	match Global.etage:
 		1:

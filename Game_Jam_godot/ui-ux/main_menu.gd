@@ -58,3 +58,14 @@ func _on_credits_ferme():
 	$"PARAMETRES".visible = true
 	$"CREDITS".visible = true
 	$TextureRect.visible = true
+
+
+func _on_charger_une_partie_pressed() -> void:
+	$"NOUVELLE PARTIE".visible = false
+	$"CHARGER UNE PARTIE".visible = false
+	$"PARAMETRES".visible = false
+	$"CREDITS".visible = false
+	$TextureRect.visible = false  # le logo
+	var parametres = preload("res://ui-ux/charger_partie.tscn").instantiate()
+	add_child(parametres)
+	parametres.on_ferme.connect(_on_parametres_ferme)

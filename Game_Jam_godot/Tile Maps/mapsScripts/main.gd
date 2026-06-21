@@ -1,5 +1,10 @@
 extends Node2D
 
+func _ready():
+	$Musique.stop()
+	$Musique.stream = load("res://musique/default.mp3")
+	$Musique.play()
+
 func teleporter(position_cible: Vector2) -> void:
 	var fade = $ColorRect
 	

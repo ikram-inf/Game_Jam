@@ -16,6 +16,7 @@
 [ext_resource type="AudioStream" uid="uid://bwjwl05wdi3d" path="res://musique/mussique_a_mettre_pdnt_quete.mp3" id="12_w48qg"]
 [ext_resource type="AudioStream" uid="uid://krj7odmtkxnl" path="res://musique/quand_joueur_gagne_level.wav" id="13_vivmo"]
 [ext_resource type="PackedScene" uid="uid://rf2scafg2sxt" path="res://ui-ux/menu.tscn" id="15_vivmo"]
+[ext_resource type="Script" uid="uid://b5ijnuc8074kq" path="res://musique.gd" id="16_2cqfq"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vivmo"]
 
@@ -100,3 +101,7 @@ metadata/_edit_lock_ = true
 [node name="Menu" parent="." unique_id=1626264808 instance=ExtResource("15_vivmo")]
 layer = 101
 visible = false
+
+[node name="Musique" type="AudioStreamPlayer2D" parent="." unique_id=1488954415]
+autoplay = true
+script = ExtResource("16_2cqfq")

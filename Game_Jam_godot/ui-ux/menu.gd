@@ -49,6 +49,7 @@ func mettre_a_jour_quete() -> void:
 
 func _on_bouton_quitter_pressed() -> void:
 	demande_fermeture.emit()
+	
 
 func _on_bouton_profil_pressed() -> void:
 	_cacher_tous_les_panels()

@@ -8,14 +8,17 @@
 [ext_resource type="PackedScene" uid="uid://cibyp0stf3n6s" path="res://Tile Maps/Corridors.tscn" id="4_lquwl"]
 [ext_resource type="PackedScene" uid="uid://cca536058cf0r" path="res://Tile Maps/Reception.tscn" id="6_272bh"]
 [ext_resource type="PackedScene" uid="uid://e8rfvw11xo2n" path="res://Tile Maps/DevantEcolyne.tscn" id="7_5vw27"]
-[ext_resource type="PackedScene" uid="uid://c24g64tm43bp6" path="res://Tile Maps/Calystria/Rue_Commerciale.tscn" id="7_272bh"]
+[ext_resource type="PackedScene" uid="uid://o5bhu50nlg5f" path="res://Tile Maps/Calystria/Rue_Commerciale.tscn" id="7_272bh"]
 [ext_resource type="PackedScene" uid="uid://bdkdlw8jv7d48" path="res://Tile Maps/hospital_interior.tscn" id="7_kek77"]
 [ext_resource type="PackedScene" uid="uid://b46fwbuxgn2un" path="res://Tile Maps/HRDepartment.tscn" id="10_efxa6"]
+[ext_resource type="Texture2D" uid="uid://ypmjqymn57f4" path="res://sprites/character_secretaire.png" id="11_w48qg"]
 [ext_resource type="AudioStream" uid="uid://cplvdk4fqrawk" path="res://musique/musique_pour_quand_le_joueur_réfléchis.mp3" id="11_ycdy4"]
 [ext_resource type="AudioStream" uid="uid://bwjwl05wdi3d" path="res://musique/mussique_a_mettre_pdnt_quete.mp3" id="12_w48qg"]
 [ext_resource type="AudioStream" uid="uid://krj7odmtkxnl" path="res://musique/quand_joueur_gagne_level.wav" id="13_vivmo"]
 [ext_resource type="PackedScene" uid="uid://rf2scafg2sxt" path="res://ui-ux/menu.tscn" id="15_vivmo"]
 [ext_resource type="Script" uid="uid://b5ijnuc8074kq" path="res://musique.gd" id="16_2cqfq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vivmo"]
 
 [node name="Main" type="Node2D" unique_id=1155026588]
 position = Vector2(530, 191)
@@ -27,7 +30,7 @@ visible = false
 [node name="DialogueLauncher" parent="." unique_id=328740946 instance=ExtResource("2_0xm2m")]
 
 [node name="Lab" parent="." unique_id=789308680 instance=ExtResource("3_1bvp3")]
-position = Vector2(-10, 27)
+position = Vector2(-107, 86)
 metadata/_edit_group_ = true
 
 [node name="Corridors" parent="." unique_id=1806354436 instance=ExtResource("4_lquwl")]
@@ -52,6 +55,20 @@ position = Vector2(-71, -179)
 
 [node name="DevantEcolyne" parent="." unique_id=2058702724 instance=ExtResource("7_5vw27")]
 position = Vector2(910, -2366)
+
+[node name="CharacterBody2D2" parent="." unique_id=1294696357 instance=ExtResource("1_0xm2m")]
+position = Vector2(2459, 20.999939)
+scale = Vector2(1.75, 1.75)
+collision_mask = 31
+
+[node name="Sprite2D2" type="Sprite2D" parent="CharacterBody2D2" unique_id=320905579]
+position = Vector2(-443.42856, 534.8571)
+texture = ExtResource("11_w48qg")
+hframes = 12
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="CharacterBody2D2" unique_id=1356433629]
+position = Vector2(-437.14282, 541.1429)
+shape = SubResource("RectangleShape2D_vivmo")
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=587704404]
 stream = ExtResource("11_ycdy4")

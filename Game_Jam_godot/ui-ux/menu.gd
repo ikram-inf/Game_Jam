@@ -5,6 +5,48 @@ signal demande_fermeture
 @onready var barre_boutons = get_node("Panel/HBoxContainer - BarreBoutons")
 var instance_parametres = null
 
+var fragments_quete = ["Discussion", "Papiers1", "DiscussionLivre"]  # ← Ajouter ça
+
+func _ready():
+	DialogueManager.dialogue_ended.connect(_on_dialogue_termine)
+	charger_quetes()  # ← Ajouter ça
+
+func charger_quetes() -> void:
+	var config = ConfigFile.new()
+	if config.load("user://touches.cfg") != OK:
+		return
+	
+	if config.has_section_key("quetes", "fragments_actives"):
+		var fragments = config.get_value("quetes", "fragments_actives")
+		Global.fragments_actives = fragments
+		Global.quetes_completees = fragments.size()
+		mettre_a_jour_quete()
+
+func sauvegarder_quetes() -> void:
+	var config = ConfigFile.new()
+	config.load("user://touches.cfg")  # Charge le fichier existant
+	config.set_value("quetes", "fragments_actives", Global.fragments_actives)
+	config.save("user://touches.cfg")
+
+func _on_dialogue_termine(resource) -> void:
+	var fragment_name = resource.resource_name
+	
+	if fragment_name in fragments_quete and fragment_name not in Global.fragments_actives:
+		Global.fragments_actives.append(fragment_name)
+		Global.quetes_completees += 1
+		mettre_a_jour_quete()
+		sauvegarder_quetes()  # ← Sauvegarder après chaque quête
+
+func mettre_a_jour_quete() -> void:
+	if Global.quetes_completees == 0:
+		return
+	
+	var label_quete = panel.get_node("Quête/Objectif")
+	label_quete.text = "Fragments complétés: %d/3" % Global.quetes_completees
+	
+	if Global.quetes_completees >= 3:
+		label_quete.text = "Quête terminée ! ✅"
+
 func _on_bouton_quitter_pressed() -> void:
 	demande_fermeture.emit()
 

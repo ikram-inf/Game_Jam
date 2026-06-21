@@ -25,6 +25,9 @@
 [ext_resource type="Texture2D" uid="uid://bp75xiffq0trk" path="res://sprites/character jeune c.png" id="19_o5rri"]
 [ext_resource type="Texture2D" uid="uid://b8xjersxmycqg" path="res://sprites/c.png" id="20_ovwl0"]
 [ext_resource type="Texture2D" uid="uid://b1w5k60wtadh2" path="res://sprites/read_2.png" id="21_nmpit"]
+[ext_resource type="Script" uid="uid://eatbpia2gc8b" path="res://Tile Maps/area_2_dpapiers_1.gd" id="26_ekonw"]
+[ext_resource type="Script" uid="uid://batqijjdjf7pb" path="res://Tile Maps/area_2d_discussion.gd" id="27_yruvg"]
+[ext_resource type="Script" uid="uid://cj4g8u52grioc" path="res://Tile Maps/area_2d_rencontre.gd" id="28_opho5"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_uo47e"]
 texture = ExtResource("1_xq15k")
@@ -13474,6 +13477,15 @@ size = Vector2(70.5, 83)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_oqpc5"]
 size = Vector2(70, 93.125)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yruvg"]
+size = Vector2(209, 74)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_opho5"]
+size = Vector2(124, 95.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kc2b1"]
+size = Vector2(104.71875, 108)
+
 [node name="Corridors" type="Node2D" unique_id=1806354436]
 script = ExtResource("1_mrrtv")
 
@@ -13534,6 +13546,27 @@ script = ExtResource("11_4boi3")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2DBureaudirecteur" unique_id=297160792]
 position = Vector2(1090, 268.4375)
 shape = SubResource("RectangleShape2D_oqpc5")
+
+[node name="Area2Dpapiers1" type="Area2D" parent="." unique_id=510072086]
+script = ExtResource("26_ekonw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2Dpapiers1" unique_id=1249007001]
+position = Vector2(988.5, 375)
+shape = SubResource("RectangleShape2D_yruvg")
+
+[node name="Area2DDiscussion" type="Area2D" parent="." unique_id=1489421588]
+script = ExtResource("27_yruvg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2DDiscussion" unique_id=632972034]
+position = Vector2(3153, 582)
+shape = SubResource("RectangleShape2D_opho5")
+
+[node name="Area2DRencontre" type="Area2D" parent="." unique_id=1049354590]
+script = ExtResource("28_opho5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2DRencontre" unique_id=2055878590]
+position = Vector2(1822.3594, 271)
+shape = SubResource("RectangleShape2D_kc2b1")
 
 [connection signal="body_entered" from="Area2DPorte" to="Area2DPorte" method="_on_body_entered"]
 [connection signal="body_entered" from="Area2DAscenceur" to="Area2DAscenceur" method="_on_body_entered"]

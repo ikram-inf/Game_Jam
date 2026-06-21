@@ -52,3 +52,18 @@ Où souhaitez-vous aller ?
 - Département des ressources humaines (1)
     set Global.etage = 1
     => END
+	
+ ~ TeleReception
+Nous sommes actuellement à Grayton, en face de l'ancien hôtel de ville.
+80 000 personnes sont mortes et personne ne comprend quelle en est la cause.
+Sur 90% de la population testée, seulement 10% répondent au vaccin. 
+Ces individus ont tous un taux de cholestérol très élevé et une thyroïde déréglée.
+Les autorités enquêtent sur une possible contamination environnementale...
+=> END
+
+ ~ EnseigneEcolyne
+Ecolyne est une grande enseigne spécialisée dans la coloration de textiles durables et naturelles.
+Au fil des années, l'entreprise a su se développer et devenir le fournisseur numéro 1 de tissus dans le monde.
+Utilisée par les plus grandes enseignes de la mode, elle domine le marché.
+Ses procédés de fabrication sont exclusivement connus par ses employés, ce qui lui permet de garder son monopole mondial.
+=> END

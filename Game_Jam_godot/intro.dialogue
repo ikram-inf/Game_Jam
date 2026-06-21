@@ -69,9 +69,28 @@ Ses procédés de fabrication sont exclusivement connus par ses employés, ce qu
 => END
 
  ~ RecompensesZephyra
-Prix de la meilleur découverte de l'année 2026 decerné à Zephyra.
+Prix de la meilleure découverte de l'année 2026 decerné à Zephyra.
 => END
 
  ~ RecompensesCezanne
 Le lauréat du prix NOBEL de chimie est Mr.Cezanne.
+=> END
+
+ ~ Papiers1
+Des documents manquent dans le rapport du secteur 16...
+Les pages 8 et 9 du rapport de qualité ont disparu.
+=> END
+
+ ~ Discussion
+Sephyra: Bonjour, je cherche des informations sur Aziel. [#mood=serieuse]
+Sephyra: J'ai reçu sa visite ce matin, avez-vous entendu des informations le concernant ? [#mood=serieuse]
+Martin: Je l'ai vue ce matin également avec Mr. Cezanne et ils étaient avec les employés du secteur 16.
+Morgane: Moi aussi, je les ai entendu parler de 6 employés qui sont morts dans le secteur 16.
+=> END
+
+ ~ DiscussionLivre
+Sephyra: Bonjour les filles, vous avez entendu parler du secteur 16 ? [#mood=serieuse]
+Sophie: Non, j'en ai pas entendu parler récemment.
+Sonia: Moi non plus, par contre j'ai remarqué que les autorités viennent de plus en plus dans nos locaux.
+Sonia: Rien que la semaine dernière, elles étaient venues 3 fois !
 => END

@@ -7,6 +7,7 @@ var instance_parametres = null
 
 func _on_bouton_quitter_pressed() -> void:
 	demande_fermeture.emit()
+	
 
 func _on_bouton_profil_pressed() -> void:
 	_cacher_tous_les_panels()

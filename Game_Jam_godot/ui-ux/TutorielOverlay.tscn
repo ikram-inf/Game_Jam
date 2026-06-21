@@ -1,0 +1,186 @@
+[gd_scene format=3 uid="uid://bd4mshn8bdkld"]
+
+[ext_resource type="Script" uid="uid://gwy5sv27geie" path="res://ui-ux/tutoriel_overlay.gd" id="1_nrjor"]
+[ext_resource type="FontFile" uid="uid://ii3qdyrifj4" path="res://fonts/dogica/dogicapixel.ttf" id="1_prrbd"]
+[ext_resource type="FontFile" uid="uid://bapgongqi8ji7" path="res://fonts/dePixel/DePixelBreit.otf" id="2_nrjor"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_56lpe"]
+bg_color = Color(0.047058824, 0.19215687, 0.20392157, 0.7607843)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.4745098, 0.8235294, 0.84313726, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+shadow_color = Color(0, 0, 0, 0.3137255)
+shadow_size = 1
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_51jej"]
+bg_color = Color(0.047058824, 0.19215687, 0.20392157, 0.39215687)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.39215687, 0.9019608, 0.9411765, 1)
+border_blend = true
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_right = 2.0
+expand_margin_bottom = 2.0
+shadow_color = Color(0, 0, 0, 0.24313726)
+shadow_size = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wj8pq"]
+bg_color = Color(0.011764706, 0.09019608, 0.09803922, 0.68235296)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_right = 2.0
+expand_margin_bottom = 2.0
+shadow_color = Color(0, 0, 0, 0.3137255)
+shadow_size = 1
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3s6b5"]
+bg_color = Color(0.39215687, 0.8235294, 0.8627451, 0.39215687)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.47272015, 0.8224613, 0.8446363, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_right = 2.0
+expand_margin_bottom = 2.0
+shadow_color = Color(0, 0.16078432, 0.17254902, 0.14901961)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aailm"]
+bg_color = Color(0.39215687, 0.8235294, 0.8627451, 0.39215687)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.47272015, 0.8224613, 0.8446363, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_right = 2.0
+expand_margin_bottom = 2.0
+shadow_color = Color(0, 0.16078432, 0.17254902, 0.14901961)
+
+[node name="TutorielOverlay" type="CanvasLayer" unique_id=721287873]
+script = ExtResource("1_nrjor")
+
+[node name="Panel" type="Panel" parent="." unique_id=11697427]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -150.0
+offset_top = -135.0
+offset_right = 150.0
+offset_bottom = 135.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_56lpe")
+
+[node name="Tutoriel" type="Label" parent="Panel" unique_id=795149623]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -53.0
+offset_top = -120.0
+offset_right = 54.0
+offset_bottom = -101.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_prrbd")
+theme_override_font_sizes/font_size = 12
+text = "TUTORIEL"
+horizontal_alignment = 1
+
+[node name="Instructions" type="RichTextLabel" parent="Panel" unique_id=127816079]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -107.0
+offset_top = -95.0
+offset_right = 113.0
+offset_bottom = 95.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/normal_font = ExtResource("2_nrjor")
+theme_override_font_sizes/normal_font_size = 8
+text = "C'est l'heure du tutoriel. 
+
+Sprint :    A   |  Shift
+
+Avancer :    S  |  ▼
+
+Reculer :    Z  |  ▲
+
+Droite :    D  |  ►
+
+Gauche :    Q  |  ◄
+
+Menu  :    X  |   Interaction  :    E
+
+Vous ne vous sentez pas à l'aise avec la configuration actuelle des touches ? Consultez les paramètres.
+
+Amusez-vous bien !
+
+
+
+ "
+scroll_active = false
+horizontal_alignment = 1
+
+[node name="boutonFermer" type="Button" parent="Panel" unique_id=2021271870]
+custom_minimum_size = Vector2(25, 10)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -35.0
+offset_top = -33.0
+offset_right = 36.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("1_prrbd")
+theme_override_font_sizes/font_size = 9
+theme_override_styles/normal = SubResource("StyleBoxFlat_51jej")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_wj8pq")
+theme_override_styles/hover = SubResource("StyleBoxFlat_3s6b5")
+theme_override_styles/focus = SubResource("StyleBoxFlat_aailm")
+text = "FERMER"
+
+[connection signal="pressed" from="Panel/boutonFermer" to="." method="_on_bouton_fermer_pressed"]

@@ -10,6 +10,7 @@ func teleporter(position_cible: Vector2) -> void:
 	
 	# Téléporter
 	$CharacterBody2D.position = position_cible
+	Global.sauvegarder_auto()
 	
 	# Fade in
 	tween = create_tween()

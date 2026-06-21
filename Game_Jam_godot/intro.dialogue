@@ -1,5 +1,4 @@
 ~ start
-
 Zephyra: Hmm... [wait=1.0] Et si je mélangeais de l'alizarine et de l'indigotine... [#mood=reflexion]
 Zephyra: Ça pourrait donner un joli rendu. [#mood=dubitative]
 Zephyra: Mais avant il faut que je récupère de l'acide tannique. [#mood=serieuse]
@@ -13,50 +12,66 @@ Zephyra: Où en étais-je... [wait=1.0] ah oui. [#mood=reflexion]
 Zephyra: Je pourrais remplacer l'acide citrique par de l'acide tartrique, ça agressera moins le tissu. [#mood=dubitative]
 Zephyra: Je peux maintenant mélanger le tout avec l'agitateur magnétique. [#mood=explique]
 Zephyra: Et ensuite récupérer la substance dans une fiole jaugée. [#mood=explique]
-
 *Toc Toc*
-
 Zephyra: Qui ça pourrait bien être... [wait=1.0] [#mood=dubitative]
-
 [La porte s'ouvre]
-
 Zephyra: Je n'ai même pas le temps de répondre que la porte est déjà ouverte... [#mood=coupee]
 Supérieur: Bonjour Zephyra.
 Zephyra: Bonjour Monsieur Cézanne, que me vaut l'honneur de votre visite ? [#mood=surprise]
 Supérieur: Je suis venu faire visiter les locaux à un partenaire. Voici Aziel Ricus.
 Supérieur: Il est ici afin de faire l'état des lieux et vous poser quelques questions.
-
 *Bip Bip*
-
 Supérieur: Excusez-moi, c'est une affaire urgente, je dois vous laisser.
 Zephyra: Des heures... [wait=0.5] des mois de travail... [wait=0.5] ruinés par une visite non annoncée... [#mood=coupee]
 Zephyra: Mais maintenant qu'il est là... [wait=1.0] autant voir ce qu'il veut. [#mood=dubitative]
-
+do Global.marquer_progression("intro_terminee")
 => END
-
 ~ ascenseur
 Où souhaitez-vous aller ?
 - Département des ressources humaines (1)
-	set Global.etage = 1
-	=> END
+    set Global.etage = 1
+    => END
 - Réception (0)
-	set Global.etage = 0
-	=> END
-	
+    set Global.etage = 0
+    => END
+
 ~ ascenseurRH
 Où souhaitez-vous aller ?
 - Département de recherche (2)
-	set Global.etage = 2
-	=> END
+    set Global.etage = 2
+    => END
 - Réception (0)
-	set Global.etage = 0
-	=> END
-	
-	~ ascenseurReception
+    set Global.etage = 0
+    => END
+
+    ~ ascenseurReception
 Où souhaitez-vous aller ?
 - Département de recherche (2)
-	set Global.etage = 2
-	=> END
+    set Global.etage = 2
+    => END
 - Département des ressources humaines (1)
-	set Global.etage = 1
-	=> END
+    set Global.etage = 1
+    => END
+	
+ ~ TeleReception
+Nous sommes actuellement à Grayton, en face de l'ancien hôtel de ville.
+80 000 personnes sont mortes et personne ne comprend quelle en est la cause.
+Sur 90% de la population testée, seulement 10% répondent au vaccin. 
+Ces individus ont tous un taux de cholestérol très élevé et une thyroïde déréglée.
+Les autorités enquêtent sur une possible contamination environnementale...
+=> END
+
+ ~ EnseigneEcolyne
+Ecolyne est une grande enseigne spécialisée dans la coloration de textiles durables et naturelles.
+Au fil des années, l'entreprise a su se développer et devenir le fournisseur numéro 1 de tissus dans le monde.
+Utilisée par les plus grandes enseignes de la mode, elle domine le marché.
+Ses procédés de fabrication sont exclusivement connus par ses employés, ce qui lui permet de garder son monopole mondial.
+=> END
+
+ ~ RecompensesZephyra
+Prix de la meilleur découverte de l'année 2026 decerné à Zephyra.
+=> END
+
+ ~ RecompensesCezanne
+Le lauréat du prix NOBEL de chimie est Mr.Cezanne.
+=> END

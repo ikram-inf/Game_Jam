@@ -148,6 +148,7 @@ expand_mode = 2
 stretch_mode = 1
 
 [node name="ParallaxBackground - NUIT" type="ParallaxBackground" parent="." unique_id=1272161222]
+visible = false
 
 [node name="Ciel" type="ParallaxLayer" parent="ParallaxBackground - NUIT" unique_id=803990421]
 motion_scale = Vector2(0.1, 0.1)
@@ -311,5 +312,6 @@ theme_override_styles/focus = SubResource("StyleBoxFlat_sn077")
 text = "CREDITS"
 
 [connection signal="pressed" from="NOUVELLE PARTIE" to="." method="_on_nouvelle_partie_pressed"]
+[connection signal="pressed" from="CHARGER UNE PARTIE" to="." method="_on_charger_une_partie_pressed"]
 [connection signal="pressed" from="PARAMETRES" to="." method="_on_parametres_pressed"]
 [connection signal="pressed" from="CREDITS" to="." method="_on_credits_pressed"]

@@ -9,6 +9,8 @@
 [ext_resource type="Texture2D" uid="uid://ys24c1qsprjt" path="res://Tile Maps/Sprites/Office 32x32/Desk_Essentials.png" id="5_mrrtv"]
 [ext_resource type="Script" uid="uid://02t68wme17yx" path="res://Tile Maps/mapsScripts/area_2d_porte.gd" id="7_6a3hy"]
 [ext_resource type="Script" uid="uid://cbat8qvdjcb4o" path="res://Tile Maps/mapsScripts/area_2dCorridors.gd" id="7_nchn2"]
+[ext_resource type="Script" uid="uid://d4nvblkcuikyo" path="res://Tile Maps/area_2d_recompences.gd" id="10_uo47e"]
+[ext_resource type="Script" uid="uid://dhpir4vd88b1v" path="res://Tile Maps/area_2d_bureaudirecteur.gd" id="11_4boi3"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_uo47e"]
 texture = ExtResource("1_xq15k")
@@ -12319,6 +12321,12 @@ sources/0 = SubResource("TileSetAtlasSource_fikjv")
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6a3hy"]
 size = Vector2(61, 15)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mrrtv"]
+size = Vector2(70.5, 83)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oqpc5"]
+size = Vector2(70, 93.125)
+
 [node name="Corridors" type="Node2D" unique_id=1806354436]
 script = ExtResource("1_mrrtv")
 
@@ -12342,6 +12350,11 @@ z_index = 1
 tile_map_data = PackedByteArray("AAD+/wsABQALABcAAAD+/wwABQALABgAAAAdAAoABQACAA4AAAAcAAsABQABAA8AAAAdAAsABQACAA8AAAAeAAwABQABAA8AAAAfAAwABQACAA8AAAAfAAsABQACAA4AAAD9/wsABAAAAAEAAAAeAAoABgASAAUAAAAeAAsABgASAAYAAAAyAAsABQAKAB4AAAAyAAwABQAKAB8AAAAzAAsABQALAB4AAAAzAAwABQALAB8AAAA0AAsABQAMAB4AAAA0AAwABQAMAB8AAABMAAwAAAAFACMAAABOAAwAAAAHACIAAABQAAwAAAAHACEAAABMAAUAAAAAACkAAABNAAUAAAABACkAAABMAAQAAAAAACgAAABNAAQAAAABACgAAABRAAUAAAAEACAAAAA=")
 tile_set = SubResource("TileSet_nmpit")
 
+[node name="déco" type="TileMapLayer" parent="." unique_id=7803374]
+z_index = 1
+tile_map_data = PackedByteArray("AAAZAAYABQAHAAoAAAAZAAcABQAHAAsAAAAhAAYABQAIAAgAAAAhAAcABQAIAAkAAAAiAAYABQAJAAgAAAAiAAcABQAJAAkAAAAJAAYABQAIAAoAAAAJAAcABQAIAAsAAAAKAAYABQAHAAoAAAAKAAcABQAHAAsAAAAkAAYABQAAAAwAAAAkAAcABQAAAA0AAAAlAAYABQABAAwAAAAlAAcABQABAA0AAAAzAAYABQAPAAAAAAAzAAcABQAPAAEAAAA+AAYABQAPAAIAAAA+AAcABQAPAAMAAAApAAYABQAPAAIAAAApAAcABQAPAAMAAAASAAYABQACAAwAAAASAAcABQACAA0AAAA=")
+tile_set = SubResource("TileSet_nmpit")
+
 [node name="Area2DPorte" type="Area2D" parent="." unique_id=1539145949]
 script = ExtResource("7_6a3hy")
 
@@ -12355,6 +12368,20 @@ script = ExtResource("7_nchn2")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2DAscenceur" unique_id=1174975601]
 position = Vector2(-48.5, 284.5)
 shape = SubResource("RectangleShape2D_6a3hy")
+
+[node name="Area2DRecompences" type="Area2D" parent="." unique_id=1200742026]
+script = ExtResource("10_uo47e")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2DRecompences" unique_id=799471763]
+position = Vector2(317, 267)
+shape = SubResource("RectangleShape2D_mrrtv")
+
+[node name="Area2DBureaudirecteur" type="Area2D" parent="." unique_id=179085312]
+script = ExtResource("11_4boi3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2DBureaudirecteur" unique_id=297160792]
+position = Vector2(1090, 268.4375)
+shape = SubResource("RectangleShape2D_oqpc5")
 
 [connection signal="body_entered" from="Area2DPorte" to="Area2DPorte" method="_on_body_entered"]
 [connection signal="body_entered" from="Area2DAscenceur" to="Area2DAscenceur" method="_on_body_entered"]

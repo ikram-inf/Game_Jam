@@ -42,7 +42,6 @@ position = Vector2(-7243, -1912)
 [node name="District_Gouvernemental" type="Node2D" parent="." unique_id=542401091]
 
 [node name="TileMapLayer" type="TileMapLayer" parent="District_Gouvernemental" unique_id=1310021361]
-visible = false
 
 [node name="Reception" parent="." unique_id=366793781 instance=ExtResource("6_272bh")]
 position = Vector2(-755, 5618)
@@ -51,7 +50,7 @@ position = Vector2(-755, 5618)
 position = Vector2(-71, -179)
 
 [node name="DevantEcolyne" parent="." unique_id=2058702724 instance=ExtResource("7_5vw27")]
-position = Vector2(1863, -918)
+position = Vector2(910, -2366)
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=587704404]
 stream = ExtResource("11_ycdy4")
@@ -63,7 +62,7 @@ stream = ExtResource("12_w48qg")
 stream = ExtResource("13_vivmo")
 
 [node name="CharacterBody2D" parent="." unique_id=1550595919 instance=ExtResource("1_0xm2m")]
-position = Vector2(-755.0001, -397.99988)
+position = Vector2(-767.00024, -420.00012)
 scale = Vector2(1.75, 1.75)
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1091947337]

@@ -30,6 +30,7 @@
 [ext_resource type="Texture2D" uid="uid://st7flyxmx4s4" path="res://Tile Maps/Sprites/ecolynePixels/YPixel.png" id="27_ff3ne"]
 [ext_resource type="Texture2D" uid="uid://cy73swvaigqt3" path="res://Tile Maps/Sprites/ecolynePixels/NPixel.png" id="28_4ocf2"]
 [ext_resource type="Script" uid="uid://crlao7xd2i7px" path="res://Tile Maps/mapsScripts/area_2d_reception.gd" id="29_eptv7"]
+[ext_resource type="Script" uid="uid://cell3k7ksygvq" path="res://Tile Maps/area_2d_exterieur.gd" id="31_mw3ks"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_p4023"]
 texture = ExtResource("1_7hr7m")
@@ -38492,6 +38493,9 @@ sources/7 = SubResource("TileSetAtlasSource_6xwcm")
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3l8ts"]
 size = Vector2(61, 15)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ff3ne"]
+size = Vector2(98, 18.5)
+
 [node name="Reception" type="Node2D" unique_id=366793781]
 script = ExtResource("1_tf7b5")
 
@@ -38542,5 +38546,13 @@ script = ExtResource("29_eptv7")
 position = Vector2(14, 1)
 shape = SubResource("RectangleShape2D_3l8ts")
 
+[node name="Area2DExterieur" type="Area2D" parent="." unique_id=1266782210]
+script = ExtResource("31_mw3ks")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2DExterieur" unique_id=1568439374]
+position = Vector2(432, 1559.25)
+shape = SubResource("RectangleShape2D_ff3ne")
+
 [connection signal="body_entered" from="Area2DReception" to="Area2DReception" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2DReception" to="Area2DReception" method="_on_body_exited"]
+[connection signal="body_entered" from="Area2DExterieur" to="Area2DExterieur" method="_on_body_entered"]

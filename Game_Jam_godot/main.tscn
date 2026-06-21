@@ -8,7 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://cibyp0stf3n6s" path="res://Tile Maps/Corridors.tscn" id="4_lquwl"]
 [ext_resource type="PackedScene" uid="uid://cca536058cf0r" path="res://Tile Maps/Reception.tscn" id="6_272bh"]
 [ext_resource type="PackedScene" uid="uid://e8rfvw11xo2n" path="res://Tile Maps/DevantEcolyne.tscn" id="7_5vw27"]
-[ext_resource type="PackedScene" uid="uid://o5bhu50nlg5f" path="res://Tile Maps/Calystria/Rue_Commerciale.tscn" id="7_272bh"]
+[ext_resource type="PackedScene" uid="uid://c24g64tm43bp6" path="res://Tile Maps/Calystria/Rue_Commerciale.tscn" id="7_272bh"]
 [ext_resource type="PackedScene" uid="uid://bdkdlw8jv7d48" path="res://Tile Maps/hospital_interior.tscn" id="7_kek77"]
 [ext_resource type="PackedScene" uid="uid://b46fwbuxgn2un" path="res://Tile Maps/HRDepartment.tscn" id="10_efxa6"]
 [ext_resource type="AudioStream" uid="uid://cplvdk4fqrawk" path="res://musique/musique_pour_quand_le_joueur_réfléchis.mp3" id="11_ycdy4"]
@@ -62,7 +62,7 @@ stream = ExtResource("12_w48qg")
 stream = ExtResource("13_vivmo")
 
 [node name="CharacterBody2D" parent="." unique_id=1550595919 instance=ExtResource("1_0xm2m")]
-position = Vector2(-767.00024, -420.00012)
+position = Vector2(-515.99976, -496)
 scale = Vector2(1.75, 1.75)
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1091947337]

@@ -31,6 +31,8 @@
 [ext_resource type="Texture2D" uid="uid://cy73swvaigqt3" path="res://Tile Maps/Sprites/ecolynePixels/NPixel.png" id="28_4ocf2"]
 [ext_resource type="Script" uid="uid://crlao7xd2i7px" path="res://Tile Maps/mapsScripts/area_2d_reception.gd" id="29_eptv7"]
 [ext_resource type="Script" uid="uid://cell3k7ksygvq" path="res://Tile Maps/area_2d_exterieur.gd" id="31_mw3ks"]
+[ext_resource type="Script" uid="uid://bev26x82pevrp" path="res://Tile Maps/area_2d_interaction_tele.gd" id="32_ff3ne"]
+[ext_resource type="Script" uid="uid://rd7to2k0phcv" path="res://Tile Maps/area_2d_enseigne.gd" id="33_4ocf2"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_p4023"]
 texture = ExtResource("1_7hr7m")
@@ -38496,6 +38498,12 @@ size = Vector2(61, 15)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ff3ne"]
 size = Vector2(98, 18.5)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4ocf2"]
+size = Vector2(155.875, 42)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_piqro"]
+size = Vector2(403.5, 59.5)
+
 [node name="Reception" type="Node2D" unique_id=366793781]
 script = ExtResource("1_tf7b5")
 
@@ -38552,6 +38560,21 @@ script = ExtResource("31_mw3ks")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2DExterieur" unique_id=1568439374]
 position = Vector2(432, 1559.25)
 shape = SubResource("RectangleShape2D_ff3ne")
+
+[node name="Area2DInteractionTele" type="Area2D" parent="." unique_id=192427262]
+position = Vector2(-90, 854)
+script = ExtResource("32_ff3ne")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2DInteractionTele" unique_id=958958098]
+position = Vector2(9, -20)
+shape = SubResource("RectangleShape2D_4ocf2")
+
+[node name="Area2DEnseigne" type="Area2D" parent="." unique_id=1147611844]
+script = ExtResource("33_4ocf2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2DEnseigne" unique_id=2064381109]
+position = Vector2(444.25, 564.25)
+shape = SubResource("RectangleShape2D_piqro")
 
 [connection signal="body_entered" from="Area2DReception" to="Area2DReception" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2DReception" to="Area2DReception" method="_on_body_exited"]

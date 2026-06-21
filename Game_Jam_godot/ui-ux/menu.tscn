@@ -532,6 +532,22 @@ offset_right = 40.0
 offset_bottom = 40.0
 metadata/_edit_use_anchors_ = true
 
+[node name="Zephyra" type="TextureRect" parent="Panel/Profil" unique_id=1898343982]
+layout_mode = 0
+offset_left = -8.0
+offset_top = 20.0
+offset_right = 172.0
+offset_bottom = 262.0
+texture = ExtResource("6_vfbxq")
+expand_mode = 5
+
+[node name="Expression" type="TextureRect" parent="Panel/Profil/Zephyra" unique_id=681201103]
+layout_mode = 0
+offset_right = 180.0
+offset_bottom = 242.0
+texture = ExtResource("7_g1o7q")
+expand_mode = 5
+
 [node name="NomDescription" type="VBoxContainer" parent="Panel/Profil" unique_id=818046245]
 layout_mode = 0
 offset_left = 155.0

@@ -48,18 +48,22 @@ func mettre_a_jour_quete() -> void:
 		label_quete.text = "Quête terminée ! ✅"
 
 func _on_bouton_quitter_pressed() -> void:
+	AudioManager.jouer_son(preload("res://musique/click.wav"))
 	demande_fermeture.emit()
 	
 
 func _on_bouton_profil_pressed() -> void:
+	AudioManager.jouer_son(preload("res://musique/click.wav"))
 	_cacher_tous_les_panels()
 	panel.get_node("Profil").visible = true
 
 func _on_bouton_quete_pressed() -> void:
+	AudioManager.jouer_son(preload("res://musique/click.wav"))
 	_cacher_tous_les_panels()
 	panel.get_node("Quête").visible = true
 
 func _on_bouton_sauvegarder_pressed() -> void:
+	AudioManager.jouer_son(preload("res://musique/click.wav"))
 	_cacher_tous_les_panels()
 	var reussite = Global.sauvegarder_manuelle()
 	if reussite:
@@ -73,6 +77,7 @@ func _cacher_tous_les_panels() -> void:
 			enfant.visible = false
 
 func _on_bouton_parametres_pressed() -> void:
+	AudioManager.jouer_son(preload("res://musique/click.wav"))
 	if instance_parametres != null:
 		return
 	_cacher_tous_les_panels()
@@ -85,6 +90,7 @@ func _on_bouton_parametres_pressed() -> void:
 	
 
 func _on_parametres_ferme() -> void:
+	AudioManager.jouer_son(preload("res://musique/click.wav"))
 	if is_instance_valid(instance_parametres):
 		instance_parametres.queue_free()
 	instance_parametres = null

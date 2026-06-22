@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cnm8vsakh8x53"
+path="res://.godot/imported/high tech lab Mp.mp3-db122690b89e61a52a4dbc96612d560c.mp3str"
+
+[deps]
+
+source_file="res://musique/high tech lab Mp.mp3"
+dest_files=["res://.godot/imported/high tech lab Mp.mp3-db122690b89e61a52a4dbc96612d560c.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

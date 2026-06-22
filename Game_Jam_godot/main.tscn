@@ -10,9 +10,12 @@
 [ext_resource type="PackedScene" uid="uid://e8rfvw11xo2n" path="res://Tile Maps/DevantEcolyne.tscn" id="7_5vw27"]
 [ext_resource type="PackedScene" uid="uid://c24g64tm43bp6" path="res://Tile Maps/Calystria/Rue_Commerciale.tscn" id="7_272bh"]
 [ext_resource type="PackedScene" uid="uid://bdkdlw8jv7d48" path="res://Tile Maps/hospital_interior.tscn" id="7_kek77"]
+[ext_resource type="Script" uid="uid://dunls7b8wp6ej" path="res://Tile Maps/Calystria/rue_commerciale.gd" id="8_yaehf"]
 [ext_resource type="PackedScene" uid="uid://b46fwbuxgn2un" path="res://Tile Maps/HRDepartment.tscn" id="10_efxa6"]
+[ext_resource type="Script" uid="uid://c82rckylieikm" path="res://Tile Maps/hospital_interior.gd" id="11_074og"]
 [ext_resource type="AudioStream" uid="uid://cplvdk4fqrawk" path="res://musique/musique_pour_quand_le_joueur_réfléchis.mp3" id="11_ycdy4"]
 [ext_resource type="AudioStream" uid="uid://bwjwl05wdi3d" path="res://musique/mussique_a_mettre_pdnt_quete.mp3" id="12_w48qg"]
+[ext_resource type="Script" uid="uid://wojhnuw2k88" path="res://Tile Maps/devant_ecolyne.gd" id="13_cegan"]
 [ext_resource type="AudioStream" uid="uid://krj7odmtkxnl" path="res://musique/quand_joueur_gagne_level.wav" id="13_vivmo"]
 [ext_resource type="PackedScene" uid="uid://rf2scafg2sxt" path="res://ui-ux/menu.tscn" id="15_vivmo"]
 [ext_resource type="Script" uid="uid://b5ijnuc8074kq" path="res://musique.gd" id="16_2cqfq"]
@@ -39,19 +42,18 @@ metadata/_edit_group_ = true
 
 [node name="Rue_Commerciale" parent="." unique_id=1907600824 instance=ExtResource("7_272bh")]
 position = Vector2(-7243, -1912)
-
-[node name="District_Gouvernemental" type="Node2D" parent="." unique_id=542401091]
-
-[node name="TileMapLayer" type="TileMapLayer" parent="District_Gouvernemental" unique_id=1310021361]
+script = ExtResource("8_yaehf")
 
 [node name="Reception" parent="." unique_id=366793781 instance=ExtResource("6_272bh")]
 position = Vector2(-755, 5618)
 
 [node name="HospitalInterior" parent="." unique_id=522132362 instance=ExtResource("7_kek77")]
 position = Vector2(-71, -179)
+script = ExtResource("11_074og")
 
 [node name="DevantEcolyne" parent="." unique_id=2058702724 instance=ExtResource("7_5vw27")]
 position = Vector2(910, -2366)
+script = ExtResource("13_cegan")
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=587704404]
 stream = ExtResource("11_ycdy4")

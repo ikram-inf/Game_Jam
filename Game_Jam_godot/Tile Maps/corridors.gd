@@ -1,8 +1,5 @@
 extends Node2D
-
 func _ready() -> void:
-	$"../Musique".stop() 
-	$"../Musique".stream = load("res://musique/corridors.mp3")
-	$"../Musique".play()
-	Global.etage = 2
+	Musique.jouer("res://musique/alchemy_lab.mp3")
+	Global.etage = 3
 	Global.sauvegarder_auto()

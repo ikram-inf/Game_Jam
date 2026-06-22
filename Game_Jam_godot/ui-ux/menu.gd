@@ -106,3 +106,14 @@ func _on_bouton_sauvegarde_effectuée_pressed() -> void:
 func _on_bouton_sauvegarde_echec_pressed() -> void:
 	panel.get_node("SauvegarderEchec").visible = false
 	panel.get_node("Profil").visible = true
+	
+func _ready() -> void:
+	Global.quete_changee.connect(_actualiser_quete)
+	_actualiser_quete()
+
+func _actualiser_quete() -> void:
+	var panneau_quete = panel.get_node("Quête")
+	panneau_quete.get_node("QueteTitre").text = Global.quete_titre
+	panneau_quete.get_node("EtatQuete").text = Global.quete_sous_titre
+	panneau_quete.get_node("Description").text = Global.quete_description
+	panneau_quete.get_node("Objectif").text = Global.quete_objectif

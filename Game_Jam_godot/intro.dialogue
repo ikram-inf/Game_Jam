@@ -1,30 +1,37 @@
 ~ start
 Zephyra: Hmm... [wait=1.0] Et si je mélangeais de l'alizarine et de l'indigotine... [#mood=reflexion]
-Zephyra: Ça pourrait donner un joli rendu. [#mood=dubitative]
-Zephyra: Mais avant il faut que je récupère de l'acide tannique. [#mood=serieuse]
-Zephyra: Afin de fixer et protéger la fibre naturelle avant l'utilisation de l'acide acétique pour ajuster le pH. [#mood=parle1]
-Zephyra: Le pH ne doit pas dépasser 6,5. [#mood=serieuse]
-Zephyra: Et il faut que je réalise la préparation sous environnement stérile. [#mood=serieuse]
-Zephyra: Ça fait des mois que j'ai préparé ce protocole... [wait=1.5] il ne faut pas que je me loupe. [#mood=soupir]
-Zephyra: Mon carnet d'expérimentation est presque complet... [wait=1.0] [#mood=reflexion]
-Zephyra: Et surtout, le moindre faux pas pourrait rendre tout ce travail obsolète. [#mood=serieuse]
+Zephyra: Il faudrait que je récupère de l'acide tannique. [#mood=reflexion]
+Zephyra: Ça fait des mois que je prépare ce protocole... [wait=1.5] il ne faut pas que je me loupe. [#no_portrait]
+Zephyra: Mon carnet d'expérimentation est presque complet... [#no_portrait]
+Zephyra: Et surtout, le moindre faux pas pourrait rendre tout ce travail obsolète.[#no_portrait]
 Zephyra: Où en étais-je... [wait=1.0] ah oui. [#mood=reflexion]
-Zephyra: Je pourrais remplacer l'acide citrique par de l'acide tartrique, ça agressera moins le tissu. [#mood=dubitative]
-Zephyra: Je peux maintenant mélanger le tout avec l'agitateur magnétique. [#mood=explique]
-Zephyra: Et ensuite récupérer la substance dans une fiole jaugée. [#mood=explique]
-*Toc Toc*
-Zephyra: Qui ça pourrait bien être... [wait=1.0] [#mood=dubitative]
-[La porte s'ouvre]
-Zephyra: Je n'ai même pas le temps de répondre que la porte est déjà ouverte... [#mood=coupee]
-Supérieur: Bonjour Zephyra.
+Trois coups secs retentirent dans la salle. [#no_portrait]
+do declencher_entree_visiteurs(Vector2(738, 410), Vector2(738, 300))
+Zephyra: Hm ? [#mood=normal]
+do faire_entrer_visiteurs()
+do orienter_zephyra_vers_la_gauche()
+Zephyra: Le directeur ? [wait=1.0] Mais que fait-il ici ? [#no_portrait]
+M.Cézanne: [wait=1.0] Bonjour. J'espère que je ne vous interromps pas. [#mood=surprise]
 Zephyra: Bonjour Monsieur Cézanne, que me vaut l'honneur de votre visite ? [#mood=surprise]
-Supérieur: Je suis venu faire visiter les locaux à un partenaire. Voici Aziel Ricus.
-Supérieur: Il est ici afin de faire l'état des lieux et vous poser quelques questions.
-*Bip Bip*
-Supérieur: Excusez-moi, c'est une affaire urgente, je dois vous laisser.
-Zephyra: Des heures... [wait=0.5] des mois de travail... [wait=0.5] ruinés par une visite non annoncée... [#mood=coupee]
-Zephyra: Mais maintenant qu'il est là... [wait=1.0] autant voir ce qu'il veut. [#mood=dubitative]
+M.Cézanne: Je suis venu faire visiter les locaux à un partenaire. Voici Aziel Ricus.
+Zephyra: Aziel Ricus ?[wait=2.0] Mon regard aterrit sur un homme au regard sombre et à la présence imposante. Il me regarde fixement. [#no_portrait]
+Zephyra: Grâce à mon réseau étendu, je connais un bon nombre de personnes. Cependant, son nom ne me dit absolument rien. [#no_portrait]
+M.Cézanne: Il est ici afin de faire l'état des lieux et vous poser quelques questions.
+Une sonnerie retentit. [#no_portrait]
+M.Cézanne: Excusez-moi, c'est une affaire urgente, je dois vous laisser.
+do faire_sortir_visiteur(instance_pdg, Vector2(738, 600))
+Zephyra: Inspecter les lieux ? Hors de question. J'ai désinfecté tout le labo pour mon expérience ! [#no_portrait]
+Zephyra: ... [#mood=normal]
+do faire_tourner_et_avancer_aziel_gauche(70)
+Zephyra: Que fait-il ? [wait=2.0] [#no_portrait]
+Zephyra: Excusez-moi ? Pourriez-vous ne pas empiéter la zone s'il vous plaît ? Ça fait des mois que je prépare cette expérience. [#mood=serieuse]
+do faire_avancer_aziel_haut(60)
+Zephyra: [wait=3.0] Il m'ignore complètement. Comment ose-t-il ? [#no_portrait]
+do faire_tourner_et_avancer_aziel_gauche(50)
+Zephyra: Je ne peux pas laisser passer ça. [#no_portrait]
+do ramener_camera()
 do Global.marquer_progression("intro_terminee")
+do Global.definir_quete("I - Prémisses d'un monde éphémère", "Prélude", "Zephyra expérimentait dans son laboratoire quand soudain, le chef de l'entreprise pour laquelle elle travaille toque à sa porte, accompagné d'un homme à la présence perturbante et au comportement insolent. Ce dernier refuse de l'écouter ! Cependant, Zephyra n'est pas du tout découragée. Elle fera tout pour mener son expérience à bien, coûte que coûte !", "Parler à Aziel Ricus.")
 => END
 ~ ascenseur
 Où souhaitez-vous aller ?
@@ -34,7 +41,6 @@ Où souhaitez-vous aller ?
 - Réception (0)
     set Global.etage = 0
     => END
-
 ~ ascenseurRH
 Où souhaitez-vous aller ?
 - Département de recherche (2)
@@ -43,7 +49,6 @@ Où souhaitez-vous aller ?
 - Réception (0)
     set Global.etage = 0
     => END
-
     ~ ascenseurReception
 Où souhaitez-vous aller ?
 - Département de recherche (2)

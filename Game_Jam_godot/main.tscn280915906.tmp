@@ -1,0 +1,127 @@
+[gd_scene format=3 uid="uid://dhrjgdodtih1a"]
+
+[ext_resource type="PackedScene" uid="uid://ckm2h6h0ct4lm" path="res://zephyraSprite.tscn" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://b2hsyauj3ukbi" path="res://Tile Maps/mapsScripts/main.gd" id="1_w48qg"]
+[ext_resource type="PackedScene" uid="uid://gt4rrmcjly2f" path="res://node_2d.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://ij4u1hjulvhs" path="res://dialogue_balloon.tscn" id="2_h2yge"]
+[ext_resource type="PackedScene" uid="uid://dwv37feb50t4t" path="res://Tile Maps/Lab.tscn" id="3_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://cibyp0stf3n6s" path="res://Tile Maps/Corridors.tscn" id="4_lquwl"]
+[ext_resource type="PackedScene" uid="uid://cca536058cf0r" path="res://Tile Maps/Reception.tscn" id="6_272bh"]
+[ext_resource type="PackedScene" uid="uid://e8rfvw11xo2n" path="res://Tile Maps/DevantEcolyne.tscn" id="7_5vw27"]
+[ext_resource type="PackedScene" uid="uid://c24g64tm43bp6" path="res://Tile Maps/Calystria/Rue_Commerciale.tscn" id="7_272bh"]
+[ext_resource type="PackedScene" uid="uid://bdkdlw8jv7d48" path="res://Tile Maps/hospital_interior.tscn" id="7_kek77"]
+[ext_resource type="PackedScene" uid="uid://b46fwbuxgn2un" path="res://Tile Maps/HRDepartment.tscn" id="10_efxa6"]
+[ext_resource type="AudioStream" uid="uid://cplvdk4fqrawk" path="res://musique/musique_pour_quand_le_joueur_réfléchis.mp3" id="11_ycdy4"]
+[ext_resource type="AudioStream" uid="uid://bwjwl05wdi3d" path="res://musique/mussique_a_mettre_pdnt_quete.mp3" id="12_w48qg"]
+[ext_resource type="AudioStream" uid="uid://krj7odmtkxnl" path="res://musique/quand_joueur_gagne_level.wav" id="13_vivmo"]
+[ext_resource type="Script" uid="uid://buk7k555r55h6" path="res://audio_stream_player_2.gd" id="14_yaehf"]
+[ext_resource type="PackedScene" uid="uid://rf2scafg2sxt" path="res://ui-ux/menu.tscn" id="15_vivmo"]
+[ext_resource type="FontFile" uid="uid://bapgongqi8ji7" path="res://fonts/dePixel/DePixelBreit.otf" id="16_2cqfq"]
+[ext_resource type="Script" uid="uid://7gix4jie5p7" path="res://panel_container.gd" id="16_yaehf"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2cqfq"]
+bg_color = Color(0.047058824, 0.19215687, 0.20392157, 0.7607843)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.4745098, 0.8235294, 0.84313726, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+shadow_color = Color(0, 0, 0, 0.3137255)
+
+[node name="Main" type="Node2D" unique_id=1155026588]
+position = Vector2(530, 191)
+script = ExtResource("1_w48qg")
+
+[node name="ExampleBalloon" parent="." unique_id=1434168376 instance=ExtResource("2_h2yge")]
+visible = false
+
+[node name="DialogueLauncher" parent="." unique_id=328740946 instance=ExtResource("2_0xm2m")]
+
+[node name="Lab" parent="." unique_id=789308680 instance=ExtResource("3_1bvp3")]
+position = Vector2(-107, 86)
+metadata/_edit_group_ = true
+
+[node name="Corridors" parent="." unique_id=1806354436 instance=ExtResource("4_lquwl")]
+position = Vector2(-1057, 1269)
+
+[node name="HrDepartment" parent="." unique_id=910620733 instance=ExtResource("10_efxa6")]
+position = Vector2(-731, 3409)
+metadata/_edit_group_ = true
+
+[node name="Rue_Commerciale" parent="." unique_id=1907600824 instance=ExtResource("7_272bh")]
+position = Vector2(-7243, -1912)
+
+[node name="District_Gouvernemental" type="Node2D" parent="." unique_id=542401091]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="District_Gouvernemental" unique_id=1310021361]
+
+[node name="Reception" parent="." unique_id=366793781 instance=ExtResource("6_272bh")]
+position = Vector2(-755, 5618)
+
+[node name="HospitalInterior" parent="." unique_id=522132362 instance=ExtResource("7_kek77")]
+position = Vector2(-71, -179)
+
+[node name="DevantEcolyne" parent="." unique_id=2058702724 instance=ExtResource("7_5vw27")]
+position = Vector2(910, -2366)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=587704404]
+stream = ExtResource("11_ycdy4")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="AudioStreamPlayer" unique_id=1365027272]
+stream = ExtResource("12_w48qg")
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="AudioStreamPlayer" unique_id=1693751141]
+stream = ExtResource("13_vivmo")
+script = ExtResource("14_yaehf")
+
+[node name="CharacterBody2D" parent="." unique_id=1550595919 instance=ExtResource("1_0xm2m")]
+position = Vector2(-515, -501)
+scale = Vector2(1.75, 1.75)
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1091947337]
+position = Vector2(570.2857, 325.71423)
+scale = Vector2(0.99999994, 0.99999994)
+zoom = Vector2(0.6, 0.6)
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1684576870]
+modulate = Color(1, 1, 1, 0)
+z_index = 2
+offset_left = -23847.0
+offset_top = -5804.0
+offset_right = 25963.0
+offset_bottom = 12180.0
+color = Color(0, 0, 0, 1)
+metadata/_edit_lock_ = true
+
+[node name="Menu" parent="." unique_id=1626264808 instance=ExtResource("15_vivmo")]
+layer = 101
+visible = false
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1614023344]
+
+[node name="PanelContainer" type="PanelContainer" parent="CanvasLayer" unique_id=1896562205]
+offset_left = 148.0
+offset_top = 21.0
+offset_right = 325.0
+offset_bottom = 43.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_2cqfq")
+script = ExtResource("16_yaehf")
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/PanelContainer" unique_id=1355240968]
+layout_mode = 2
+
+[node name="Objectif" type="Label" parent="CanvasLayer/PanelContainer/MarginContainer" unique_id=480030931]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("16_2cqfq")
+theme_override_font_sizes/font_size = 11
+horizontal_alignment = 1
+
+[node name="Musique" type="AudioStreamPlayer2D" parent="." unique_id=1488954415]
+autoplay = true

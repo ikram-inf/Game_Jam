@@ -23,7 +23,7 @@ buses/default_bus_layout="uid://dq2ttyg53au2m"
 
 DialogueManager="*uid://c3rodes2l3gxb"
 Global="*uid://b57n6bcayf50w"
-AudioManager="*uid://c1ehcgpmg5bbj"
+Musique="*uid://b5ijnuc8074kq"
 
 [dialogue_manager]
 

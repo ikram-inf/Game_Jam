@@ -20,6 +20,7 @@
 [ext_resource type="Texture2D" uid="uid://b1w5k60wtadh2" path="res://sprites/read_2.png" id="13_v06em"]
 [ext_resource type="Texture2D" uid="uid://dqw0nv65uc484" path="res://sprites/read_1.png" id="14_2mqou"]
 [ext_resource type="Texture2D" uid="uid://dbt5w4ewicge6" path="res://sprites/colegue_1.png" id="19_l52cj"]
+[ext_resource type="Script" uid="uid://h4iw1ud03h2i" path="res://Tile Maps/area_2d.gd" id="21_ry5a4"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_074og"]
 texture = ExtResource("1_swnh2")
@@ -5127,6 +5128,9 @@ sources/21 = SubResource("TileSetAtlasSource_mdds2")
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ak8t4"]
 size = Vector2(96, 32)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1enh5"]
+size = Vector2(94.0625, 78)
+
 [node name="HospitalInterior" type="Node2D" unique_id=522132362]
 
 [node name="Sol" type="TileMapLayer" parent="." unique_id=1286143085]
@@ -5173,5 +5177,12 @@ script = ExtResource("8_n7deb")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2DHopitalVersCentreVille" unique_id=163551480]
 position = Vector2(38, -6)
 shape = SubResource("RectangleShape2D_ak8t4")
+
+[node name="Area2DAmie" type="Area2D" parent="." unique_id=282302386]
+script = ExtResource("21_ry5a4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2DAmie" unique_id=1344486686]
+position = Vector2(4686.9688, -287)
+shape = SubResource("RectangleShape2D_1enh5")
 
 [connection signal="body_entered" from="Area2DHopitalVersCentreVille" to="Area2DHopitalVersCentreVille" method="_on_body_entered"]

@@ -17,8 +17,23 @@
 [ext_resource type="AudioStream" uid="uid://bwjwl05wdi3d" path="res://musique/mussique_a_mettre_pdnt_quete.mp3" id="12_w48qg"]
 [ext_resource type="Script" uid="uid://wojhnuw2k88" path="res://Tile Maps/devant_ecolyne.gd" id="13_cegan"]
 [ext_resource type="AudioStream" uid="uid://krj7odmtkxnl" path="res://musique/quand_joueur_gagne_level.wav" id="13_vivmo"]
+[ext_resource type="Script" uid="uid://buk7k555r55h6" path="res://audio_stream_player_2.gd" id="14_yaehf"]
 [ext_resource type="PackedScene" uid="uid://rf2scafg2sxt" path="res://ui-ux/menu.tscn" id="15_vivmo"]
-[ext_resource type="Script" uid="uid://b5ijnuc8074kq" path="res://musique.gd" id="16_2cqfq"]
+[ext_resource type="FontFile" uid="uid://bapgongqi8ji7" path="res://fonts/dePixel/DePixelBreit.otf" id="16_2cqfq"]
+[ext_resource type="Script" uid="uid://7gix4jie5p7" path="res://panel_container.gd" id="16_yaehf"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2cqfq"]
+bg_color = Color(0.047058824, 0.19215687, 0.20392157, 0.7607843)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.4745098, 0.8235294, 0.84313726, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+shadow_color = Color(0, 0, 0, 0.3137255)
 
 [node name="Main" type="Node2D" unique_id=1155026588]
 position = Vector2(530, 191)
@@ -63,13 +78,15 @@ stream = ExtResource("12_w48qg")
 
 [node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="AudioStreamPlayer" unique_id=1693751141]
 stream = ExtResource("13_vivmo")
+script = ExtResource("14_yaehf")
 
 [node name="CharacterBody2D" parent="." unique_id=1550595919 instance=ExtResource("1_0xm2m")]
-position = Vector2(-515.99976, -496)
+position = Vector2(-515, -501)
 scale = Vector2(1.75, 1.75)
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1091947337]
-position = Vector2(569.7143, 329.7143)
+position = Vector2(570.2857, 325.71423)
+scale = Vector2(0.99999994, 0.99999994)
 zoom = Vector2(0.6, 0.6)
 metadata/_edit_group_ = true
 
@@ -87,6 +104,26 @@ metadata/_edit_lock_ = true
 layer = 101
 visible = false
 
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1614023344]
+
+[node name="PanelContainer" type="PanelContainer" parent="CanvasLayer" unique_id=1896562205]
+offset_left = 148.0
+offset_top = 21.0
+offset_right = 325.0
+offset_bottom = 43.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_2cqfq")
+script = ExtResource("16_yaehf")
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/PanelContainer" unique_id=1355240968]
+layout_mode = 2
+
+[node name="Objectif" type="Label" parent="CanvasLayer/PanelContainer/MarginContainer" unique_id=480030931]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("16_2cqfq")
+theme_override_font_sizes/font_size = 11
+horizontal_alignment = 1
+
 [node name="Musique" type="AudioStreamPlayer2D" parent="." unique_id=1488954415]
 autoplay = true
-script = ExtResource("16_2cqfq")

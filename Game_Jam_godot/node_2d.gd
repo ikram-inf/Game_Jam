@@ -2,6 +2,8 @@ extends Node2D
 const TUTORIEL = preload("res://ui-ux/TutorielOverlay.tscn")
 
 func _ready() -> void:
+	await get_tree().create_timer(11.0).timeout
+	
 	if not Global.a_progression("intro_terminee"):
 		Global.dialogue_en_cours = true
 		DialogueManager.show_dialogue_balloon_scene(

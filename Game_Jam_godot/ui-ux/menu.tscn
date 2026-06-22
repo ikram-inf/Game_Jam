@@ -821,7 +821,7 @@ theme_override_font_sizes/font_size = 14
 text = "I - Prémisses d'un monde éphémère"
 horizontal_alignment = 1
 
-[node name="Prélude" type="Label" parent="Panel/Quête" unique_id=2013014418]
+[node name="EtatQuete" type="Label" parent="Panel/Quête" unique_id=2013014418]
 layout_mode = 0
 offset_left = 1.0
 offset_top = 72.0
@@ -835,29 +835,28 @@ vertical_alignment = 1
 
 [node name="Description" type="Label" parent="Panel/Quête" unique_id=51252715]
 layout_mode = 0
-offset_left = 1.0
+offset_left = 17.0
 offset_top = 110.0
-offset_right = 378.0
-offset_bottom = 168.0
+offset_right = 363.0
+offset_bottom = 179.0
 theme_override_fonts/font = ExtResource("6_rc4ma")
 theme_override_font_sizes/font_size = 8
 text = "Zephyra expérimentait dans son laboratoire quand soudain,
-le chef de l'entreprise pour laquelle  elle travaille toque à sa porte,
-accompagné d'un homme à la présence perturbante.
-L'échange lui mit la puce à l'oreille et elle comprend que quelque
- chose d'important est en train de se produire."
+le chef de l'entreprise pour laquelle elle travaille toque à sa porte,
+accompagné d'un homme à la présence perturbante et au comportement insolent. Ce dernier refuse de l'écouter !
+Cependant, Zephyra n'est pas du tout découragée. Elle fera tout pour mener son expérience à bien, coûte que coûte !"
 horizontal_alignment = 1
+autowrap_mode = 3
 
 [node name="Objectif" type="Label" parent="Panel/Quête" unique_id=1642032547]
 layout_mode = 0
 offset_left = 1.0
-offset_top = 188.0
+offset_top = 196.0
 offset_right = 378.0
-offset_bottom = 215.0
+offset_bottom = 223.0
 theme_override_fonts/font = ExtResource("6_rc4ma")
 theme_override_font_sizes/font_size = 11
-text = "Chercher des indices sur ce qui est en train 
-de se produire (0/3)"
+text = "Parler à Aziel Ricus."
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -936,6 +935,7 @@ theme_override_styles/focus = ExtResource("4_g1o7q")
 text = "Quitter"
 
 [node name="Zephyra" type="TextureRect" parent="Panel" unique_id=1374043944]
+visible = false
 layout_mode = 0
 offset_left = -8.0
 offset_top = 20.0

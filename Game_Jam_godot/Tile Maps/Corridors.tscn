@@ -25,9 +25,9 @@
 [ext_resource type="Texture2D" uid="uid://bp75xiffq0trk" path="res://sprites/character jeune c.png" id="19_o5rri"]
 [ext_resource type="Texture2D" uid="uid://b8xjersxmycqg" path="res://sprites/c.png" id="20_ovwl0"]
 [ext_resource type="Texture2D" uid="uid://b1w5k60wtadh2" path="res://sprites/read_2.png" id="21_nmpit"]
-[ext_resource type="Script" path="res://Tile Maps/area_2_dpapiers_1.gd" id="26_ekonw"]
-[ext_resource type="Script" path="res://Tile Maps/area_2d_discussion.gd" id="27_yruvg"]
-[ext_resource type="Script" path="res://Tile Maps/area_2d_rencontre.gd" id="28_opho5"]
+[ext_resource type="Script" uid="uid://eatbpia2gc8b" path="res://Tile Maps/area_2_dpapiers_1.gd" id="26_ekonw"]
+[ext_resource type="Script" uid="uid://batqijjdjf7pb" path="res://Tile Maps/area_2d_discussion.gd" id="27_yruvg"]
+[ext_resource type="Script" uid="uid://cj4g8u52grioc" path="res://Tile Maps/area_2d_rencontre.gd" id="28_opho5"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_uo47e"]
 texture = ExtResource("1_xq15k")

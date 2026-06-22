@@ -27,8 +27,6 @@ func _on_dialogue_termine(_resource) -> void:
 	var main = get_tree().root.get_node("Main")
 	match Global.etage:
 		1:
-			Musique.jouer("res://musique/nebula.ogg")
-			main.teleporter(Vector2(-2930.0, 3320.0))
+			main.teleporter(Vector2(-2930.0, 3320.0))  # coordonnées RH
 		0:
-			Musique.jouer("res://musique/sci-fi_puzzle_in-game_3_bpm100.mp3")
-			main.teleporter(Vector2(-2026.0, 5900.0))
+			main.teleporter(Vector2(-2026.0, 5900.0))  # coordonnées Réception

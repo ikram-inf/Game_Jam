@@ -527,7 +527,6 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_5g0d7")
 metadata/_edit_use_anchors_ = true
 
 [node name="Profil" type="Control" parent="Panel" unique_id=1162725794]
-visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -806,6 +805,7 @@ theme_override_styles/focus = SubResource("StyleBoxFlat_1oh12")
 text = "OK"
 
 [node name="Quête" type="Control" parent="Panel" unique_id=1428830392]
+visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -935,6 +935,7 @@ theme_override_styles/focus = ExtResource("4_g1o7q")
 text = "Quitter"
 
 [node name="Zephyra" type="TextureRect" parent="Panel" unique_id=1374043944]
+visible = false
 layout_mode = 0
 offset_left = -8.0
 offset_top = 20.0

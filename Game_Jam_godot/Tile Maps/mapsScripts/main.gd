@@ -8,24 +8,6 @@ extends Node2D
 @export var intro_fade_out_avance: float = 0.05  # combien de secondes avant la fin du pan le fade out doit être terminé
 @onready var label_objectif: Label = $CanvasLayer/PanelContainer/MarginContainer/Objectif
 
-func _ready():
-	match Global.etage:
-		0:
-			Musique.jouer("res://musique/sci-fi_puzzle_in-game_3_bpm100.mp3")
-		1:
-			Musique.jouer("res://musique/nebula.ogg")
-		2:
-			Musique.jouer("res://musique/high tech lab Mp.mp3")
-		3:
-			Musique.jouer("res://musique/alchemy_lab.mp3")
-		4:
-			Musique.jouer("res://musique/cubedcanada+invaderloop.mp3")
-		5:
-			Musique.jouer("res://musique/busy_but_calm_street_Mp.mp3")
-		6:
-			Musique.jouer("res://musique/entanglementmix.ogg")
-		_:
-			Musique.jouer("res://musique/Cave Paintings.mp3")
 # --- Réglages de l'entrée des visiteurs (Aziel + Supérieur) ---
 const AZIEL_SCENE = preload("res://characters/Aziel.tscn")
 const PDG_SCENE = preload("res://characters/PDG.tscn")

@@ -1,4 +1,7 @@
 extends Node
+signal quete_changee
+signal tutoriel_ferme # <-- AJOUTE CETTE LIGNE
+
 
 var vitesse_texte: float = 0.02
 var spawn_position: Vector2 = Vector2.ZERO
@@ -6,12 +9,21 @@ var etage: int = -1
 var dialogue_en_cours = false
 var temps_jeu_secondes: float = 0.0
 var progression: Dictionary = {}
+var quete_titre: String = ""
+var quete_sous_titre: String = ""
+var quete_description: String = ""
+var quete_objectif: String = ""
 
 const NB_SLOTS_MAX = 10
 const SLOT_AUTOSAVE = "autosave"
 const DOSSIER_SAVES = "user://saves/"
 
-
+func definir_quete(titre: String, sous_titre: String, description: String, objectif: String) -> void:
+	quete_titre = titre
+	quete_sous_titre = sous_titre
+	quete_description = description
+	quete_objectif = objectif
+	quete_changee.emit()
 
 func _ready() -> void:
 	# Crée le dossier de sauvegardes s'il n'existe pas

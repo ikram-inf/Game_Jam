@@ -1,5 +1,7 @@
 extends Control
 
+var musique_menu: AudioStreamPlayer
+
 func _ready():
 	var hour = Time.get_datetime_dict_from_system()["hour"]
 	
@@ -13,6 +15,13 @@ func _ready():
 		$"ParallaxBackground - AUBE_CREPUSCULE".visible = true
 	else:
 		$"ParallaxBackground - NUIT".visible = true
+		
+	musique_menu = AudioStreamPlayer.new()
+	musique_menu.stream = load("res://musique/default.mp3")
+	musique_menu.bus = "Musique"
+	add_child(musique_menu)
+	musique_menu.play()
+
 		
 func _process(delta):
 	for bg in [$"ParallaxBackground - JOUR", $"ParallaxBackground - AUBE_CREPUSCULE", $"ParallaxBackground - NUIT"]:

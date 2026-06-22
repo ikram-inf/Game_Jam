@@ -5,6 +5,8 @@
 [ext_resource type="StyleBox" uid="uid://bqnns3hftkwmw" path="res://styles/buttonFocusStyle.tres" id="4_g1o7q"]
 [ext_resource type="StyleBox" uid="uid://bdyrukedbp2hu" path="res://styles/buttonNormalStyle.tres" id="5_wk5gk"]
 [ext_resource type="FontFile" uid="uid://bapgongqi8ji7" path="res://fonts/dePixel/DePixelBreit.otf" id="6_rc4ma"]
+[ext_resource type="Texture2D" uid="uid://bktkao0qtko5l" path="res://portraits/Zephyra/zephyra/ZephyraPose1.png" id="6_vfbxq"]
+[ext_resource type="Texture2D" uid="uid://cn1vvtinm2l1i" path="res://portraits/Zephyra/zephyraExpressions/ZephyraENormal.png" id="7_g1o7q"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h4isi"]
 bg_color = Color(0.047058824, 0.19215687, 0.20392157, 0.7607843)
@@ -531,6 +533,22 @@ offset_right = 40.0
 offset_bottom = 40.0
 metadata/_edit_use_anchors_ = true
 
+[node name="Zephyra" type="TextureRect" parent="Panel/Profil" unique_id=1898343982]
+layout_mode = 0
+offset_left = -8.0
+offset_top = 20.0
+offset_right = 172.0
+offset_bottom = 262.0
+texture = ExtResource("6_vfbxq")
+expand_mode = 5
+
+[node name="Expression" type="TextureRect" parent="Panel/Profil/Zephyra" unique_id=681201103]
+layout_mode = 0
+offset_right = 180.0
+offset_bottom = 242.0
+texture = ExtResource("7_g1o7q")
+expand_mode = 5
+
 [node name="NomDescription" type="VBoxContainer" parent="Panel/Profil" unique_id=818046245]
 layout_mode = 0
 offset_left = 155.0
@@ -915,6 +933,22 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_3pcqb")
 theme_override_styles/hover = SubResource("StyleBoxFlat_evxik")
 theme_override_styles/focus = ExtResource("4_g1o7q")
 text = "Quitter"
+
+[node name="Zephyra" type="TextureRect" parent="Panel" unique_id=1374043944]
+layout_mode = 0
+offset_left = -8.0
+offset_top = 20.0
+offset_right = 172.0
+offset_bottom = 262.0
+texture = ExtResource("6_vfbxq")
+expand_mode = 5
+
+[node name="Expression" type="TextureRect" parent="Panel/Zephyra" unique_id=430329721]
+layout_mode = 0
+offset_right = 180.0
+offset_bottom = 242.0
+texture = ExtResource("7_g1o7q")
+expand_mode = 5
 
 [connection signal="pressed" from="Panel/SauvegarderEffectuée/boutonSauvegardeEffectuée" to="." method="_on_bouton_sauvegarde_effectuée_pressed"]
 [connection signal="pressed" from="Panel/SauvegarderEchec/boutonSauvegardeEchec" to="." method="_on_bouton_sauvegarde_echec_pressed"]

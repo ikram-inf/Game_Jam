@@ -14,6 +14,7 @@
 [ext_resource type="AudioStream" uid="uid://cplvdk4fqrawk" path="res://musique/musique_pour_quand_le_joueur_réfléchis.mp3" id="11_ycdy4"]
 [ext_resource type="AudioStream" uid="uid://bwjwl05wdi3d" path="res://musique/mussique_a_mettre_pdnt_quete.mp3" id="12_w48qg"]
 [ext_resource type="AudioStream" uid="uid://krj7odmtkxnl" path="res://musique/quand_joueur_gagne_level.wav" id="13_vivmo"]
+[ext_resource type="Script" uid="uid://buk7k555r55h6" path="res://audio_stream_player_2.gd" id="14_yaehf"]
 [ext_resource type="PackedScene" uid="uid://rf2scafg2sxt" path="res://ui-ux/menu.tscn" id="15_vivmo"]
 [ext_resource type="FontFile" uid="uid://bapgongqi8ji7" path="res://fonts/dePixel/DePixelBreit.otf" id="16_2cqfq"]
 [ext_resource type="Script" uid="uid://7gix4jie5p7" path="res://panel_container.gd" id="16_yaehf"]
@@ -41,7 +42,7 @@ visible = false
 [node name="DialogueLauncher" parent="." unique_id=328740946 instance=ExtResource("2_0xm2m")]
 
 [node name="Lab" parent="." unique_id=789308680 instance=ExtResource("3_1bvp3")]
-position = Vector2(-10, 27)
+position = Vector2(-107, 86)
 metadata/_edit_group_ = true
 
 [node name="Corridors" parent="." unique_id=1806354436 instance=ExtResource("4_lquwl")]
@@ -75,6 +76,7 @@ stream = ExtResource("12_w48qg")
 
 [node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="AudioStreamPlayer" unique_id=1693751141]
 stream = ExtResource("13_vivmo")
+script = ExtResource("14_yaehf")
 
 [node name="CharacterBody2D" parent="." unique_id=1550595919 instance=ExtResource("1_0xm2m")]
 position = Vector2(-515, -501)
@@ -120,3 +122,6 @@ layout_mode = 2
 theme_override_fonts/font = ExtResource("16_2cqfq")
 theme_override_font_sizes/font_size = 11
 horizontal_alignment = 1
+[node name="Musique" type="AudioStreamPlayer2D" parent="." unique_id=1488954415]
+autoplay = true
+script = ExtResource("16_2cqfq")

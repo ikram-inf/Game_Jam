@@ -25,6 +25,9 @@ func _ready() -> void:
 func _actualiser_label_objectif() -> void:
 	label_objectif.text = Global.quete_objectif
 
+func _ready() -> void:
+	AudioManager.jouer_musique(preload("res://musique/pour_jouer.mp3"))
+
 func teleporter(position_cible: Vector2) -> void:
 	var fade = $ColorRect
 	

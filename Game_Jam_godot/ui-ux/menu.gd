@@ -7,9 +7,11 @@ var instance_parametres = null
 
 var fragments_quete = ["Discussion", "Papiers1", "DiscussionLivre"]  # ← Ajouter ça
 
-func _ready():
+func _ready() -> void:
 	DialogueManager.dialogue_ended.connect(_on_dialogue_termine)
-	charger_quetes()  # ← Ajouter ça
+	charger_quetes()
+	Global.quete_changee.connect(_actualiser_quete)
+	_actualiser_quete()
 
 func charger_quetes() -> void:
 	var config = ConfigFile.new()
@@ -106,10 +108,6 @@ func _on_bouton_sauvegarde_effectuée_pressed() -> void:
 func _on_bouton_sauvegarde_echec_pressed() -> void:
 	panel.get_node("SauvegarderEchec").visible = false
 	panel.get_node("Profil").visible = true
-	
-func _ready() -> void:
-	Global.quete_changee.connect(_actualiser_quete)
-	_actualiser_quete()
 
 func _actualiser_quete() -> void:
 	var panneau_quete = panel.get_node("Quête")

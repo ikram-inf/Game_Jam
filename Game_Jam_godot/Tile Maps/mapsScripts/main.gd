@@ -17,6 +17,7 @@ var instance_pdg: Node2D = null
 
 func _ready() -> void:
 	play_intro_cinematic()
+	AudioManager.jouer_musique(preload("res://musique/pour_jouer.mp3"))
 	Global.quete_changee.connect(_actualiser_label_objectif)
 	Global.tutoriel_ferme.connect(_on_tutoriel_ferme)
 	_actualiser_label_objectif()
@@ -24,9 +25,6 @@ func _ready() -> void:
 	
 func _actualiser_label_objectif() -> void:
 	label_objectif.text = Global.quete_objectif
-
-func _ready() -> void:
-	AudioManager.jouer_musique(preload("res://musique/pour_jouer.mp3"))
 
 func teleporter(position_cible: Vector2) -> void:
 	var fade = $ColorRect

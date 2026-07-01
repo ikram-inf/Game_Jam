@@ -17,7 +17,7 @@
 [ext_resource type="Script" uid="uid://buk7k555r55h6" path="res://audio_stream_player_2.gd" id="14_yaehf"]
 [ext_resource type="PackedScene" uid="uid://rf2scafg2sxt" path="res://ui-ux/menu.tscn" id="15_vivmo"]
 [ext_resource type="FontFile" uid="uid://bapgongqi8ji7" path="res://fonts/dePixel/DePixelBreit.otf" id="16_2cqfq"]
-[ext_resource type="Script" uid="uid://7gix4jie5p7" path="res://panel_container.gd" id="16_yaehf"]
+[ext_resource type="Script" path="res://panel_container.gd" id="16_yaehf"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2cqfq"]
 bg_color = Color(0.047058824, 0.19215687, 0.20392157, 0.7607843)

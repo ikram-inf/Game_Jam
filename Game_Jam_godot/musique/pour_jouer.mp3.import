@@ -12,8 +12,8 @@ dest_files=["res://.godot/imported/pour_jouer.mp3-1de630f5b04062c1340008f6a8fc3a
 
 [params]
 
-loop=false
-loop_offset=0
-bpm=0
+loop=true
+loop_offset=0.0
+bpm=0.0
 beat_count=0
 bar_beats=4
